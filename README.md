@@ -65,7 +65,8 @@ The scripts need Windows with Git Bash.
 | `tools/` | Asset import, model generators, helper scripts |
 
 ## Credits and licences
-Art and sound are CC0, the fonts use the SIL Open Font License. Sources and the licences of all included libraries are in
+The project's own code and documents are under the [MIT licence](LICENSE). Included third-party work keeps its own licence:
+art and sound are CC0, the fonts use the SIL Open Font License. Sources and the licences of all included libraries are in
 [`game/CREDITS.md`](game/CREDITS.md).
 
 Much of the code, the scripts and the documents were written with Claude Code.
