@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s4d22"]
+albedo_color = Color(0.2, 0.28, 0.45, 1)
+metallic = 0.15
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_wrd8l"]
+size = Vector3(0.4, 0.4, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y85hh"]
+albedo_color = Color(0.1, 0.1, 0.12, 1)
+metallic = 0.15
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rahfd"]
+top_radius = 0.11
+bottom_radius = 0.11
+height = 0.12
+radial_segments = 20
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_du5he"]
+albedo_color = Color(1, 0.15, 0.1, 1)
+metallic = 0.15
+roughness = 0.6
+emission_enabled = true
+emission = Color(1, 0.15, 0.1, 1)
+emission_energy_multiplier = 1.5
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_w6dy0"]
+top_radius = 0.07
+bottom_radius = 0.07
+height = 0.02
+radial_segments = 20
+
+[node name="ranger" type="Node3D" unique_id=384809734]
+
+[node name="@MeshInstance3D@73" type="MeshInstance3D" parent="." unique_id=611840771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.05)
+material_override = SubResource("StandardMaterial3D_s4d22")
+mesh = SubResource("BoxMesh_wrd8l")
+
+[node name="@MeshInstance3D@74" type="MeshInstance3D" parent="." unique_id=249430200]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.2, -0.2)
+material_override = SubResource("StandardMaterial3D_y85hh")
+mesh = SubResource("CylinderMesh_rahfd")
+
+[node name="@MeshInstance3D@75" type="MeshInstance3D" parent="." unique_id=906382342]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.2, -0.265)
+material_override = SubResource("StandardMaterial3D_du5he")
+mesh = SubResource("CylinderMesh_w6dy0")

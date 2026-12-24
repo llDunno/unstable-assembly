@@ -1,0 +1,108 @@
+{
+ "id": "bot_track",
+ "name": "Track bottoms",
+ "slot": "bottom",
+ "palette": [
+  "second",
+  "main",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": "torso_l",
+   "cut": {
+    "ref": "spine_01",
+    "axis": "z",
+    "d": 0.0,
+    "keep": "below"
+   }
+  },
+  {
+   "region": "thigh"
+  },
+  {
+   "region": "calf",
+   "cut": {
+    "ref": "calf",
+    "axis": "bone",
+    "at": 0.9,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.018,
+  "torso_l": 0.012,
+  "thigh": 0.05,
+  "calf": 0.042
+ },
+ "round": {
+  "thigh": 0.55,
+  "calf": 0.7
+ },
+ "smooth": 20,
+ "min_gap": 0.01,
+ "wsmooth": 4,
+ "bands": {
+  "waist": {
+   "len": 0.05,
+   "ease": 0.013,
+   "role": "trim",
+   "fade": 0.03
+  },
+  "leg": {
+   "len": 0.05,
+   "ease": 0.012,
+   "role": "trim",
+   "fade": 0.035
+  }
+ },
+ "folds": {
+  "drape": 0.0022,
+  "noise": 0.0016,
+  "creases": [
+   {
+    "bone": "calf",
+    "bend": [
+     0,
+     1,
+     0
+    ],
+    "amp": 0.006,
+    "width": 0.1
+   },
+   {
+    "bone": "thigh",
+    "bend": [
+     0,
+     -1,
+     0
+    ],
+    "amp": 0.005,
+    "width": 0.1
+   }
+  ]
+ },
+ "hide_margin": {
+  "waist": 0.0,
+  "leg": 0.04
+ },
+ "roles": {
+  "torso_l": "main",
+  "thigh": "main",
+  "calf": "main"
+ },
+ "rules": [],
+ "flare": {
+  "thigh": [
+   -0.014,
+   0.0
+  ],
+  "calf": [
+   0.0,
+   -0.012
+  ]
+ },
+ "relax": 40,
+ "keep": 0.8
+}

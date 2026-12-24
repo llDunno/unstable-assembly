@@ -1,0 +1,160 @@
+{
+ "id": "out_rain",
+ "name": "Rain jacket",
+ "slot": "outerwear",
+ "palette": [
+  "second",
+  "main",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": [
+    "torso_u",
+    "neck"
+   ],
+   "cut": {
+    "ref": "neck_01",
+    "axis": "tilt",
+    "slope": 0.3,
+    "d": 0.035,
+    "keep": "below"
+   }
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "pelvis",
+    "axis": "z",
+    "d": 0.0,
+    "keep": "above"
+   }
+  },
+  {
+   "region": "arm_u"
+  },
+  {
+   "region": "arm_l",
+   "cut": {
+    "ref": "lowerarm",
+    "axis": "bone",
+    "at": 0.94,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.06,
+  "torso_u": 0.06,
+  "torso_l": 0.062,
+  "thigh": 0.066,
+  "arm_u": 0.062,
+  "arm_l": 0.056,
+  "neck": 0.04
+ },
+ "round": {
+  "arm_u": 0.5,
+  "arm_l": 0.45
+ },
+ "round_max": 0.02,
+ "smooth": 20,
+ "min_gap": 0.016,
+ "keep": 0.3,
+ "wsmooth": 4,
+ "bands": {
+  "arm": {
+   "len": 0.04,
+   "ease": 0.03,
+   "role": "trim",
+   "fade": 0.03
+  }
+ },
+ "collar": {
+  "type": "hood",
+  "h": 0.05,
+  "flare": 0.03,
+  "back_h": 0.11,
+  "back_out": 0.07,
+  "drop": 0.03,
+  "back_drop": 0.16,
+  "thick": 0.007,
+  "role": "main",
+  "rings": 4,
+  "n": 28,
+  "sink": 0.01
+ },
+ "patches": [
+  {
+   "ref": "spine_03",
+   "dx": 0.0,
+   "dz": -0.2,
+   "w": 0.02,
+   "h": 0.6,
+   "rise": 0.005,
+   "role": "trim",
+   "face": "front",
+   "abs_x": true
+  },
+  {
+   "ref": "pelvis",
+   "dx": 0.13,
+   "dz": 0.02,
+   "w": 0.11,
+   "h": 0.12,
+   "rise": 0.006,
+   "role": "second",
+   "face": "front",
+   "abs_x": true,
+   "mirror": true,
+   "chamfer": 0.015
+  }
+ ],
+ "folds": {
+  "drape": 0.0035,
+  "noise": 0.002,
+  "count": 5,
+  "count_torso": 9,
+  "creases": [
+   {
+    "bone": "lowerarm",
+    "bend": [
+     0,
+     -1,
+     0
+    ],
+    "amp": 0.007,
+    "width": 0.09,
+    "count": 3
+   }
+  ]
+ },
+ "hide_margin": {
+  "arm": 0.05,
+  "waist": 0.04,
+  "hem": 0.0
+ },
+ "roles": {
+  "torso_u": "main",
+  "torso_l": "main",
+  "thigh": "main",
+  "arm_u": "main",
+  "arm_l": "main",
+  "neck": "main"
+ },
+ "rules": [],
+ "relax": 90,
+ "skirt": {
+  "loop": "waist",
+  "pick": "lowest",
+  "len": 0.22,
+  "flare": 0.08,
+  "rings": 3,
+  "thigh_mix": 0.5,
+  "role": "main",
+  "flare_pow": 0.8,
+  "ring_n": 28
+ }
+}

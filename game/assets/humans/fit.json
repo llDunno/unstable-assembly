@@ -1,0 +1,159 @@
+{
+ "_comment": "Where the wardrobe's rigid accessories sit on the human bodies: per attachment point (and per item where it differs) a scale about the point and an offset in the item frame (metres; x left, y up, z forward). Made for the KayKit heads, the humans need smaller hats and glasses. Tools: game/tests/c1_shot.gd --scene=accs.",
+ "points": {
+  "head_top": {
+   "s": 0.88,
+   "off": [
+    0,
+    -0.012,
+    0.0
+   ]
+  },
+  "hair": {
+   "s": 0.64,
+   "off": [
+    0,
+    0,
+    0
+   ]
+  },
+  "face": {
+   "s": 0.74,
+   "off": [
+    0,
+    -0.026,
+    0.004
+   ]
+  },
+  "neck": {
+   "s": 0.82,
+   "off": [
+    0,
+    0,
+    0
+   ]
+  },
+  "chest": {
+   "s": 0.62,
+   "off": [
+    0,
+    0.08,
+    0.04
+   ]
+  },
+  "back": {
+   "s": 0.78,
+   "off": [
+    0,
+    0.08,
+    -0.03
+   ]
+  },
+  "shoulder_l": {
+   "s": 0.8,
+   "off": [
+    -0.02,
+    -0.01,
+    0
+   ]
+  },
+  "shoulder_r": {
+   "s": 0.8,
+   "off": [
+    0.02,
+    -0.01,
+    0
+   ]
+  },
+  "waist_front": {
+   "s": 0.8,
+   "off": [
+    0,
+    0,
+    0.02
+   ]
+  },
+  "waist_back": {
+   "s": 0.8,
+   "off": [
+    0,
+    0,
+    -0.02
+   ]
+  },
+  "hand_l": {
+   "s": 1,
+   "off": [
+    0,
+    0,
+    0
+   ]
+  },
+  "hand_r": {
+   "s": 1,
+   "off": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "items": {
+  "neck_headphones": {
+   "s": 0.7,
+   "off": [
+    0,
+    0.075,
+    0.0
+   ]
+  },
+  "head_beanie": {
+   "s": 0.8,
+   "off": [
+    0,
+    0.024,
+    0.0
+   ]
+  },
+  "face_goggles": {
+   "s": 0.74,
+   "off": [
+    0,
+    -0.036,
+    0.004
+   ]
+  },
+  "face_eyepatch": {
+   "s": 0.62,
+   "off": [
+    0,
+    -0.03,
+    0.004
+   ]
+  },
+  "neck_scarf": {
+   "s": 1.0,
+   "off": [
+    0,
+    0.035,
+    0.0
+   ]
+  },
+  "neck_lanyard": {
+   "s": 1.0,
+   "off": [
+    0,
+    0.02,
+    0.01
+   ]
+  },
+  "waist_belt": {
+   "s": 1.08,
+   "off": [
+    0,
+    0.0,
+    0.012
+   ]
+  }
+ }
+}

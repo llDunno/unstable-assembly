@@ -1,0 +1,34 @@
+# Trailer cut list. One shot per line:  id  start_s  duration_s  [key=value ...]
+# start/duration are on the 0.5 s beat grid (120 BPM). Raw files hold 0.5 s handles each side.
+# keys: off=seconds into raw file where the cut begins (default 0.5; slide within 0..handle)
+#       cap="TEXT" cs= ce=  caption and its on/off time relative to the shot start
+#       cpos=  caption place: bl (bottom left, default) br tl tr bc tc cc ; per shot, chosen to stay off the action
+#       tail=seconds of the shot's own sound allowed to run under the next shot (max 0.5)
+#       zoom=end_zoom  slow push-in (1.0 -> value) on the frame centre
+#       gain=extra dB on the shot's game audio
+# The act anchors 8 / 20 / 32 / 44 / 47 / 50 / 57 s are fixed by the music bed (game/tools_dev/gen_trailer_music.py).
+# A3 (catapult) is dropped and D3 (raft at water level) is dropped: see docs/TRAILER.md.
+A1 0.0   2.0
+A2 2.0   2.5  tail=0.5
+A4 4.5   3.5
+B1 8.0   3.0  cap="BUILD ANYTHING" cs=0.4 ce=2.7 cpos=tr
+B2 11.0  2.0
+B3 13.0  2.0
+B4 15.0  3.0  cap="WIRE IT. DRIVE IT." cs=0.4 ce=2.8 cpos=tl
+B5 18.0  2.0
+C1 20.0  4.0  cap="RUN A FACTORY" cs=0.4 ce=3.6 cpos=tl
+C2 24.0  2.0
+C3 26.0  2.5
+C4 28.5  3.5
+D1 32.0  2.0  cap="20+ MODES" cs=0.2 ce=1.8 cpos=bl
+D2 34.0  3.5  off=0.0
+D4 37.5  4.0  off=0.0
+D5 41.5  2.5  off=1.0
+D6 44.0  3.0
+D7 47.0  1.5  tail=0.5 off=0.2
+D8 48.5  1.5
+E1 50.0  2.0
+E4 52.0  1.5  off=0.3 cap="BREAK IT ALL" cs=0.2 ce=1.45 cpos=tl
+E2 53.5  2.0  tail=0.5
+E3 55.5  1.5  tail=0.5 off=0.2
+F1 57.0  3.0

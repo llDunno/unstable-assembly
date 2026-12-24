@@ -1,0 +1,61 @@
+{
+ "id": "shoe_trainers",
+ "name": "Trainers",
+ "slot": "shoes",
+ "palette": [
+  "trim",
+  "second",
+  "main"
+ ],
+ "cover": [
+  {
+   "region": "foot"
+  },
+  {
+   "region": "calf",
+   "cut": {
+    "ref": "calf",
+    "axis": "bone",
+    "at": 0.9,
+    "keep": "dist"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.011,
+  "foot": 0.011,
+  "calf": 0.03
+ },
+ "smooth": 6,
+ "min_gap": 0.007,
+ "floor_z": -0.0095,
+ "shoe": {
+  "sole_h": 0.024,
+  "sole_out": 0.005,
+  "toe_up": 0.01,
+  "toe_out": 0.007
+ },
+ "bands": {
+  "leg": {
+   "len": 0.022,
+   "ease": 0.032,
+   "role": "main",
+   "fade": 0.01
+  }
+ },
+ "hide_margin": {
+  "leg": 0.0
+ },
+ "roles": {
+  "foot": "main",
+  "calf": "main"
+ },
+ "rules": [
+  {
+   "role": "second",
+   "below_z": 0.0245
+  }
+ ],
+ "wsmooth": 6,
+ "inner_shell": true
+}

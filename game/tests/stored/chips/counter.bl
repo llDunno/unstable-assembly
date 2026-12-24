@@ -1,0 +1,17 @@
+--@inputs Add Reset
+--@outputs Count Text:string
+-- Wire a button to Add and a screen's Text input to Text.
+state.count = state.count or 0
+
+local function show()
+  outputs.Count = state.count
+  outputs.Text = "Count: " .. state.count
+end
+
+function on_input(name, value)
+  if name == "Add" and value ~= 0 then state.count = state.count + 1 end
+  if name == "Reset" and value ~= 0 then state.count = 0 end
+  show()
+end
+
+show()

@@ -1,0 +1,17 @@
+{
+ "doc": "Factory machines and recipes (docs/FACTORY.md section 4). Machines: logic = how it behaves (drill, recipe, hopper, sorter, store; a new machine that cooks recipes needs no code, only a row here and recipes), gadget = GadgetDefs kind and prop id, optional desc, ins and outs = extra wire ports, heat_rate = heat seconds burned per second of work (burners), power_kw = demand when electric (see DESIGN.md), in_cap/out_cap = items per item type held, fuel_cap = fuel items held. Recipes: machine, in/out = item -> count, time = seconds at full speed. Other teams add files in data/factory/*.json with the same two sections; entries are merged by id.",
+ "machines": {
+  "drill":   {"name": "Drill",   "logic": "drill", "gadget": "f_drill",   "burner": true, "heat_rate": 0.8, "power_kw": 20, "out_cap": 20, "fuel_cap": 10, "time": 4.0, "depth": 16},
+  "smelter": {"name": "Smelter", "logic": "recipe", "gadget": "f_smelter", "burner": true, "heat_rate": 1.0, "power_kw": 40, "in_cap": 20, "out_cap": 20, "fuel_cap": 10},
+  "hopper":  {"name": "Hopper",  "logic": "hopper", "gadget": "f_hopper",  "out_cap": 40},
+  "sorter":  {"name": "Sorter",  "logic": "sorter", "gadget": "f_sorter",  "power_kw": 2, "rate": 1.0},
+  "bin":     {"name": "Bin",     "logic": "store",  "gadget": "f_bin",     "cap": 240, "rate": 5.0}
+ },
+ "recipes": [
+  {"id": "iron_plate",   "machine": "smelter", "in": {"iron_ore": 1},   "out": {"iron_plate": 1},   "time": 4.0},
+  {"id": "copper_plate", "machine": "smelter", "in": {"copper_ore": 1}, "out": {"copper_plate": 1}, "time": 4.0},
+  {"id": "glass",        "machine": "smelter", "in": {"sand": 1},       "out": {"glass": 1},        "time": 5.0},
+  {"id": "brick",        "machine": "smelter", "in": {"clay": 1},       "out": {"brick": 1},        "time": 5.0},
+  {"id": "charcoal",     "machine": "smelter", "in": {"log": 1},        "out": {"charcoal": 1},     "time": 6.0}
+ ]
+}

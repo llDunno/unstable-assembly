@@ -1,0 +1,51 @@
+{
+ "id": "glove_rubber",
+ "name": "Rubber gloves",
+ "slot": "gloves",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": "hand"
+  },
+  {
+   "region": "arm_l",
+   "cut": {
+    "ref": "lowerarm",
+    "axis": "bone",
+    "at": 0.3,
+    "keep": "dist"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.006,
+  "hand": 0.006,
+  "arm_l": 0.014
+ },
+ "smooth": 3,
+ "min_gap": 0.0045,
+ "round": {
+  "arm_l": 0.5
+ },
+ "round_max": 0.02,
+ "bands": {
+  "arm": {
+   "len": 0.05,
+   "ease": 0.026,
+   "role": "trim",
+   "fade": 0.03
+  }
+ },
+ "hide_margin": {
+  "arm": 0.0
+ },
+ "roles": {
+  "hand": "main",
+  "arm_l": "main"
+ },
+ "rules": []
+}

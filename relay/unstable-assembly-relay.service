@@ -1,0 +1,20 @@
+[Unit]
+Description=Unstable Assembly join-code relay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=unstable-assembly-relay
+WorkingDirectory=/opt/unstable-assembly-relay
+ExecStart=/opt/unstable-assembly-relay/unstable-assembly-relay.x86_64 --headless -- --relay --config=/opt/unstable-assembly-relay/relay.cfg
+Restart=always
+RestartSec=3
+# the relay needs nothing but UDP sockets
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target

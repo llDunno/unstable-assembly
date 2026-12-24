@@ -1,0 +1,26 @@
+# engine, asset sources, Blender and agents' work copies (see README for how to restore them)
+.tools/
+game/.godot/
+build/
+# test output
+*.log
+c_logs/
+.b_net_logs/
+.soak/
+scratch/
+shots/
+shot_*.png
+.d_logs/
+__pycache__/
+*.m3
+n_logs/
+.preal/
+.pshot/
+.m_logs/
+.m_net_logs/
+.l4_flags/
+.l4_logs/
+deliver/
+.l0_logs/
+trailer_out/
+tools/gun_models/out/

@@ -1,0 +1,54 @@
+{
+ "id": "glove_fingerless",
+ "name": "Fingerless gloves",
+ "slot": "gloves",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": "hand",
+   "cut": {
+    "ref": "hand",
+    "axis": "x_abs",
+    "d": 0.16,
+    "keep": "inner"
+   }
+  },
+  {
+   "region": "arm_l",
+   "cut": {
+    "ref": "lowerarm",
+    "axis": "bone",
+    "at": 0.7,
+    "keep": "dist"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.006,
+  "hand": 0.0065,
+  "arm_l": 0.014
+ },
+ "smooth": 2,
+ "min_gap": 0.0045,
+ "bands": {
+  "arm": {
+   "len": 0.04,
+   "ease": 0.018,
+   "role": "trim",
+   "fade": 0.02
+  }
+ },
+ "hide_margin": {
+  "arm": 0.0,
+  "fingers": 0.0
+ },
+ "roles": {
+  "hand": "main",
+  "arm_l": "main"
+ },
+ "rules": []
+}

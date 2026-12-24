@@ -1,0 +1,18 @@
+--@outputs Red Yellow Green
+-- Wire the three outputs to lamps.
+local phases = { {"Green", 4}, {"Yellow", 1.5}, {"Red", 4} }
+state.i = state.i or 1
+
+local function show()
+  for _, p in ipairs(phases) do outputs[p[1]] = 0 end
+  local cur = phases[state.i]
+  outputs[cur[1]] = 1
+  timer("next", cur[2], false)
+end
+
+function on_timer(name)
+  state.i = state.i % #phases + 1
+  show()
+end
+
+show()

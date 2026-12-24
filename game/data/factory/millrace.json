@@ -1,0 +1,32 @@
+{
+ "doc": "Millrace (docs/FACTORY.md): the goods of the Lighthouse, farm products and food, and the machines of tiers 2 to 4. A recipe's `tier` is the Millrace tier that unlocks it (Sandbox has every tier). `heal` makes a crate of the item edible (E eats one). Machines with logic 'anchor' (the chunk loader) and 'board' (the orders board) have their own behaviour in AnchorManager and the mode.",
+ "items": {
+  "steel":         {"name": "Steel",         "color": "#7d8794", "shape": "plate", "mat": "metal",   "mass": 1.1},
+  "concrete":      {"name": "Concrete",      "color": "#a9aaa6", "shape": "brick", "mat": "stone",   "mass": 1.2},
+  "stamped_part":  {"name": "Stamped part",  "color": "#5f8fb8", "shape": "plate", "mat": "metal",   "mass": 1.2},
+  "wheat":         {"name": "Wheat",         "color": "#d6b84a", "shape": "pile",  "mat": "plant",   "mass": 0.3, "fuel": 6},
+  "potato":        {"name": "Potato",        "color": "#b69a62", "shape": "lump",  "mat": "food",    "mass": 0.5},
+  "carrot":        {"name": "Carrot",        "color": "#ee7d22", "shape": "lump",  "mat": "food",    "mass": 0.4, "heal": 6},
+  "flour":         {"name": "Flour",         "color": "#efe8d6", "shape": "pile",  "mat": "food",    "mass": 0.4},
+  "bread":         {"name": "Bread",         "color": "#c98a45", "shape": "brick", "mat": "food",    "mass": 0.4, "heal": 25},
+  "stew":          {"name": "Stew",          "color": "#a9532f", "shape": "pile",  "mat": "food",    "mass": 0.6, "heal": 40}
+ },
+ "machines": {
+  "depot":     {"name": "Depot",     "logic": "store",  "gadget": "f_depot",     "cap": 4000, "rate": 6.0, "tier": 1, "desc": "A big store. In Millrace everything in every depot is the company's stock: the spawn menu, the orders and the Lighthouse take from it."},
+  "mill":      {"name": "Mill",      "logic": "recipe", "gadget": "f_mill",      "burner": false, "power_kw": 10, "in_cap": 40, "out_cap": 40, "tier": 2},
+  "oven":      {"name": "Oven",      "logic": "recipe", "gadget": "f_oven",      "burner": true, "heat_rate": 0.8, "power_kw": 20, "in_cap": 20, "out_cap": 20, "fuel_cap": 10, "tier": 2},
+  "foundry":   {"name": "Foundry",   "logic": "recipe", "gadget": "f_foundry",   "burner": true, "heat_rate": 1.0, "power_kw": 60, "in_cap": 20, "out_cap": 20, "fuel_cap": 10, "tier": 3},
+  "press":     {"name": "Press",     "logic": "recipe", "gadget": "f_press",     "burner": false, "power_kw": 30, "in_cap": 20, "out_cap": 20, "tier": 4},
+  "anchor":    {"name": "Anchor",    "logic": "anchor", "gadget": "f_anchor",    "burner": true, "heat_rate": 0.1, "power_kw": 5, "fuel_cap": 200, "tier": 2,
+                "outs": [["State", "number"], ["Hours", "number"]],
+                "desc": "Keeps the 64 x 64 block area around it working while nobody is near and while the server is empty (at most 8 hours). Burns 1 coal in 4 minutes or runs on power; without either the area sleeps and nothing is lost."}
+ },
+ "recipes": [
+  {"id": "concrete",     "machine": "assembler", "in": {"sand": 2, "gravel": 2, "clay": 1},     "out": {"concrete": 4},      "time": 6.0, "tier": 3},
+  {"id": "steel",        "machine": "foundry",   "in": {"iron_plate": 2},                       "out": {"steel": 1},         "time": 6.0, "tier": 3},
+  {"id": "stamped_part", "machine": "press",     "in": {"steel": 2, "gear": 1},                 "out": {"stamped_part": 2},  "time": 8.0, "tier": 4},
+  {"id": "flour",        "machine": "mill",      "in": {"wheat": 2},                            "out": {"flour": 1},         "time": 3.0, "tier": 2},
+  {"id": "bread",        "machine": "oven",      "in": {"flour": 2},                            "out": {"bread": 1},         "time": 6.0, "tier": 2},
+  {"id": "stew",         "machine": "oven",      "in": {"potato": 1, "carrot": 1},              "out": {"stew": 1},          "time": 8.0, "tier": 2}
+ ]
+}

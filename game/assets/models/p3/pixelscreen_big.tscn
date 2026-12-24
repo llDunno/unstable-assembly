@@ -1,0 +1,96 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_26fw1"]
+albedo_color = Color(0.09, 0.1, 0.13, 1)
+metallic = 0.2
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="BoxMesh_c3sj3"]
+size = Vector3(0.8, 0.08, 0.45)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xqt56"]
+albedo_color = Color(0.3, 0.32, 0.38, 1)
+metallic = 0.2
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="BoxMesh_dqma3"]
+size = Vector3(0.22, 0.02, 0.14)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g81kq"]
+albedo_color = Color(0.2, 0.22, 0.3, 1)
+metallic = 0.2
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="BoxMesh_4q0si"]
+size = Vector3(2.5, 1.9, 0.37)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c54yl"]
+albedo_color = Color(0.16000001, 0.176, 0.24000001, 1)
+metallic = 0.2
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="BoxMesh_i1moo"]
+size = Vector3(2, 1.52, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8yiwl"]
+albedo_color = Color(0.09, 0.1, 0.13, 1)
+metallic = 0.2
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="BoxMesh_xnx3s"]
+size = Vector3(2.24, 1.7, 0.02)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ddaq"]
+albedo_color = Color(0.02, 0.03, 0.05, 1)
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="BoxMesh_t632w"]
+size = Vector3(2.16, 1.62, 0.01)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_giwox"]
+albedo_color = Color(0.3, 1, 0.45, 1)
+metallic = 0.2
+roughness = 0.55
+emission_enabled = true
+emission = Color(0.3, 1, 0.45, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_xq61f"]
+size = Vector3(0.1, 0.03, 0.02)
+
+[node name="pixelscreen_big" type="Node3D" unique_id=1178988983]
+
+[node name="@MeshInstance3D@46" type="MeshInstance3D" parent="." unique_id=1555831454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+material_override = SubResource("StandardMaterial3D_26fw1")
+mesh = SubResource("BoxMesh_c3sj3")
+
+[node name="@MeshInstance3D@47" type="MeshInstance3D" parent="." unique_id=384073666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, 0)
+material_override = SubResource("StandardMaterial3D_xqt56")
+mesh = SubResource("BoxMesh_dqma3")
+
+[node name="@MeshInstance3D@48" type="MeshInstance3D" parent="." unique_id=1598770077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0.04)
+material_override = SubResource("StandardMaterial3D_g81kq")
+mesh = SubResource("BoxMesh_4q0si")
+
+[node name="@MeshInstance3D@49" type="MeshInstance3D" parent="." unique_id=1811215759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0.165)
+material_override = SubResource("StandardMaterial3D_c54yl")
+mesh = SubResource("BoxMesh_i1moo")
+
+[node name="@MeshInstance3D@50" type="MeshInstance3D" parent="." unique_id=731852230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, -0.157)
+material_override = SubResource("StandardMaterial3D_8yiwl")
+mesh = SubResource("BoxMesh_xnx3s")
+
+[node name="@MeshInstance3D@51" type="MeshInstance3D" parent="." unique_id=522777194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, -0.165)
+material_override = SubResource("StandardMaterial3D_5ddaq")
+mesh = SubResource("BoxMesh_t632w")
+
+[node name="@MeshInstance3D@52" type="MeshInstance3D" parent="." unique_id=1664650897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 0.145, -0.155)
+material_override = SubResource("StandardMaterial3D_giwox")
+mesh = SubResource("BoxMesh_xq61f")

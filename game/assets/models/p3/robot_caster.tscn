@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mmdsg"]
+albedo_color = Color(0.62, 0.64, 0.7, 1)
+metallic = 0.2
+roughness = 0.55
+
+[sub_resource type="SphereMesh" id="SphereMesh_kdyl2"]
+radius = 0.15
+height = 0.3
+radial_segments = 20
+rings = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4xc82"]
+albedo_color = Color(0.15, 0.15, 0.18, 1)
+metallic = 0.2
+roughness = 0.55
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vgcny"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.02
+radial_segments = 24
+
+[node name="robot_caster" type="Node3D" unique_id=1255266984]
+
+[node name="@MeshInstance3D@96" type="MeshInstance3D" parent="." unique_id=1275965390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+material_override = SubResource("StandardMaterial3D_mmdsg")
+mesh = SubResource("SphereMesh_kdyl2")
+
+[node name="@MeshInstance3D@97" type="MeshInstance3D" parent="." unique_id=189060863]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.15, 0)
+material_override = SubResource("StandardMaterial3D_4xc82")
+mesh = SubResource("CylinderMesh_vgcny")

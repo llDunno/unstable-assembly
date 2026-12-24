@@ -1,0 +1,46 @@
+{
+ "tabs": [
+  {"id": "weapons", "name": "Weapons"},
+  {"id": "ammo", "name": "Ammo"},
+  {"id": "build", "name": "Build"},
+  {"id": "gadgets", "name": "Gadgets"},
+  {"id": "power", "name": "Power-ups"},
+  {"id": "team", "name": "Team"}
+ ],
+ "items": {
+  "ammo:light": {"tab": "ammo", "name": "Light ammo", "desc": "One magazine of rounds for the Blaster, Repeater and Bee SMG.", "icon": "item:ammo:light"},
+  "ammo:shell": {"tab": "ammo", "name": "Shells", "desc": "Shells for the Scattergun.", "icon": "item:ammo:shell"},
+  "ammo:heavy": {"tab": "ammo", "name": "Heavy ammo", "desc": "Rounds for the Field Rifle and the Longshot.", "icon": "item:ammo:heavy"},
+  "ammo:boom": {"tab": "ammo", "name": "Rockets", "desc": "Three rockets for the Thumper.", "icon": "item:ammo:boom"},
+  "ammo:grenade": {"tab": "ammo", "name": "Grenade", "desc": "One grenade. You can hold three.", "icon": "item:ammo:grenade"},
+  "heal:bandage": {"tab": "ammo", "name": "Bandage", "desc": "Heals 25 HP when used.", "icon": "item:heal:bandage", "price": 20},
+  "build:reinforce": {"tab": "build", "name": "Reinforce", "desc": "Aim at one of your props, open the store, tap: double HP and a metal tint.", "icon": "tool:weld"},
+  "build:tar": {"tab": "build", "name": "Tar patch", "desc": "Aim at the ground: zombies on it move at half speed for 60 s.", "icon": "block:obsidian"},
+  "build:barrel": {"tab": "build", "name": "Explosive barrel", "desc": "Aim at the ground: a barrel that blows up when shot or chewed.", "icon": "prop:proto_barrel_c"},
+  "gadget:spike": {"tab": "gadgets", "name": "Spike piston", "desc": "Aim at the floor: stabs for 60 damage every 1.5 s.", "icon": "prop:dungeon_floor_tile_big_spikes"},
+  "gadget:gate": {"tab": "gadgets", "name": "Gate", "desc": "Players pass with {use}. Zombies must break 500 HP.", "icon": "prop:halloween_fence_gate"},
+  "gadget:shock": {"tab": "gadgets", "name": "Shock plate", "desc": "20 damage per second to zombies on it: 30 s on, 20 s to recharge.", "icon": "prop:gadget_plate"},
+  "gadget:alarm": {"tab": "gadgets", "name": "Alarm", "desc": "Sounds and warns the team when a zombie gets close.", "icon": "prop:gadget_speaker"},
+  "gadget:turret": {"tab": "gadgets", "name": "Turret", "desc": "Fires at the nearest zombie in range. Needs no ammo.", "icon": "prop:gadget_ranger"},
+  "gadget:chip": {"tab": "gadgets", "name": "Chip", "desc": "For your own wired traps.", "icon": "prop:gadget_chip", "prop": "gadget_chip"},
+  "gadget:ranger": {"tab": "gadgets", "name": "Ranger", "desc": "Distance sensor for wiring.", "icon": "prop:gadget_ranger", "prop": "gadget_ranger"},
+  "gadget:timer": {"tab": "gadgets", "name": "Timer", "desc": "Timer for wiring.", "icon": "prop:gadget_timer", "prop": "gadget_timer"},
+  "gadget:button": {"tab": "gadgets", "name": "Button", "desc": "Button for wiring.", "icon": "prop:gadget_button", "prop": "gadget_button"},
+  "power:second_wind": {"tab": "power", "name": "Second Wind", "desc": "One self-revive this wave when you go down.", "icon": "item:heal:medkit"},
+  "power:quick_hands": {"tab": "power", "name": "Quick Hands", "desc": "Reload and repair 50% faster for one wave.", "icon": "tool:weld"},
+  "power:flood_lights": {"tab": "power", "name": "Flood Lights", "desc": "Zombies are outlined for you for one wave.", "icon": "prop:gadget_lamp"},
+  "team:beacon_repair": {"tab": "team", "name": "Beacon repair", "desc": "Restores 250 HP to the Beacon.", "icon": "block:core_blue"},
+  "team:beacon_shield": {"tab": "team", "name": "Beacon shield", "desc": "The first 300 damage to the Beacon this wave is ignored.", "icon": "block:glass"},
+  "team:supply_drop": {"tab": "team", "name": "Supply drop", "desc": "Full ammunition for everyone.", "icon": "item:ammo:heavy"},
+  "team:recall": {"tab": "team", "name": "Recall", "desc": "Every downed or out player returns now.", "icon": "item:heal:medkit"},
+  "team:double_damage": {"tab": "team", "name": "Double damage", "desc": "Everyone deals double damage for one wave.", "icon": "weapon:launcher"}
+ },
+ "roles": {
+  "builder": {"name": "Builder", "blurb": "Holds the line.", "ability": "Instant Wall: a 3x2 m barrier for 20 s", "p1": "Repairs twice as fast", "p2": "+15 build points", "color": "f2a33a"},
+  "gunner": {"name": "Gunner", "blurb": "Raw damage.", "ability": "Overdrive: +40% damage for 6 s", "p1": "+15% weapon damage", "p2": "Ammunition costs half", "color": "d9544d"},
+  "medic": {"name": "Medic", "blurb": "Keeps everyone up.", "ability": "Heal Pulse: 40 HP to players within 6 m", "p1": "Revives in 2 s instead of 4", "p2": "Regenerates 2 HP/s, carries 2 bandages", "color": "8fb573"},
+  "engineer": {"name": "Engineer", "blurb": "Traps and turrets.", "ability": "Overclock: own traps and turrets 2x for 8 s", "p1": "Gadgets cost 25% less", "p2": "Turrets are tougher and reach further", "color": "4aa3d8"},
+  "guard": {"name": "Guard", "blurb": "Takes the hits.", "ability": "Taunt: zombies within 10 m go for you for 5 s", "p1": "150 HP", "p2": "30% less damage taken, melee knocks back", "color": "b58a5a"},
+  "scout": {"name": "Scout", "blurb": "Sees it coming.", "ability": "Flare: marks zombies within 25 m, +15% damage taken", "p1": "Marks pay 3 coins when the zombie dies", "p2": "Sees the next gates 30 s early", "color": "b07ad8"}
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "id": "bot_work",
+ "name": "Work trousers",
+ "slot": "bottom",
+ "palette": [
+  "second",
+  "main",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": "torso_l",
+   "cut": {
+    "ref": "spine_01",
+    "axis": "z",
+    "d": 0.0,
+    "keep": "below"
+   }
+  },
+  {
+   "region": "thigh"
+  },
+  {
+   "region": "calf",
+   "cut": {
+    "ref": "calf",
+    "axis": "bone",
+    "at": 0.9,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.014,
+  "torso_l": 0.01,
+  "thigh": 0.07,
+  "calf": 0.06
+ },
+ "round": {
+  "thigh": 0.85,
+  "calf": 0.95
+ },
+ "smooth": 20,
+ "min_gap": 0.008,
+ "wsmooth": 3,
+ "bands": {
+  "waist": {
+   "len": 0.03,
+   "ease": 0.011,
+   "role": "trim",
+   "fade": 0.02
+  },
+  "leg": {
+   "len": 0.02,
+   "ease": 0.022,
+   "fade": 0.03
+  }
+ },
+ "folds": {
+  "drape": 0.0035,
+  "noise": 0.0012,
+  "creases": [
+   {
+    "bone": "calf",
+    "bend": [
+     0,
+     1,
+     0
+    ],
+    "amp": 0.004,
+    "width": 0.08
+   },
+   {
+    "bone": "thigh",
+    "bend": [
+     0,
+     -1,
+     0
+    ],
+    "amp": 0.003,
+    "width": 0.09
+   }
+  ]
+ },
+ "hide_margin": {
+  "waist": 0.0,
+  "leg": 0.03
+ },
+ "roles": {
+  "torso_l": "main",
+  "thigh": "main",
+  "calf": "main"
+ },
+ "rules": [],
+ "patches": [],
+ "flare": {
+  "thigh": [
+   -0.012,
+   0.0
+  ],
+  "calf": [
+   0.0,
+   -0.012
+  ]
+ },
+ "round_max": 0.03,
+ "keep": 0.8,
+ "relax": 40
+}

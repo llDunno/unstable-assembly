@@ -1,0 +1,3 @@
+Textures in assets/factory/tex are resized (512 px) copies of CC0 materials from ambientCG (ambientcg.com, licence docs.ambientcg.com/license):
+Metal049A (metal_*), Bricks105 (brick_*), Asphalt031 (rubber_*), CorrugatedSteel009 (steel_*), Concrete034 (concrete_*).
+Models, belt tiles and item meshes are made by code (factory/factory_models.gd, tools_dev/gen_factory.gd) for this project.

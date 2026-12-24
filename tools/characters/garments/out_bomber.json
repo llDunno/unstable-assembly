@@ -1,0 +1,149 @@
+{
+ "id": "out_bomber",
+ "name": "Bomber",
+ "slot": "outerwear",
+ "palette": [
+  "second",
+  "main",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": [
+    "torso_u",
+    "neck"
+   ],
+   "cut": {
+    "ref": "neck_01",
+    "axis": "tilt",
+    "slope": 0.5,
+    "d": 0.03,
+    "keep": "below"
+   }
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "spine_01",
+    "axis": "z",
+    "d": -0.06,
+    "keep": "above"
+   }
+  },
+  {
+   "region": "arm_u"
+  },
+  {
+   "region": "arm_l",
+   "cut": {
+    "ref": "lowerarm",
+    "axis": "bone",
+    "at": 0.94,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.054,
+  "torso_u": 0.056,
+  "torso_l": 0.056,
+  "thigh": 0.06,
+  "arm_u": 0.058,
+  "arm_l": 0.054,
+  "neck": 0.036
+ },
+ "round": {
+  "arm_u": 0.5,
+  "arm_l": 0.45
+ },
+ "round_max": 0.02,
+ "smooth": 20,
+ "min_gap": 0.016,
+ "keep": 0.3,
+ "wsmooth": 4,
+ "bands": {
+  "arm": {
+   "len": 0.055,
+   "ease": 0.022,
+   "role": "trim",
+   "fade": 0.03
+  },
+  "waist": {
+   "len": 0.06,
+   "ease": 0.058,
+   "role": "trim",
+   "fade": 0.03
+  }
+ },
+ "collar": {
+  "type": "stand",
+  "h": 0.03,
+  "flare": 0.008,
+  "thick": 0.012,
+  "role": "trim",
+  "rings": 3,
+  "n": 30
+ },
+ "patches": [
+  {
+   "ref": "spine_03",
+   "dx": 0.0,
+   "dz": -0.13,
+   "w": 0.018,
+   "h": 0.42,
+   "rise": 0.005,
+   "role": "trim",
+   "face": "front",
+   "abs_x": true
+  },
+  {
+   "ref": "upperarm",
+   "dx": 0.0,
+   "dz": 0.03,
+   "dy": 0.0,
+   "w": 0.06,
+   "h": 0.07,
+   "rise": 0.006,
+   "role": "second",
+   "face": "side",
+   "mirror": true,
+   "chamfer": 0.01
+  }
+ ],
+ "folds": {
+  "drape": 0.0035,
+  "noise": 0.0018,
+  "count": 5,
+  "count_torso": 9,
+  "creases": [
+   {
+    "bone": "lowerarm",
+    "bend": [
+     0,
+     -1,
+     0
+    ],
+    "amp": 0.007,
+    "width": 0.09,
+    "count": 3
+   }
+  ]
+ },
+ "hide_margin": {
+  "arm": 0.05,
+  "waist": 0.04
+ },
+ "roles": {
+  "torso_u": "main",
+  "torso_l": "main",
+  "thigh": "main",
+  "arm_u": "main",
+  "arm_l": "main",
+  "neck": "main"
+ },
+ "rules": [],
+ "relax": 90
+}

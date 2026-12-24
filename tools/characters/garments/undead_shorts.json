@@ -1,0 +1,44 @@
+{
+ "id": "undead_shorts",
+ "name": "Torn shorts",
+ "slot": "bottom",
+ "regions": [
+  "torso_l",
+  "thigh"
+ ],
+ "bare": [
+  "thigh"
+ ],
+ "default_thickness": 0.03,
+ "thickness": {
+  "torso_l": 0.026,
+  "thigh": 0.036
+ },
+ "roles": {
+  "torso_l": "main",
+  "thigh": "main"
+ },
+ "rules": [
+  {
+   "role": "trim",
+   "near_edge": 0.012
+  }
+ ],
+ "tatter": {
+  "seed": 9,
+  "borders": [
+   "calf"
+  ],
+  "depth": 0.08,
+  "freq": 14,
+  "holes": 0.08,
+  "hole_size": 0.07
+ },
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "smooth": 24,
+ "min_gap": 0.016
+}

@@ -1,0 +1,35 @@
+{
+ "doc": "Millrace (docs/FACTORY.md sections 6 to 8): the five phases of the Lighthouse, the tiers they unlock, what the spawn menu costs in depot items, the orders board. goods = item -> amount. A machine's own tier is in data/factory/millrace.json (data/recipes.json machines are tier 1). Prices of ordinary props follow their mass: kg_per_item says how many kilograms one item of that material stands for.",
+ "first": {"goods": {"iron_plate": 20}},
+ "phases": [
+  {"name": "First light",         "goods": {"iron_plate": 100},                                                         "unlocks": "Tier 2: sorter, assembler, mill, oven, Anchor, Seed Bag and logic parts"},
+  {"name": "Gears and glass",     "goods": {"gear": 300, "glass": 200},                                                 "unlocks": "Tier 3: foundry (steel), concrete, vehicles"},
+  {"name": "Steel and concrete",  "goods": {"steel": 500, "concrete": 500},                                             "unlocks": "Tier 4: press (stamped parts)"},
+  {"name": "Stamped parts",       "goods": {"stamped_part": 200},                                                       "unlocks": "Tier 5: the beam"},
+  {"name": "The beam",            "goods": {"iron_plate": 200, "glass": 200, "brick": 200, "bread": 200, "steel": 200}, "unlocks": "The Lighthouse is lit"}
+ ],
+ "starter": {"stone": 40, "log": 40, "coal": 24},
+ "prices": {
+  "f_drill": {"stone": 6, "log": 4}, "f_smelter": {"stone": 12}, "f_hopper": {"stone": 6}, "f_bin": {"log": 6}, "f_depot": {"log": 12, "stone": 6},
+  "f_sorter": {"iron_plate": 3, "stone": 2}, "f_assembler": {"iron_plate": 12, "brick": 4}, "f_mill": {"iron_plate": 4, "log": 8}, "f_oven": {"stone": 10, "iron_plate": 2},
+  "f_foundry": {"iron_plate": 10, "brick": 10}, "f_press": {"iron_plate": 10, "gear": 6}, "f_anchor": {"iron_plate": 10, "glass": 4, "brick": 6},
+  "f_generator": {"iron_plate": 8, "brick": 4}, "f_pylon": {"iron_plate": 2}, "f_waterwheel": {"iron_plate": 4, "log": 8}, "f_splitter": {"iron_plate": 2}, "f_merger": {"iron_plate": 2}, "f_tunnel_in": {"iron_plate": 3}, "f_tunnel_out": {"iron_plate": 3},
+  "f_silo": {"iron_plate": 6, "brick": 4}, "f_loader": {"iron_plate": 10, "gear": 4}, "f_unloader": {"iron_plate": 10, "gear": 4}, "f_monitor": {"iron_plate": 4, "glass": 2}
+ },
+ "kg_per_item": {"wood": 1, "plant": 1, "cloth": 1, "food": 1, "stone": 2, "dirt": 2, "metal": 5, "glass": 1},
+ "pay_item": {"wood": "log", "plant": "log", "cloth": "log", "food": "log", "stone": "stone", "dirt": "stone", "metal": "iron_plate", "glass": "glass"},
+ "max_price": 200,
+ "tools": {"belt": 1, "seeds": 2},
+ "gadget_tier": 2,
+ "vehicle_tier": 3,
+ "orders": {
+  "slots": 3, "minutes": 20, "players_power": 0.7,
+  "pool": [
+   {"item": "iron_plate", "base": 20, "mark": 1.0, "tier": 1}, {"item": "copper_plate", "base": 20, "mark": 1.0, "tier": 1}, {"item": "glass", "base": 20, "mark": 1.0, "tier": 1},
+   {"item": "brick", "base": 20, "mark": 1.0, "tier": 1}, {"item": "flour", "base": 20, "mark": 1.0, "tier": 2}, {"item": "bread", "base": 10, "mark": 2.0, "tier": 2},
+   {"item": "gear", "base": 20, "mark": 2.0, "tier": 2}, {"item": "stew", "base": 10, "mark": 3.0, "tier": 2}, {"item": "steel", "base": 20, "mark": 3.0, "tier": 3},
+   {"item": "concrete", "base": 20, "mark": 2.0, "tier": 3}, {"item": "stamped_part", "base": 10, "mark": 6.0, "tier": 4}
+  ]
+ },
+ "survey_marks": 50
+}

@@ -1,0 +1,171 @@
+{
+ "id": "out_labcoat",
+ "name": "Lab coat",
+ "slot": "outerwear",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": [
+    "torso_u",
+    "neck"
+   ],
+   "cut": {
+    "ref": "neck_01",
+    "axis": "tilt",
+    "slope": 0.35,
+    "d": 0.03,
+    "keep": "below"
+   }
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "pelvis",
+    "axis": "z",
+    "d": 0.0,
+    "keep": "above"
+   }
+  },
+  {
+   "region": "arm_u"
+  },
+  {
+   "region": "arm_l",
+   "cut": {
+    "ref": "lowerarm",
+    "axis": "bone",
+    "at": 0.94,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.056,
+  "torso_u": 0.058,
+  "torso_l": 0.052,
+  "thigh": 0.058,
+  "arm_u": 0.064,
+  "arm_l": 0.056,
+  "neck": 0.034
+ },
+ "round": {
+  "arm_u": 0.5,
+  "arm_l": 0.45
+ },
+ "round_max": 0.02,
+ "smooth": 18,
+ "min_gap": 0.016,
+ "keep": 0.3,
+ "wsmooth": 8,
+ "bands": {
+  "arm": {
+   "len": 0.03,
+   "ease": 0.028,
+   "role": "trim",
+   "fade": 0.02
+  }
+ },
+ "collar": {
+  "type": "fold",
+  "h": 0.017,
+  "flare": 0.006,
+  "back_h": 0.024,
+  "back_out": 0.006,
+  "drop": 0.008,
+  "thick": 0.01,
+  "role": "main",
+  "rings": 3,
+  "n": 32,
+  "sink": 0.012
+ },
+ "skirt": {
+  "loop": "waist",
+  "pick": "lowest",
+  "len": 0.45,
+  "flare": 0.15,
+  "rings": 5,
+  "thigh_mix": 0.5,
+  "role": "main",
+  "flare_pow": 0.8,
+  "ring_n": 38
+ },
+ "patches": [
+  {
+   "ref": "spine_03",
+   "dx": 0.0,
+   "dz": -0.2,
+   "w": 0.014,
+   "h": 0.5,
+   "rise": 0.004,
+   "role": "trim",
+   "face": "front",
+   "abs_x": true
+  },
+  {
+   "ref": "spine_03",
+   "dx": 0.09,
+   "dz": -0.03,
+   "w": 0.07,
+   "h": 0.07,
+   "rise": 0.005,
+   "role": "second",
+   "face": "front",
+   "abs_x": true,
+   "chamfer": 0.012
+  },
+  {
+   "ref": "pelvis",
+   "dx": 0.13,
+   "dz": 0.035,
+   "w": 0.1,
+   "h": 0.1,
+   "rise": 0.005,
+   "role": "second",
+   "face": "front",
+   "abs_x": true,
+   "mirror": true,
+   "chamfer": 0.012
+  }
+ ],
+ "folds": {
+  "drape": 0.0035,
+  "noise": 0.0018,
+  "count": 5,
+  "count_torso": 9,
+  "creases": [
+   {
+    "bone": "lowerarm",
+    "bend": [
+     0,
+     -1,
+     0
+    ],
+    "amp": 0.006,
+    "width": 0.09,
+    "count": 3
+   }
+  ]
+ },
+ "hide_margin": {
+  "arm": 0.05,
+  "waist": 0.04,
+  "hem": 0.0
+ },
+ "roles": {
+  "torso_u": "main",
+  "torso_l": "main",
+  "thigh": "main",
+  "arm_u": "main",
+  "arm_l": "main",
+  "neck": "main"
+ },
+ "rules": [],
+ "relax": 90
+}

@@ -1,0 +1,50 @@
+{
+ "id": "glove_work",
+ "name": "Work gloves",
+ "slot": "gloves",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": "hand"
+  },
+  {
+   "region": "arm_l",
+   "cut": {
+    "ref": "lowerarm",
+    "axis": "bone",
+    "at": 0.62,
+    "keep": "dist"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.006,
+  "hand": 0.0065,
+  "arm_l": 0.02
+ },
+ "smooth": 3,
+ "min_gap": 0.0045,
+ "round": {
+  "arm_l": 0.5
+ },
+ "bands": {
+  "arm": {
+   "len": 0.045,
+   "ease": 0.022,
+   "role": "trim",
+   "fade": 0.02
+  }
+ },
+ "hide_margin": {
+  "arm": 0.0
+ },
+ "roles": {
+  "hand": "main",
+  "arm_l": "main"
+ },
+ "rules": []
+}

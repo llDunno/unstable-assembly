@@ -1,0 +1,4399 @@
+[
+ {
+  "id": "epic_synth_orchestral_music",
+  "title": "Epic Synth/Orchestral Music",
+  "author": "Bertsz",
+  "page_url": "https://freesound.org/people/Bertsz/sounds/545459/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "FLAC 44.1 kHz/24-bit stereo",
+  "duration": "1:14.212",
+  "size": "13.8 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "trailer",
+   "win screen"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mood:dark",
+   "mode:trailer",
+   "mode:win",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "trailer",
+  "notes": "Closest natural length to a 60 second cut. A calm opening is not described on the page."
+ },
+ {
+  "id": "warm_synth_piano_build_up",
+  "title": "Warm synth piano build up",
+  "author": "SamsterBirdies",
+  "page_url": "https://freesound.org/people/SamsterBirdies/sounds/833487/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "FLAC 44.1 kHz/16-bit stereo",
+  "duration": "1:15.424",
+  "size": "5.0 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "trailer (calm opening)",
+   "menu"
+  ],
+  "tags": [
+   "mood:melancholic",
+   "mode:trailer",
+   "mode:menu",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "trailer",
+  "notes": "The only confirmed full-length track whose page describes a build-up. The author says it resembles some Minecraft Nether music, so compare before using it in a block-building game trailer. May need a heavier track joined on for the finish."
+ },
+ {
+  "id": "epic_orchestra",
+  "title": "Epic Orchestra",
+  "author": "edtijo",
+  "page_url": "https://freesound.org/people/edtijo/sounds/218744/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/32-bit stereo",
+  "duration": "3:37.151",
+  "size": "73.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "trailer",
+   "battle royale endgame"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mode:trailer",
+   "mode:royale",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "trailer",
+  "notes": "Cello, choir and piano; 135 ratings. Long enough to cut from. Whether it builds is not stated, and the energy level is a guess. Only some of its 52 comments were visible."
+ },
+ {
+  "id": "cyberpunk_trailer",
+  "title": "cyberpunk_trailer",
+  "author": "Bertsz",
+  "page_url": "https://freesound.org/people/Bertsz/sounds/672785/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [
+   "cyberpunk_trailer.flac"
+  ],
+  "format": "FLAC 48 kHz/24-bit stereo",
+  "duration": "1:54.462",
+  "size": "21.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "trailer",
+   "battle royale endgame"
+  ],
+  "tags": [
+   "mood:dark",
+   "place:city",
+   "mode:trailer",
+   "mode:royale",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "trailer",
+  "notes": "Written as trailer music with brass stabs. May be too dark for a clean daylight look."
+ },
+ {
+  "id": "hybrid_action_music_01",
+  "title": "Hybrid Action Music 01",
+  "author": "Magmi.Soundtracks",
+  "page_url": "https://freesound.org/people/Magmi.Soundtracks/sounds/507747/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "3:08.598",
+  "size": "31.7 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "trailer",
+   "shooter and round modes"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mood:tense",
+   "mode:trailer",
+   "mode:shooter",
+   "mode:royale",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "trailer",
+  "notes": "Made with samples in FL Studio; the page does not name the sample sources."
+ },
+ {
+  "id": "unpretentious_reveal",
+  "title": "Unpretentious Reveal",
+  "author": "SondreDrakensson",
+  "page_url": "https://freesound.org/people/SondreDrakensson/sounds/529380/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "MP3 320 kbps 44.1 kHz stereo",
+  "duration": "0:59.416",
+  "size": "2.3 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "trailer",
+   "menu"
+  ],
+  "tags": [
+   "mood:calm",
+   "mood:neutral",
+   "mode:trailer",
+   "mode:menu",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "trailer",
+  "notes": "Clean promo tone, almost exactly 60 seconds. MP3 only; no big finish described."
+ },
+ {
+  "id": "unpretentious_reveal_no_drums",
+  "title": "Unpretentious Reveal (no drums)",
+  "author": "SondreDrakensson",
+  "page_url": "https://freesound.org/people/SondreDrakensson/sounds/529381/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "MP3 320 kbps 44.1 kHz stereo",
+  "duration": "0:59.416",
+  "size": "2.3 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "trailer (calm opening)",
+   "menu"
+  ],
+  "tags": [
+   "mood:calm",
+   "mood:neutral",
+   "mode:trailer",
+   "mode:menu",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "trailer",
+  "notes": "Alternate version of the track above, same length, so the drums can be brought in as the lift."
+ },
+ {
+  "id": "cinematic_build_wav",
+  "title": "Cinematic Build.wav",
+  "author": "DeVern",
+  "page_url": "https://freesound.org/people/DeVern/sounds/341652/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [
+   "Cinematic Build.wav"
+  ],
+  "format": "WAV 44.1 kHz/32-bit stereo",
+  "duration": "0:11.160",
+  "size": "3.8 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "trailer (join between two sections)",
+   "round start"
+  ],
+  "tags": [
+   "mood:tense",
+   "mode:trailer",
+   "mode:royale",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "trailer",
+  "notes": "Percussion build with timpani and gong; 59 ratings. DeVern's Sound Design Trailer is NOT CC0, so use only this page."
+ },
+ {
+  "id": "our_expanse",
+  "title": "Our expanse",
+  "author": "Bobjt",
+  "page_url": "https://opengameart.org/content/our-expanse",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [],
+  "format": "MP3 and OGG",
+  "duration": null,
+  "size": "OGG 4.5 MB",
+  "bpm": null,
+  "loops": "Loop and with-tail versions",
+  "login_needed": false,
+  "use_for": [
+   "trailer",
+   "menu"
+  ],
+  "tags": [
+   "mood:calm",
+   "mood:upbeat",
+   "mode:trailer",
+   "mode:menu",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "trailer",
+  "notes": "Reported as calm vibes, then a cosmic build and an energetic transition: the exact shape wanted. A web search summary of its page also said CC0. Open this page first."
+ },
+ {
+  "id": "corrupted_minds",
+  "title": "Corrupted Minds",
+  "author": "vitalezzz",
+  "page_url": "https://opengameart.org/content/corrupted-minds",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "corrupted_minds.wav"
+  ],
+  "format": "MP3, WAV, FLAC",
+  "duration": null,
+  "size": "WAV 52.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "trailer"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mode:trailer",
+   "mode:royale",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "trailer",
+  "notes": ""
+ },
+ {
+  "id": "storm_chasers",
+  "title": "Storm Chasers",
+  "author": "Eldritch Grim",
+  "page_url": "https://opengameart.org/content/storm-chasers",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "the_storm_chasers.wav"
+  ],
+  "format": "WAV",
+  "duration": null,
+  "size": "15 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "trailer"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mood:tense",
+   "mode:trailer",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "trailer",
+  "notes": "The author names a commercial trailer track as inspiration."
+ },
+ {
+  "id": "generic_trailer_music",
+  "title": "Generic trailer music",
+  "author": "Emma_MA",
+  "page_url": "https://opengameart.org/content/generic-trailer-music",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "Generic Trailer Music.mp3"
+  ],
+  "format": "MP3",
+  "duration": null,
+  "size": "3.9 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "trailer"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mode:trailer",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "trailer",
+  "notes": "MP3 only."
+ },
+ {
+  "id": "unsolicited_trailer_music",
+  "title": "Unsolicited trailer music",
+  "author": "Emma_MA",
+  "page_url": "https://opengameart.org/content/unsolicited-trailer-music",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "Unsolicited trailer music loop edit.wav"
+  ],
+  "format": "WAV",
+  "duration": null,
+  "size": "25.4 MB",
+  "bpm": null,
+  "loops": "Loop edit",
+  "login_needed": false,
+  "use_for": [
+   "trailer",
+   "race and speed"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "mode:trailer",
+   "mode:race",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "trailer",
+  "notes": ""
+ },
+ {
+  "id": "arrival_and_arrival_descent",
+  "title": "Arrival (and Arrival, Descent)",
+  "author": "vitalezzz",
+  "page_url": "https://opengameart.org/content/arrival-1",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "arrival.wav",
+   "arrival_loop.wav"
+  ],
+  "format": "MP3, WAV, FLAC",
+  "duration": null,
+  "size": "WAV 38.8 MB",
+  "bpm": null,
+  "loops": "Loop version included",
+  "login_needed": false,
+  "use_for": [
+   "trailer",
+   "menu"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mode:trailer",
+   "mode:menu",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "trailer",
+  "notes": ""
+ },
+ {
+  "id": "calm_background_music",
+  "title": "Calm background Music",
+  "author": "Bertsz",
+  "page_url": "https://freesound.org/people/Bertsz/sounds/671900/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "MP3 185 kbps 48 kHz stereo",
+  "duration": "1:47.287",
+  "size": "2.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "menu",
+   "building and sandbox"
+  ],
+  "tags": [
+   "mood:calm",
+   "mode:menu",
+   "mode:building",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "menu_building",
+  "notes": "MP3 only. One commenter recognised it from elsewhere, so other projects probably use it."
+ },
+ {
+  "id": "melodic_autumn_free_music_pack",
+  "title": "Melodic Autumn - Free Music Pack",
+  "author": "Blue Lava",
+  "page_url": "https://blue-lava.itch.io/melodic-autumn-free-music-pack",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The pack's own itch.io page states CC0 / Creative Commons Zero.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [
+   "Melodic Autumn - Blue Lava Music Pack.zip"
+  ],
+  "format": "ZIP with loopable WAV, looped and fade-out MP3",
+  "duration": null,
+  "size": "426 MB",
+  "bpm": null,
+  "loops": "Yes, 18 loops made from 8 pieces",
+  "login_needed": null,
+  "use_for": [
+   "building and sandbox",
+   "menu"
+  ],
+  "tags": [
+   "mood:calm",
+   "mood:melancholic",
+   "place:field",
+   "mode:menu",
+   "mode:building",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "menu_building",
+  "notes": "Hybrid orchestral. No generative AI. Energy is a guess from the theme."
+ },
+ {
+  "id": "cinematic_piano_bgm",
+  "title": "Cinematic Piano BGM",
+  "author": "rosko vair",
+  "page_url": "https://roskovair.itch.io/cinematic-piano-bgm",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The pack's own itch.io page states CC0 / Creative Commons Zero.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [],
+  "format": "ZIP and MP3",
+  "duration": "Main tracks 3:37, 1:05, 1:13 and 0:18",
+  "size": "All tracks ZIP 27 MB",
+  "bpm": null,
+  "loops": "Repeating versions of three tracks are supplied",
+  "login_needed": null,
+  "use_for": [
+   "menu",
+   "building and sandbox",
+   "trailer (calm opening)"
+  ],
+  "tags": [
+   "mood:calm",
+   "mode:menu",
+   "mode:building",
+   "mode:trailer",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "menu_building",
+  "notes": "No AI statement. In comments the author asks people not to re-host the music by itself; use inside a project is welcomed."
+ },
+ {
+  "id": "music_loop_bundle",
+  "title": "Music Loop Bundle",
+  "author": "Abstraction (Tallbeard Studios)",
+  "page_url": "https://tallbeard.itch.io/music-loop-bundle",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The pack's own itch.io page states CC0 / Creative Commons Zero.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [
+   "music-loop-bundle-song-browser.zip",
+   "music-loop-bundle-pre2023.zip",
+   "music-loop-bundle-2026-q3.zip"
+  ],
+  "format": "ZIP; audio format not stated",
+  "duration": null,
+  "size": "ZIPs of 28 to 152 MB; song browser 780 kB",
+  "bpm": null,
+  "loops": "Tagged seamless and loops",
+  "login_needed": null,
+  "use_for": [
+   "filler for most modes"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "mood:calm",
+   "mode:menu",
+   "mode:building",
+   "mode:party",
+   "mode:shooter",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "menu_building",
+  "notes": "4.9 out of 5 from 344 ratings; no generative AI. The author does not endorse NFT, AI training or unmodified resale uses. Skip the chiptune ZIP for this look."
+ },
+ {
+  "id": "comigo_s_short_music_loops",
+  "title": "CoMiGo's Short Music Loops",
+  "author": "Cosmo Myzrail Gorynych",
+  "page_url": "https://comigo.itch.io/music-loops",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The pack's own itch.io page states CC0 / Creative Commons Zero.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [],
+  "format": "WAV, plus MP3 ZIP",
+  "duration": null,
+  "size": "2 to 16 MB per WAV; MP3 ZIP 4.8 MB",
+  "bpm": null,
+  "loops": "Titled as loops; the join quality is not described",
+  "login_needed": null,
+  "use_for": [
+   "menu",
+   "building and sandbox",
+   "traitor and deduction"
+  ],
+  "tags": [
+   "mood:neutral",
+   "mood:tense",
+   "mode:menu",
+   "mode:building",
+   "mode:traitor",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "menu_building",
+  "notes": "13 short tracks. Suspended and Unease are the ones to try for tense rounds. No generative AI."
+ },
+ {
+  "id": "public_domain_lofi_album",
+  "title": "Public Domain Lofi (album)",
+  "author": "HoliznaCC0",
+  "page_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The album's own Free Music Archive page says it is licensed CC0 1.0 Universal. It also advises checking each track page.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [],
+  "format": null,
+  "duration": "57 entries, 2:06 to 3:39",
+  "size": null,
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "building and sandbox",
+   "menu"
+  ],
+  "tags": [
+   "mood:calm",
+   "mode:menu",
+   "mode:building",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Titles, genre tags and any page description; not listened to.",
+  "slot": "menu_building",
+  "notes": "A few entries repeat. Enough for long building sessions."
+ },
+ {
+  "id": "to_chill_and_stay_awake_album",
+  "title": "TO CHILL AND STAY AWAKE (album)",
+  "author": "Loyalty Freak Music",
+  "page_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/TO_CHILL_AND_STAY_AWAKE",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The album's own Free Music Archive page says it is licensed CC0 1.0 Universal. It also advises checking each track page.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [],
+  "format": null,
+  "duration": "7 tracks, 2:36 to 4:49",
+  "size": null,
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "building and sandbox",
+   "factory and automation"
+  ],
+  "tags": [
+   "mood:calm",
+   "mood:upbeat",
+   "mode:building",
+   "mode:factory_mode",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Titles, genre tags and any page description; not listened to.",
+  "slot": "menu_building",
+  "notes": "Jazz and hip-hop beats. The stated aim, relaxed but awake, suits factory play."
+ },
+ {
+  "id": "background_music_album",
+  "title": "Background Music (album)",
+  "author": "HoliznaCC0",
+  "page_url": "https://freemusicarchive.org/music/holiznacc0/background-music",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The album's own Free Music Archive page says it is licensed CC0 1.0 Universal. It also advises checking each track page.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [],
+  "format": null,
+  "duration": "20 tracks, 0:49 to 3:50",
+  "size": null,
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "menu",
+   "quiet scenes"
+  ],
+  "tags": [
+   "mood:calm",
+   "mood:eerie",
+   "mode:menu",
+   "mode:zombies",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Titles, genre tags and any page description; not listened to.",
+  "slot": "menu_building",
+  "notes": "Piano, music box and creepy piano tracks; choose by title and ear."
+ },
+ {
+  "id": "through_the_universe",
+  "title": "Through The Universe",
+  "author": "vitalezzz",
+  "page_url": "https://opengameart.org/content/through-the-universe",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "throughtheuniverse.wav"
+  ],
+  "format": "MP3, WAV",
+  "duration": null,
+  "size": "WAV 51.5 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "building and sandbox"
+  ],
+  "tags": [
+   "mood:calm",
+   "mode:building",
+   "mode:menu",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "menu_building",
+  "notes": ""
+ },
+ {
+  "id": "singularity_calm_and_action_versions",
+  "title": "Singularity (calm and action versions)",
+  "author": "vitalezzz",
+  "page_url": "https://opengameart.org/content/singularity-0",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "singularity_calm.wav",
+   "singularity_action.wav"
+  ],
+  "format": "MP3, WAV",
+  "duration": null,
+  "size": "WAV 53.9 MB each",
+  "bpm": null,
+  "loops": "Tagged loop",
+  "login_needed": false,
+  "use_for": [
+   "building and sandbox",
+   "shooter and round modes"
+  ],
+  "tags": [
+   "mood:calm",
+   "mood:tense",
+   "mode:building",
+   "mode:shooter",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "menu_building",
+  "notes": "Two versions made for crossfading."
+ },
+ {
+  "id": "lo_fi_and_chill_collection",
+  "title": "Lo-Fi and Chill (Collection)",
+  "author": "Holizna",
+  "page_url": "https://opengameart.org/content/lo-fi-and-chill-collection",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "pack",
+  "file_names": [],
+  "format": "ZIP",
+  "duration": null,
+  "size": "87, 83.2 and 93.5 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "building and sandbox"
+  ],
+  "tags": [
+   "mood:calm",
+   "mode:building",
+   "mode:menu",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "menu_building",
+  "notes": "The confirmed album Public Domain Lofi by the same artist can replace it."
+ },
+ {
+  "id": "lofi_compilation",
+  "title": "lofi Compilation",
+  "author": "TAD",
+  "page_url": "https://opengameart.org/content/lofi-compilation",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "pack",
+  "file_names": [],
+  "format": "MP3",
+  "duration": null,
+  "size": "9 files, 1.5 to 5.9 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "building and sandbox"
+  ],
+  "tags": [
+   "mood:calm",
+   "mode:building",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "menu_building",
+  "notes": "MP3 only."
+ },
+ {
+  "id": "scaling_up",
+  "title": "Scaling Up",
+  "author": "Ruskerdax",
+  "page_url": "https://opengameart.org/content/scaling-up",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "ruskerdax_-_scaling_up.flac"
+  ],
+  "format": "FLAC",
+  "duration": null,
+  "size": "24.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "factory and automation"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "mode:factory_mode",
+   "mode:building",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "factory_music",
+  "notes": "Reported as concentration music."
+ },
+ {
+  "id": "strange_factory_plus_climax_version",
+  "title": "Strange Factory (plus Climax version)",
+  "author": "MintoDog",
+  "page_url": "https://opengameart.org/content/strange-factory",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "strange_factory_bpm100.ogg",
+   "strange_factory_climax_bpm200.ogg"
+  ],
+  "format": "MP3, OGG",
+  "duration": null,
+  "size": "2.9 to 3.7 MB each",
+  "bpm": "100; climax 200",
+  "loops": "Author says loopable",
+  "login_needed": false,
+  "use_for": [
+   "factory and automation",
+   "race and speed"
+  ],
+  "tags": [
+   "mood:playful",
+   "mode:factory_mode",
+   "mode:race",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "factory_music",
+  "notes": "Lossy only."
+ },
+ {
+  "id": "factorio_clone_music",
+  "title": "Factorio Clone Music",
+  "author": "Pro Sensory (Alex McCulloch)",
+  "page_url": "https://opengameart.org/content/factorio-clone-music",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "alex.mp3"
+  ],
+  "format": "MP3",
+  "duration": null,
+  "size": "4.9 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "factory and automation"
+  ],
+  "tags": [
+   "mood:neutral",
+   "mode:factory_mode",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "factory_music",
+  "notes": "The notice asks for a name and link beside a CC0 licence. Settle whether that is only a request before using it."
+ },
+ {
+  "id": "street_action_dnb_mastered_wav",
+  "title": "Street action (DnB) Mastered.wav",
+  "author": "szegvari",
+  "page_url": "https://freesound.org/people/szegvari/sounds/563543/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [
+   "Street action (DnB) Mastered.wav"
+  ],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "0:50.742",
+  "size": "13.9 MB",
+  "bpm": "176",
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "race and speed",
+   "surf and slide"
+  ],
+  "tags": [
+   "mood:tense",
+   "place:city",
+   "mode:race",
+   "mode:shooter",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "race",
+  "notes": "Drum and bass. Only 6 ratings. Tagged sample, with no source given."
+ },
+ {
+  "id": "s_80_synth_music_2",
+  "title": "80 Synth Music 2",
+  "author": "bipwave",
+  "page_url": "https://freesound.org/people/bipwave/sounds/505985/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "MP3 320 kbps 48 kHz stereo",
+  "duration": "0:54.036",
+  "size": "2.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "race and speed",
+   "shooter and round modes"
+  ],
+  "tags": [
+   "mood:tense",
+   "mode:race",
+   "mode:shooter",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "race",
+  "notes": "The author describes it as action scene music. Made with Cubase 10 sounds. MP3 only."
+ },
+ {
+  "id": "new_york_cyberpunk",
+  "title": "New York Cyberpunk",
+  "author": "szegvari",
+  "page_url": "https://freesound.org/people/szegvari/sounds/611305/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "WAV 96 kHz/24-bit 6-channel",
+  "duration": "1:08.000",
+  "size": "112.1 MB",
+  "bpm": "120",
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "race and speed",
+   "neon street action"
+  ],
+  "tags": [
+   "mood:dark",
+   "place:city",
+   "mode:race",
+   "mode:shooter",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "race",
+  "notes": "Surround file, so it must be mixed down to stereo. The full page title is a long list of keywords."
+ },
+ {
+  "id": "pure_raceway_plus_climax_version",
+  "title": "Pure Raceway (plus Climax version)",
+  "author": "MintoDog",
+  "page_url": "https://opengameart.org/content/pure-raceway",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "pure_raceway_bpm160.ogg",
+   "pure_raceway_climax_bpm175.ogg"
+  ],
+  "format": "MP3, OGG",
+  "duration": null,
+  "size": "2.6 to 3.8 MB each",
+  "bpm": "160; climax 175",
+  "loops": "Author says loopable",
+  "login_needed": false,
+  "use_for": [
+   "race and speed"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "mode:race",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "race",
+  "notes": "Could sound arcade-like."
+ },
+ {
+  "id": "hyper_ultra_racing",
+  "title": "Hyper Ultra-Racing",
+  "author": "cynicmusic",
+  "page_url": "https://opengameart.org/content/hyper-ultra-racing",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "AugustUltraAmbience.wav"
+  ],
+  "format": "WAV",
+  "duration": null,
+  "size": "14.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "race and speed"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "mode:race",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "race",
+  "notes": ""
+ },
+ {
+  "id": "virtual_rush",
+  "title": "Virtual Rush",
+  "author": "vitalezzz",
+  "page_url": "https://opengameart.org/content/virtual-rush",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "virtual_rush_loop.wav"
+  ],
+  "format": "MP3, WAV, FLAC",
+  "duration": null,
+  "size": "Loop WAV 42.6 MB",
+  "bpm": null,
+  "loops": "Loop files supplied",
+  "login_needed": false,
+  "use_for": [
+   "race and speed"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "mode:race",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "race",
+  "notes": "A commenter hears a likeness to a classic console tune."
+ },
+ {
+  "id": "final_hour",
+  "title": "Final Hour",
+  "author": "isaiah658",
+  "page_url": "https://opengameart.org/content/final-hour",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "Final-Hour-isaiah658.wav"
+  ],
+  "format": "OGG, MP3, WAV",
+  "duration": null,
+  "size": "WAV 24.2 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "race and speed"
+  ],
+  "tags": [
+   "mood:tense",
+   "mode:race",
+   "mode:shooter",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "race",
+  "notes": ""
+ },
+ {
+  "id": "rock_music_for_games",
+  "title": "Rock Music For Games",
+  "author": "Ragnar Random",
+  "page_url": "https://ragnarrandom.itch.io/rock-music-for-games",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The pack's own itch.io page states CC0 / Creative Commons Zero.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [],
+  "format": "OGG",
+  "duration": null,
+  "size": null,
+  "bpm": null,
+  "loops": null,
+  "login_needed": null,
+  "use_for": [
+   "shooter and round modes",
+   "race and speed"
+  ],
+  "tags": [
+   "mood:tense",
+   "mood:upbeat",
+   "mode:shooter",
+   "mode:race",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "shooter",
+  "notes": "32 rock tracks, 1.0 to 9.2 MB each; no generative AI. Joke titles; sort by ear."
+ },
+ {
+  "id": "the_binge_watchers_score_1_album",
+  "title": "The Binge Watchers - Score 1 (album)",
+  "author": "Komiku",
+  "page_url": "https://freemusicarchive.org/music/Komiku/The_Binge_Watchers__Score_1/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The album's own Free Music Archive page says it is licensed CC0 1.0 Universal. It also advises checking each track page.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [],
+  "format": null,
+  "duration": "21 tracks, 0:21 to 4:49",
+  "size": null,
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "shooter and round modes",
+   "traitor and deduction",
+   "battle royale endgame",
+   "trailer"
+  ],
+  "tags": [
+   "mood:tense",
+   "mood:heroic",
+   "mode:shooter",
+   "mode:royale",
+   "mode:traitor",
+   "mode:trailer",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Titles, genre tags and any page description; not listened to.",
+  "slot": "shooter",
+  "notes": "A labelled set, for example Action Epic (2:29), Action Chasing, Action Fight, Ambiant Anxiety and Ambiant Hope. The Action Epic page itself was also opened and shows CC0."
+ },
+ {
+  "id": "brute_force",
+  "title": "Brute Force",
+  "author": "vitalezzz",
+  "page_url": "https://opengameart.org/content/brute-force",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "brute_force_loop.wav"
+  ],
+  "format": "MP3, WAV",
+  "duration": null,
+  "size": "Loop WAV 39.3 MB",
+  "bpm": null,
+  "loops": "Loop files supplied",
+  "login_needed": false,
+  "use_for": [
+   "shooter and round modes"
+  ],
+  "tags": [
+   "mood:tense",
+   "mode:shooter",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "shooter",
+  "notes": ""
+ },
+ {
+  "id": "hunter_class_lifeform",
+  "title": "Hunter-class Lifeform",
+  "author": "vitalezzz",
+  "page_url": "https://opengameart.org/content/hunter-class-lifeform",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "hunter-class_lifeform.wav"
+  ],
+  "format": "MP3, WAV, FLAC",
+  "duration": null,
+  "size": "WAV 39.4 MB",
+  "bpm": null,
+  "loops": "Author says it can be looped",
+  "login_needed": false,
+  "use_for": [
+   "shooter and round modes",
+   "zombies and night survival"
+  ],
+  "tags": [
+   "mood:tense",
+   "mood:dark",
+   "mode:shooter",
+   "mode:zombies",
+   "mode:royale",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "shooter",
+  "notes": "Uses a third-party effects pack whose terms are not shown. Settle that before using it."
+ },
+ {
+  "id": "s_6_tracks_shooting_synth_hero",
+  "title": "[6 tracks] Shooting Synth Hero",
+  "author": "MintoDog",
+  "page_url": "https://opengameart.org/content/6-tracksshooting-synth-hero",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "pack",
+  "file_names": [
+   "flac_shooting_synth_hero.zip"
+  ],
+  "format": "OGG, FLAC in ZIP",
+  "duration": null,
+  "size": "FLAC ZIP 52.9 MB",
+  "bpm": null,
+  "loops": "Author says loopable",
+  "login_needed": false,
+  "use_for": [
+   "shooter and round modes",
+   "win screen",
+   "lose screen"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mode:shooter",
+   "mode:win",
+   "mode:lose",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "shooter",
+  "notes": "May be too arcade-like."
+ },
+ {
+  "id": "eerie_space_music",
+  "title": "Eerie Space Music",
+  "author": "Foozle (commissioned from Potriel)",
+  "page_url": "https://foozlecc.itch.io/eerie-space-music",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The pack's own itch.io page states CC0 / Creative Commons Zero.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [
+   "Foozle_M0001_Eerie_Space_Music.zip"
+  ],
+  "format": "ZIP with stems; audio format not stated",
+  "duration": null,
+  "size": "449 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": null,
+  "use_for": [
+   "battle royale endgame",
+   "traitor and deduction"
+  ],
+  "tags": [
+   "mood:eerie",
+   "mood:tense",
+   "mode:royale",
+   "mode:traitor",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "royale",
+  "notes": "Two songs with stems, one faster for action. Published by the commissioner, who names the composer. No generative AI."
+ },
+ {
+  "id": "you_have_200_seconds_to_escape",
+  "title": "You have 200 seconds to escape",
+  "author": "Komiku",
+  "page_url": "https://freemusicarchive.org/music/Komiku/Its_time_for_adventure__vol_5/Komiku_-_Its_time_for_adventure_vol_5_-_03_You_have_200_seconds_to_escape/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The item's own Free Music Archive page says it is licensed CC0 1.0 Universal.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": null,
+  "duration": "3:20",
+  "size": null,
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "battle royale endgame",
+   "countdown rounds"
+  ],
+  "tags": [
+   "mood:tense",
+   "mode:royale",
+   "mode:race",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Titles, genre tags and any page description; not listened to.",
+  "slot": "royale",
+  "notes": "Mood and energy are guessed from the title only."
+ },
+ {
+  "id": "determined_pursuit_epic_orchestra_loop",
+  "title": "Determined Pursuit (epic orchestra loop)",
+  "author": "Emma_MA",
+  "page_url": "https://opengameart.org/content/determined-pursuit-epic-orchestra-loop",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "determined_pursuit_loop.wav"
+  ],
+  "format": "WAV",
+  "duration": null,
+  "size": "19.1 MB",
+  "bpm": null,
+  "loops": "Author says loopable",
+  "login_needed": false,
+  "use_for": [
+   "battle royale endgame"
+  ],
+  "tags": [
+   "mood:tense",
+   "mood:heroic",
+   "mode:royale",
+   "mode:shooter",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "royale",
+  "notes": ""
+ },
+ {
+  "id": "boss_battle_music",
+  "title": "Boss Battle Music",
+  "author": "SubspaceAudio (Juhani Junkala)",
+  "page_url": "https://opengameart.org/content/boss-battle-music",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [],
+  "format": "WAV",
+  "duration": null,
+  "size": "21.8 MB",
+  "bpm": null,
+  "loops": "Author says seamless",
+  "login_needed": false,
+  "use_for": [
+   "battle royale endgame"
+  ],
+  "tags": [
+   "mood:tense",
+   "mood:heroic",
+   "mode:royale",
+   "mode:trailer",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "royale",
+  "notes": "The author's larger pack elsewhere is reported as CC BY 4.0, so only this page would count."
+ },
+ {
+  "id": "free_audio_asset_collection",
+  "title": "Free Audio Asset Collection",
+  "author": "Nihilex",
+  "page_url": "https://nihil-existentia.itch.io/free-audio-asset-collection",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The pack's own itch.io page states CC0 / Creative Commons Zero.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [],
+  "format": "ZIP of WAV, mostly 48 kHz/24-bit stereo",
+  "duration": null,
+  "size": "ZIPs of 110 to 867 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": null,
+  "use_for": [
+   "zombies and night survival",
+   "bunker rooms"
+  ],
+  "tags": [
+   "mood:dark",
+   "mood:eerie",
+   "place:indoor",
+   "place:underground",
+   "mode:zombies",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "zombies",
+  "notes": "Take the Underground Facility Ambient Pack first (7 room tracks, 523 MB). 4.7 out of 5 from 29 ratings; no generative AI."
+ },
+ {
+  "id": "horror_sound_pack",
+  "title": "Horror Sound Pack",
+  "author": "Phlegmlee",
+  "page_url": "https://phlegmlee.itch.io/horror-sound-pack",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The pack's own itch.io page states CC0 / Creative Commons Zero.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [
+   "Horror Sound Pack.zip"
+  ],
+  "format": "ZIP; audio format not stated",
+  "duration": null,
+  "size": "86 MB",
+  "bpm": null,
+  "loops": "Page says its five songs are loopable",
+  "login_needed": null,
+  "use_for": [
+   "zombies and night survival"
+  ],
+  "tags": [
+   "mood:eerie",
+   "mood:dark",
+   "mode:zombies",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "zombies",
+  "notes": "Five songs and 11 effects; no generative AI. Only one rating."
+ },
+ {
+  "id": "when_the_shadows_gather",
+  "title": "When the Shadows Gather",
+  "author": "Tsorthan Grove",
+  "page_url": "https://opengameart.org/content/when-the-shadows-gather",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "when_the_shadows_gather.flac"
+  ],
+  "format": "OGG, FLAC",
+  "duration": null,
+  "size": "FLAC 20.6 MB",
+  "bpm": null,
+  "loops": "Author says seamless",
+  "login_needed": false,
+  "use_for": [
+   "zombies and night survival"
+  ],
+  "tags": [
+   "mood:dark",
+   "mood:eerie",
+   "time:night",
+   "mode:zombies",
+   "mode:traitor",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "zombies",
+  "notes": ""
+ },
+ {
+  "id": "the_world_fell_silent_with_outpost_and_dirty_rain",
+  "title": "The World Fell Silent (with Outpost and Dirty Rain)",
+  "author": "Tsorthan Grove",
+  "page_url": "https://opengameart.org/content/the-world-fell-silent",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "pack",
+  "file_names": [
+   "the_world_fell_silent_loop.flac",
+   "outpost_loop.flac",
+   "dirty_rain_loop.flac"
+  ],
+  "format": "FLAC",
+  "duration": null,
+  "size": "Loops 20.5, 13.1 and 8.1 MB",
+  "bpm": null,
+  "loops": "Loop file for each track",
+  "login_needed": false,
+  "use_for": [
+   "zombies and night survival"
+  ],
+  "tags": [
+   "mood:dark",
+   "mood:tense",
+   "mode:zombies",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "zombies",
+  "notes": ""
+ },
+ {
+  "id": "horror_atmosphere",
+  "title": "Horror Atmosphere",
+  "author": "SubspaceAudio (Juhani Junkala)",
+  "page_url": "https://opengameart.org/content/horror-atmosphere",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "OGG",
+  "duration": "5:23",
+  "size": "14.2 MB",
+  "bpm": null,
+  "loops": "Author says seamless",
+  "login_needed": false,
+  "use_for": [
+   "zombies and night survival"
+  ],
+  "tags": [
+   "mood:eerie",
+   "mood:dark",
+   "time:night",
+   "mode:zombies",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "zombies",
+  "notes": "OGG only."
+ },
+ {
+  "id": "orchestral_suspense_loop_1",
+  "title": "Orchestral Suspense Loop 1",
+  "author": "awrmacd",
+  "page_url": "https://freesound.org/people/awrmacd/sounds/387223/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "AIFF 44.1 kHz/24-bit stereo",
+  "duration": "1:30.488",
+  "size": "22.9 MB",
+  "bpm": "120",
+  "loops": "Yes, described as a 120 bpm loop",
+  "login_needed": true,
+  "use_for": [
+   "traitor and deduction",
+   "zombies and night survival"
+  ],
+  "tags": [
+   "mood:tense",
+   "mood:dark",
+   "mode:traitor",
+   "mode:zombies",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "traitor",
+  "notes": "Needs converting from AIFF."
+ },
+ {
+  "id": "thriller_documentary_pack_1",
+  "title": "Thriller Documentary Pack #1",
+  "author": "dekstromoramid",
+  "page_url": "https://freesound.org/people/dekstromoramid/sounds/435370/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "music",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "1:59.275",
+  "size": "21.8 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "traitor and deduction",
+   "trailer (tense version)"
+  ],
+  "tags": [
+   "mood:tense",
+   "mode:traitor",
+   "mode:trailer",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "traitor",
+  "notes": "Tagged build and swelling. The author calls it a quick overnight arrangement."
+ },
+ {
+  "id": "unsolved_investigation",
+  "title": "Unsolved Investigation",
+  "author": "isaiah658",
+  "page_url": "https://opengameart.org/content/unsolved-investigation",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "Unsolved-Investigation-isaiah658.wav"
+  ],
+  "format": "OGG, WAV",
+  "duration": null,
+  "size": "WAV 8.5 MB",
+  "bpm": null,
+  "loops": "Author says seamless",
+  "login_needed": false,
+  "use_for": [
+   "traitor and deduction"
+  ],
+  "tags": [
+   "mood:tense",
+   "mood:eerie",
+   "mode:traitor",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "traitor",
+  "notes": ""
+ },
+ {
+  "id": "sabotage_with_sabotage_tense_and_infiltrate",
+  "title": "Sabotage (with Sabotage Tense and Infiltrate)",
+  "author": "Tsorthan Grove",
+  "page_url": "https://opengameart.org/content/sabotage",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "pack",
+  "file_names": [
+   "sabotage_loop.flac",
+   "sabotage_tense_loop.flac",
+   "infiltrate_loop.flac"
+  ],
+  "format": "FLAC",
+  "duration": null,
+  "size": "Loops 6.6, 9.6 and 9.5 MB",
+  "bpm": null,
+  "loops": "Loop file for each track",
+  "login_needed": false,
+  "use_for": [
+   "traitor and deduction"
+  ],
+  "tags": [
+   "mood:tense",
+   "mode:traitor",
+   "mode:shooter",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "traitor",
+  "notes": ""
+ },
+ {
+  "id": "power_pop_album",
+  "title": "Power Pop! (album)",
+  "author": "HoliznaCC0",
+  "page_url": "https://freemusicarchive.org/music/holiznacc0/power-pop",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The album's own Free Music Archive page says it is licensed CC0 1.0 Universal. It also advises checking each track page.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [],
+  "format": null,
+  "duration": "14 tracks, 1:27 to 3:59",
+  "size": null,
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "party modes",
+   "race and speed"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "mood:playful",
+   "mode:party",
+   "mode:race",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Titles, genre tags and any page description; not listened to.",
+  "slot": "party",
+  "notes": "1980s feel. Tags include chiptune, so listen for tracks that sound too retro."
+ },
+ {
+  "id": "robot_dance_album",
+  "title": "ROBOT DANCE ! (album)",
+  "author": "Loyalty Freak Music",
+  "page_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROBOT_DANCE_",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The album's own Free Music Archive page says it is licensed CC0 1.0 Universal. It also advises checking each track page.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [],
+  "format": null,
+  "duration": "4 tracks, 2:57 to 4:15",
+  "size": null,
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "party modes",
+   "robot arena"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "place:arena",
+   "mode:party",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Titles, genre tags and any page description; not listened to.",
+  "slot": "party",
+  "notes": "Electro-punk and techno."
+ },
+ {
+  "id": "party_sector",
+  "title": "Party Sector",
+  "author": "Joth",
+  "page_url": "https://opengameart.org/content/party-sector",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "Party Sector.mp3"
+  ],
+  "format": "MP3",
+  "duration": null,
+  "size": "1.9 MB",
+  "bpm": null,
+  "loops": "Tagged loop",
+  "login_needed": false,
+  "use_for": [
+   "party modes"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "mode:party",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "party",
+  "notes": "MP3 only."
+ },
+ {
+  "id": "funked_up",
+  "title": "Funked Up",
+  "author": "Joth",
+  "page_url": "https://opengameart.org/content/funked-up",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "Funked Up.mp3"
+  ],
+  "format": "MP3",
+  "duration": null,
+  "size": "1.3 MB",
+  "bpm": null,
+  "loops": "Author calls it a looping track",
+  "login_needed": false,
+  "use_for": [
+   "party modes",
+   "menu"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "mode:party",
+   "mode:menu",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "party",
+  "notes": "MP3 only."
+ },
+ {
+  "id": "midnight_cruiser",
+  "title": "Midnight Cruiser",
+  "author": "Zane Little Music",
+  "page_url": "https://opengameart.org/content/midnight-cruiser",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [
+   "midnight_cruiser.wav"
+  ],
+  "format": "MP3, WAV",
+  "duration": null,
+  "size": "WAV 55.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "party modes",
+   "race and speed"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "time:night",
+   "mode:party",
+   "mode:race",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "party",
+  "notes": ""
+ },
+ {
+  "id": "funky_house",
+  "title": "Funky House",
+  "author": "Of Far Different Nature",
+  "page_url": "https://opengameart.org/content/funky-house",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "music",
+  "file_names": [],
+  "format": "WAV, MP3",
+  "duration": null,
+  "size": "WAV 12.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "party modes"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "place:coast",
+   "time:day",
+   "mode:party",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "party",
+  "notes": "The author releases other work as CC-BY."
+ },
+ {
+  "id": "fanfare",
+  "title": "fanfare",
+  "author": "Wagna",
+  "page_url": "https://freesound.org/people/Wagna/sounds/242207/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "MP3 128 kbps 44.1 kHz stereo",
+  "duration": "0:08.144",
+  "size": "128.7 KB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "win stinger"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mood:playful",
+   "mode:party",
+   "mode:win",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "stingers",
+  "notes": "Low bitrate, synthetic trumpet."
+ },
+ {
+  "id": "failfare",
+  "title": "failfare",
+  "author": "Wagna",
+  "page_url": "https://freesound.org/people/Wagna/sounds/242208/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "MP3 131 kbps 44.1 kHz stereo",
+  "duration": "0:03.060",
+  "size": "49.0 KB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "lose stinger (party modes)"
+  ],
+  "tags": [
+   "mood:playful",
+   "mode:party",
+   "mode:lose",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "stingers",
+  "notes": "Partner of the fanfare above. Low bitrate and possibly comic."
+ },
+ {
+  "id": "winbrass",
+  "title": "WinBrass",
+  "author": "Fupicat",
+  "page_url": "https://freesound.org/people/Fupicat/sounds/521639/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/24-bit stereo",
+  "duration": "0:03.784",
+  "size": "978.1 KB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "win stinger"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mood:playful",
+   "mode:party",
+   "mode:win",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "stingers",
+  "notes": "Good length for a round win."
+ },
+ {
+  "id": "comigo_s_jingles",
+  "title": "CoMiGo's Jingles",
+  "author": "Cosmo Myzrail Gorynych",
+  "page_url": "https://comigo.itch.io/simple-jingles",
+  "licence": "CC0 1.0",
+  "licence_evidence": "The pack's own itch.io page states CC0 / Creative Commons Zero.",
+  "status": "confirmed",
+  "kind": "pack",
+  "file_names": [
+   "CoMiGo's Jingles.zip"
+  ],
+  "format": "ZIP; audio format not stated",
+  "duration": null,
+  "size": "262 kB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": null,
+  "use_for": [
+   "win stinger",
+   "lose stinger",
+   "party modes"
+  ],
+  "tags": [
+   "mood:playful",
+   "mode:party",
+   "mode:win",
+   "mode:lose",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "stingers",
+  "notes": "40 jingles (five instruments, eight each). The page does not label which mean win or lose. No generative AI."
+ },
+ {
+  "id": "victory_fanfare_short",
+  "title": "Victory Fanfare Short",
+  "author": "cynicmusic",
+  "page_url": "https://opengameart.org/content/victory-fanfare-short",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported CC0 as the only licence on the page. During this check OpenGameArt refused access (403) on all four pages tried, so its remaining pages were not tried and this licence was not seen again.",
+  "status": "unverified",
+  "kind": "one_shot",
+  "file_names": [
+   "Heavy_ConceptB.wav"
+  ],
+  "format": "WAV",
+  "duration": null,
+  "size": "2.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "match win stinger"
+  ],
+  "tags": [
+   "mood:heroic",
+   "mode:win",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Title, description and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "stingers",
+  "notes": ""
+ },
+ {
+  "id": "music_jingles",
+  "title": "Music Jingles",
+  "author": "Kenney",
+  "page_url": "https://kenney.nl/assets/music-jingles",
+  "licence": "CC0 (reported, not confirmed)",
+  "licence_evidence": "The first search reported a CC0 label on the page. The page refused access (403) during this check.",
+  "status": "unverified",
+  "kind": "pack",
+  "file_names": [],
+  "format": null,
+  "duration": null,
+  "size": null,
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "win stinger",
+   "lose stinger"
+  ],
+  "tags": [
+   "mood:playful",
+   "mode:party",
+   "mode:win",
+   "mode:lose",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Title and tags as reported by the first search; not rechecked, not listened to.",
+  "slot": "stingers",
+  "notes": "85 files. A web search summary of the page also said CC0. Some may be retro or cute."
+ },
+ {
+  "id": "evening_birds",
+  "title": "Evening Birds",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/evening-birds-s1859.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "3:57",
+  "size": "66.5 MB",
+  "bpm": null,
+  "loops": "Page says easy to loop",
+  "login_needed": false,
+  "use_for": [
+   "daytime field with birds",
+   "open build plates"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:field",
+   "weather:clear",
+   "time:evening",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_day",
+  "notes": "Recorded near nightfall. A commenter reported a YouTube claim on it; the author replied that the sound is his own and free. Keep the page as proof."
+ },
+ {
+  "id": "countryside",
+  "title": "Countryside",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/countryside-s0097.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "1:52",
+  "size": "20.9 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "daytime field with birds",
+   "light wind"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:field",
+   "weather:light_wind",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_day",
+  "notes": "Some microphone wind noise."
+ },
+ {
+  "id": "campaign_morning",
+  "title": "Campaign Morning",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/campaign-morning-s0912.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 96 kHz/16-bit stereo",
+  "duration": "2:49",
+  "size": "63.0 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "daytime field with birds",
+   "morning start"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:field",
+   "weather:light_wind",
+   "time:morning",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_day",
+  "notes": "Middling rating (6.2/10)."
+ },
+ {
+  "id": "robin_1",
+  "title": "Robin #1",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/robin-1-s1667.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit mono",
+  "duration": "0:03",
+  "size": "321 KB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "single bird one-shot"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:field",
+   "weather:clear",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_day",
+  "notes": "One short phrase."
+ },
+ {
+  "id": "ambiance_nature_night_cricket_calm_loop_stereo_wav",
+  "title": "Ambiance_Nature_Night_Cricket_Calm_Loop_Stereo.wav",
+  "author": "Nox_Sound",
+  "page_url": "https://freesound.org/people/Nox_Sound/sounds/637083/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "Ambiance_Nature_Night_Cricket_Calm_Loop_Stereo.wav"
+  ],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "0:59.790",
+  "size": "16.4 MB",
+  "bpm": null,
+  "loops": "Yes, title and description say loop",
+  "login_needed": true,
+  "use_for": [
+   "night crickets"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:field",
+   "weather:clear",
+   "time:night",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_night",
+  "notes": "One minute, so chirps may repeat noticeably."
+ },
+ {
+  "id": "deep_wind_night_ambience_in_village",
+  "title": "Deep wind night ambience in village",
+  "author": "eniru",
+  "page_url": "https://freesound.org/people/eniru/sounds/640219/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "OGG 324 kbps 44.1 kHz stereo",
+  "duration": "3:10.000",
+  "size": "7.3 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "eerie night for zombies",
+   "dark exterior"
+  ],
+  "tags": [
+   "mood:dark",
+   "mood:eerie",
+   "place:town",
+   "weather:strong_wind",
+   "time:night",
+   "mode:zombies",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_night",
+  "notes": "Real recording with boosted frequencies. Lossy source."
+ },
+ {
+  "id": "creepy_background_noise_1_loopable_wav",
+  "title": "Creepy Background Noise 1 (Loopable).wav",
+  "author": "Osiruswaltz",
+  "page_url": "https://freesound.org/people/Osiruswaltz/sounds/362670/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "Creepy Background Noise 1 (Loopable).wav"
+  ],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "1:17.193",
+  "size": "13.0 MB",
+  "bpm": null,
+  "loops": "Yes, title and tags say loopable",
+  "login_needed": true,
+  "use_for": [
+   "eerie night for zombies",
+   "tense survival rounds"
+  ],
+  "tags": [
+   "mood:eerie",
+   "mood:dark",
+   "time:night",
+   "mode:zombies",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_night",
+  "notes": "Altered recording of breathing, not a natural place sound. Keep it under other beds."
+ },
+ {
+  "id": "campaign_at_night_4",
+  "title": "Campaign at Night #4",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/campaign-at-night-4-s1880.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "5:00",
+  "size": "84.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "night crickets",
+   "farm at dusk"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:field",
+   "weather:clear",
+   "time:night",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_night",
+  "notes": "Field crickets and occasional frogs."
+ },
+ {
+  "id": "campaign_at_night_3",
+  "title": "Campaign at night #3",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/campaign-at-night-3-s1469.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "2:31",
+  "size": "42.3 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "night with light wind"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:field",
+   "weather:light_wind",
+   "time:night",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_night",
+  "notes": "Distant harvesters and roads are audible."
+ },
+ {
+  "id": "tawny_owl_2",
+  "title": "Tawny Owl #2",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/tawny-owl-2-s1764.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit mono",
+  "duration": "0:08",
+  "size": "1.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "owl one-shot"
+  ],
+  "tags": [
+   "mood:eerie",
+   "place:forest",
+   "time:night",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_night",
+  "notes": ""
+ },
+ {
+  "id": "wind_forest_08_strong_l_01_wav",
+  "title": "wind_forest_08_strong_l_01.wav",
+  "author": "teadrinker",
+  "page_url": "https://freesound.org/people/teadrinker/sounds/403051/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "wind_forest_08_strong_l_01.wav"
+  ],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "1:21.362",
+  "size": "13.7 MB",
+  "bpm": null,
+  "loops": "Yes, described as a looped recording",
+  "login_needed": true,
+  "use_for": [
+   "strong wind",
+   "forest",
+   "hill climbs"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:forest",
+   "weather:strong_wind",
+   "time:day",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_wind",
+  "notes": "Leaf rustle does not suit treeless maps."
+ },
+ {
+  "id": "desert_wind_wav",
+  "title": "desert_wind.wav",
+  "author": "DarkShroom",
+  "page_url": "https://freesound.org/people/DarkShroom/sounds/645305/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "desert_wind.wav"
+  ],
+  "format": "WAV 44.1 kHz/16-bit mono",
+  "duration": "0:59.647",
+  "size": "5.0 MB",
+  "bpm": null,
+  "loops": "Yes, described as a short loop",
+  "login_needed": true,
+  "use_for": [
+   "desert wind",
+   "wasteland",
+   "canyon"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:desert",
+   "weather:strong_wind",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_wind",
+  "notes": "Mono. How it was made is not stated."
+ },
+ {
+  "id": "looping_gentle_wind_ambience_on_an_open_desert_plain_wav",
+  "title": "Looping Gentle Wind Ambience on an Open Desert Plain.wav",
+  "author": "dhallcomposer",
+  "page_url": "https://freesound.org/people/dhallcomposer/sounds/697217/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "Looping Gentle Wind Ambience on an Open Desert Plain.wav"
+  ],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "0:41.142",
+  "size": "11.3 MB",
+  "bpm": null,
+  "loops": "Yes, according to the title",
+  "login_needed": true,
+  "use_for": [
+   "desert wind",
+   "light wind",
+   "empty open spaces"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:desert",
+   "place:field",
+   "weather:light_wind",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_wind",
+  "notes": "Made by blowing past a microphone with reverb and delay, not a field recording."
+ },
+ {
+  "id": "gale_wind_wav",
+  "title": "Gale Wind.wav",
+  "author": "LanDub",
+  "page_url": "https://freesound.org/people/LanDub/sounds/181935/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "Gale Wind.wav"
+  ],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "0:59.071",
+  "size": "9.9 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "high altitude wind",
+   "storm heard indoors"
+  ],
+  "tags": [
+   "mood:eerie",
+   "place:indoor",
+   "weather:strong_wind",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_wind",
+  "notes": "Recorded at a window on a camcorder; faint blind scratching."
+ },
+ {
+  "id": "storm_boelo_heavy_wind_gusts_3",
+  "title": "Storm_Boelo_Heavy_Wind_Gusts_3",
+  "author": "SignatureSoundsOrg",
+  "page_url": "https://freesound.org/people/SignatureSoundsOrg/sounds/876000/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 96 kHz/16-bit stereo",
+  "duration": "3:33.574",
+  "size": "78.2 MB",
+  "bpm": null,
+  "loops": "The description calls it a loop; a seamless join is not stated",
+  "login_needed": true,
+  "use_for": [
+   "closing storm wall roar",
+   "strong wind",
+   "blizzard"
+  ],
+  "tags": [
+   "mood:tense",
+   "place:coast",
+   "weather:strong_wind",
+   "mode:royale",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_wind",
+  "notes": "Best base for the storm wall; add a low rumble. Few ratings."
+ },
+ {
+  "id": "wind_gust",
+  "title": "Wind Gust",
+  "author": "crashoverride6",
+  "page_url": "https://freesound.org/people/crashoverride6/sounds/146932/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "0:07.701",
+  "size": "2.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "gust one-shot"
+  ],
+  "tags": [
+   "mood:neutral",
+   "weather:strong_wind",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_wind",
+  "notes": "Made with a synthesiser plug-in."
+ },
+ {
+  "id": "wind_in_tall_grass",
+  "title": "Wind in Tall Grass",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/wind-in-tall-grass-s0908.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "1:26",
+  "size": "16.0 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "light wind",
+   "flat grass plain"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:field",
+   "weather:light_wind",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_wind",
+  "notes": "Middling rating (6.3/10)."
+ },
+ {
+  "id": "strong_wind_and_trees_2",
+  "title": "Strong wind and trees #2",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/strong-wind-and-trees-2-s1451.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "6:13",
+  "size": "104.8 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "strong wind",
+   "storm"
+  ],
+  "tags": [
+   "mood:tense",
+   "place:forest",
+   "weather:strong_wind",
+   "time:evening",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_wind",
+  "notes": "Long real storm recording; trim it."
+ },
+ {
+  "id": "whistling_of_the_wind_2",
+  "title": "Whistling of the Wind #2",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/whistling-of-the-wind-2-s0155.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/16-bit mono",
+  "duration": "0:44",
+  "size": "3.7 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "indoor draught",
+   "height layer"
+  ],
+  "tags": [
+   "mood:eerie",
+   "place:indoor",
+   "weather:strong_wind",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_wind",
+  "notes": "Wind in a chimney. Mono."
+ },
+ {
+  "id": "wind_artic_cold_wav",
+  "title": "Wind__Artic__Cold.wav",
+  "author": "cobratronik",
+  "page_url": "https://freesound.org/people/cobratronik/sounds/117136/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "Wind__Artic__Cold.wav"
+  ],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "0:59.000",
+  "size": "9.9 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "snow and blizzard"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:mountain",
+   "weather:snow",
+   "weather:strong_wind",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_snow",
+  "notes": "Synthesised from filtered white noise."
+ },
+ {
+  "id": "city_ambiance_heavy_snow_wind_wav",
+  "title": "city ambiance heavy snow wind.wav",
+  "author": "itinerantmonk108",
+  "page_url": "https://freesound.org/people/itinerantmonk108/sounds/617560/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "city ambiance heavy snow wind.wav"
+  ],
+  "format": "WAV 44.1 kHz/24-bit stereo",
+  "duration": "0:34.869",
+  "size": "8.8 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "snow near buildings",
+   "mountain lodge"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:city",
+   "weather:snow",
+   "weather:strong_wind",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_snow",
+  "notes": "Real recording but short; may contain city sounds."
+ },
+ {
+  "id": "forest_birds_ambient_seamless_loop",
+  "title": "Forest birds - ambient seamless loop",
+  "author": "Magnesus",
+  "page_url": "https://freesound.org/people/Magnesus/sounds/723913/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "0:27.051",
+  "size": "5.0 MB",
+  "bpm": null,
+  "loops": "Yes, author states seamless loop",
+  "login_needed": true,
+  "use_for": [
+   "forest",
+   "daytime field with birds"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:forest",
+   "weather:clear",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_forest",
+  "notes": "Only 27 seconds, so layer it with wind."
+ },
+ {
+  "id": "forest_4",
+  "title": "Forest #4",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/forest-4-s2749.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "3:46",
+  "size": "63.5 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "forest"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:forest",
+   "weather:light_wind",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_forest",
+  "notes": "9.9/10 from 13 reviews."
+ },
+ {
+  "id": "mountain_evening_1",
+  "title": "Mountain, Evening #1",
+  "author": "Joseph Sardin & Axeline T.",
+  "page_url": "https://bigsoundbank.com/mountain-evening-1-s3203.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "2:45",
+  "size": "46.3 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "mountain air",
+   "dusk valley"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:mountain",
+   "weather:light_wind",
+   "time:evening",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_mountain",
+  "notes": "Contains a cow and bells."
+ },
+ {
+  "id": "sea_of_the_beach_of_dellec_2",
+  "title": "Sea of the Beach of Dellec #2",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/sea-of-the-beach-of-dellec-2-s2565.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "4:46",
+  "size": "80.3 MB",
+  "bpm": null,
+  "loops": "Page says easy to loop",
+  "login_needed": false,
+  "use_for": [
+   "gentle sea",
+   "coast"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:coast",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_sea",
+  "notes": "Wave strength is not described beyond the tag small."
+ },
+ {
+  "id": "gulls_on_the_harbor",
+  "title": "Gulls on the Harbor",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/gulls-on-the-harbor-s2573.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "1:55",
+  "size": "32.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "harbour with gulls"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:harbour",
+   "place:coast",
+   "time:day",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_sea",
+  "notes": "Gull cries may repeat noticeably."
+ },
+ {
+  "id": "small_fishing_port_1",
+  "title": "Small fishing port #1",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/small-fishing-port-1-s2571.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "2:27",
+  "size": "41.2 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "harbour",
+   "quay"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:harbour",
+   "place:coast",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_sea",
+  "notes": "Very brief page description."
+ },
+ {
+  "id": "watercourse_4",
+  "title": "Watercourse #4",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/watercourse-4-s3135.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit mono",
+  "duration": "1:50",
+  "size": "15.4 MB",
+  "bpm": null,
+  "loops": "Page says easy to loop",
+  "login_needed": false,
+  "use_for": [
+   "river",
+   "waterfall (placed source)"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:river",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_river",
+  "notes": "Mono, which suits a placed 3D source."
+ },
+ {
+  "id": "small_stream_4",
+  "title": "Small Stream #4",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/small-stream-4-s1354.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "1:45",
+  "size": "29.5 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "stream",
+   "river"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:river",
+   "place:mountain",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_river",
+  "notes": "9.7/10 from 78 reviews."
+ },
+ {
+  "id": "watermill",
+  "title": "Watermill",
+  "author": "Pierre Sibanarco (contributor to BigSoundBank)",
+  "page_url": "https://bigsoundbank.com/mill-wheel-bladed-s2768.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "2:48",
+  "size": "47.2 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "water wheel",
+   "mill"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:river",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_river",
+  "notes": "Loop on a whole wheel turn."
+ },
+ {
+  "id": "rain_on_tin_roof_dripping_onto_tin_window_sills",
+  "title": "Rain on tin roof, dripping onto tin window sills",
+  "author": "stecman",
+  "page_url": "https://freesound.org/people/stecman/sounds/569313/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "FLAC 96 kHz/16-bit stereo",
+  "duration": "1:57.391",
+  "size": "23.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "rain on a roof",
+   "indoor rain"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:indoor",
+   "weather:rain",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_rain",
+  "notes": "Tagged thunder, so a rumble may be present."
+ },
+ {
+  "id": "summer_rain_on_terrace",
+  "title": "Summer Rain on Terrace",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/summer-rain-on-terrace-s1019.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "2:37",
+  "size": "29.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "rain on hard ground"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:town",
+   "weather:rain",
+   "time:day",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_rain",
+  "notes": "Described as heavy summer storm drops."
+ },
+ {
+  "id": "rain_and_thunder_4",
+  "title": "Rain and Thunder #4",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/storm-and-rain-4-s2719.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "34:53",
+  "size": "588.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "rain",
+   "thunderstorm"
+  ],
+  "tags": [
+   "mood:tense",
+   "weather:rain",
+   "weather:thunder",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_rain",
+  "notes": "Very large; take a compressed version or trim it."
+ },
+ {
+  "id": "rain_and_thunder_in_a_tent",
+  "title": "Rain and thunder in a tent",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/rain-and-storm-in-a-tent-s0820.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "3:30",
+  "size": "39.3 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "rain on soft cover"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:indoor",
+   "weather:rain",
+   "weather:thunder",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_rain",
+  "notes": "Back-up choice (5.7/10)."
+ },
+ {
+  "id": "distant_thunder_wav",
+  "title": "Distant Thunder.wav",
+  "author": "sarson",
+  "page_url": "https://freesound.org/people/sarson/sounds/195522/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [
+   "Distant Thunder.wav"
+  ],
+  "format": "WAV 96 kHz/24-bit stereo",
+  "duration": "0:17.243",
+  "size": "9.5 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "distant thunder"
+  ],
+  "tags": [
+   "mood:tense",
+   "place:field",
+   "weather:thunder",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_thunder",
+  "notes": "Added in this check. Recorded with no rain."
+ },
+ {
+  "id": "thunder_8",
+  "title": "Thunder #8",
+  "author": "Joseph Sardin & Axeline T.",
+  "page_url": "https://bigsoundbank.com/thunder-8-s3181.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit mono",
+  "duration": "0:42",
+  "size": "5.9 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "thunder one-shot"
+  ],
+  "tags": [
+   "mood:tense",
+   "weather:thunder",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_thunder",
+  "notes": "Single clap without rain."
+ },
+ {
+  "id": "quiet_neighborhood_ambience_light_wind_no_people",
+  "title": "Quiet Neighborhood Ambience (light wind, no people)",
+  "author": "ahriik",
+  "page_url": "https://freesound.org/people/ahriik/sounds/481964/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit mono",
+  "duration": "0:39.039",
+  "size": "5.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "town air",
+   "open yard",
+   "arena exterior"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:town",
+   "weather:light_wind",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_town",
+  "notes": "Mono and short. Distant cars."
+ },
+ {
+  "id": "village_city_center_1",
+  "title": "Village, city center #1",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/village-city-center-1-s1346.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "4:03",
+  "size": "68.3 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "town air"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:town",
+   "weather:clear",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_town",
+  "notes": "May contain cars or voices."
+ },
+ {
+  "id": "paris_by_night",
+  "title": "Paris by Night",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/paris-by-night-s0680.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "1:21",
+  "size": "15.2 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "city air at night",
+   "neon street"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:city",
+   "time:night",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_town",
+  "notes": "Single vehicles may stand out when looped (6.0/10)."
+ },
+ {
+  "id": "birds_waking_1",
+  "title": "Birds Waking #1",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/awakening-birds-s0222.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "2:55",
+  "size": "30.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "farm",
+   "village morning"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:farm",
+   "weather:clear",
+   "time:morning",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_farm",
+  "notes": "Pigeons, doves, sparrows and chickens."
+ },
+ {
+  "id": "s_100_meters_from_the_stall",
+  "title": "100 Meters from the Stall",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/100-meters-from-the-stall-s0934.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit mono",
+  "duration": "2:07",
+  "size": "11.8 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "distant cattle"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:farm",
+   "time:day",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_farm",
+  "notes": "Low rating (4.6/10); listen first."
+ },
+ {
+  "id": "henhouse",
+  "title": "Henhouse",
+  "author": "DenisChardonnet (contributor to BigSoundBank)",
+  "page_url": "https://bigsoundbank.com/henhouse-s0282.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "0:18",
+  "size": "3.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "farm coop (placed source)"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:farm",
+   "time:day",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_farm",
+  "notes": "Short (5.8/10)."
+ },
+ {
+  "id": "creaking_barn_door",
+  "title": "Creaking barn door",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/creaking-barn-door-s0539.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit mono",
+  "duration": "0:28",
+  "size": "2.6 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "creak one-shot",
+   "barn"
+  ],
+  "tags": [
+   "mood:eerie",
+   "place:farm",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_farm",
+  "notes": "Needs slicing."
+ },
+ {
+  "id": "industrial_factory_fans_loop",
+  "title": "Industrial Factory/Fans Loop",
+  "author": "IanStarGem",
+  "page_url": "https://freesound.org/people/IanStarGem/sounds/271096/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/32-bit stereo",
+  "duration": "0:06.694",
+  "size": "2.3 MB",
+  "bpm": null,
+  "loops": "Yes, described as a loop",
+  "login_needed": true,
+  "use_for": [
+   "factory hum",
+   "single machine or fan bank"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:factory",
+   "place:indoor",
+   "mode:factory_mode",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_factory",
+  "notes": "Made in FL Studio. Under seven seconds, so use it as a layer only."
+ },
+ {
+  "id": "industrial_conveyor_belt",
+  "title": "Industrial Conveyor Belt",
+  "author": "Kinoton",
+  "page_url": "https://freesound.org/people/Kinoton/sounds/519027/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "1:34.169",
+  "size": "25.9 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "conveyor"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:factory",
+   "place:indoor",
+   "mode:factory_mode",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_factory",
+  "notes": "Real large conveyor recorded close up. Cut a steady section to loop."
+ },
+ {
+  "id": "conveyor_belt",
+  "title": "Conveyor belt",
+  "author": "TiesWijnen",
+  "page_url": "https://freesound.org/people/TiesWijnen/sounds/478247/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/24-bit stereo",
+  "duration": "0:16.500",
+  "size": "4.2 MB",
+  "bpm": null,
+  "loops": "Yes, author says loopable",
+  "login_needed": true,
+  "use_for": [
+   "conveyor (small belts)"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:factory",
+   "place:indoor",
+   "mode:factory_mode",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_factory",
+  "notes": "Synthesised supermarket belt."
+ },
+ {
+  "id": "metallic_clang",
+  "title": "Metallic clang",
+  "author": "tomwilkinson",
+  "page_url": "https://freesound.org/people/tomwilkinson/sounds/568786/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "0:07.759",
+  "size": "1.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "distant metal clang",
+   "factory scatter"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:factory",
+   "place:railway",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_factory",
+  "notes": "A magazine rack; pitch it down for weight."
+ },
+ {
+  "id": "banging_on_metal",
+  "title": "banging on metal",
+  "author": "Yuval",
+  "page_url": "https://freesound.org/people/Yuval/sounds/210754/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "1:36.318",
+  "size": "26.5 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "metal clang set",
+   "yard scatter"
+  ],
+  "tags": [
+   "mood:tense",
+   "place:factory",
+   "place:construction",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_factory",
+  "notes": "Many hits in one file; must be sliced. Reverb is added."
+ },
+ {
+  "id": "industry_workshop",
+  "title": "Industry Workshop",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/industry-workshop-s0503.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "2:00",
+  "size": "22.5 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "factory hum",
+   "workshop"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:factory",
+   "place:indoor",
+   "mode:factory_mode",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_factory",
+  "notes": "Metal knocks are recognisable when looped (6.3/10)."
+ },
+ {
+  "id": "technical_room_of_an_industry",
+  "title": "Technical room of an industry",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/technical-room-of-an-industry-s0504.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "0:55",
+  "size": "10.2 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "generator room",
+   "pump house"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:factory",
+   "place:indoor",
+   "mode:factory_mode",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_factory",
+  "notes": "Clicking pump sets a rhythm; cut the loop on a click."
+ },
+ {
+  "id": "ventilation_5",
+  "title": "Ventilation #5",
+  "author": "Joseph Sardin & Axeline T.",
+  "page_url": "https://bigsoundbank.com/ventilation-5-s3598.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "1:17",
+  "size": "21.6 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "ventilation",
+   "rooftop units"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:factory",
+   "mode:factory_mode",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_factory",
+  "notes": "Recorded outdoors."
+ },
+ {
+  "id": "pressure_cooker",
+  "title": "Pressure cooker",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/pressure-cooker-s0805.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit mono",
+  "duration": "1:40",
+  "size": "9.3 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "steam leak"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:factory",
+   "mode:factory_mode",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_factory",
+  "notes": "Kitchen scale; pitch it down."
+ },
+ {
+  "id": "hiss_of_steam_train_1",
+  "title": "Hiss of steam train #1",
+  "author": "GlaneurDeSons (contributor to BigSoundBank)",
+  "page_url": "https://bigsoundbank.com/hiss-of-steam-train-1-s0227.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "0:05",
+  "size": "730 KB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "steam burst"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:railway",
+   "place:factory",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_factory",
+  "notes": "Tags include whistle, so it may not be a plain hiss."
+ },
+ {
+  "id": "neon_or_transformer_1",
+  "title": "Neon or transformer #1",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/neon-or-transformer-1-s2118.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit mono",
+  "duration": "0:10",
+  "size": "1.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "neon signs",
+   "switch room"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:city",
+   "place:indoor",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_electric",
+  "notes": ""
+ },
+ {
+  "id": "electric_transformer_4",
+  "title": "Electric transformer #4",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/electric-transformer-4-s2437.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit mono",
+  "duration": "0:14",
+  "size": "1.9 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "power station",
+   "generator"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:factory",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_electric",
+  "notes": "High-voltage transformer outdoors."
+ },
+ {
+  "id": "atmosphere_scifi_bunker_loop_stereo",
+  "title": "Atmosphere_SciFi_Bunker_Loop_Stereo",
+  "author": "Nox_Sound",
+  "page_url": "https://freesound.org/people/Nox_Sound/sounds/817225/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "0:57.996",
+  "size": "15.9 MB",
+  "bpm": null,
+  "loops": "Yes, described as a loop",
+  "login_needed": true,
+  "use_for": [
+   "bunker and indoor room tone"
+  ],
+  "tags": [
+   "mood:dark",
+   "place:indoor",
+   "place:underground",
+   "mode:zombies",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_indoor",
+  "notes": "Tagged sci-fi, so it may sound slightly futuristic."
+ },
+ {
+  "id": "quarry_tunnel_ambience_3_echoey_wet_droplets",
+  "title": "Quarry Tunnel Ambience 3, Echoey Wet Droplets",
+  "author": "ecfike",
+  "page_url": "https://freesound.org/people/ecfike/sounds/476316/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "2:02.000",
+  "size": "20.5 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "drips",
+   "quarry tunnel",
+   "flooded rooms"
+  ],
+  "tags": [
+   "mood:dark",
+   "place:underground",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_indoor",
+  "notes": "Loud splashes may repeat noticeably."
+ },
+ {
+  "id": "creaking_wood_4_steps",
+  "title": "Creaking Wood 4 Steps",
+  "author": "Rudmer_Rotteveel",
+  "page_url": "https://freesound.org/people/Rudmer_Rotteveel/sounds/502507/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "0:05.825",
+  "size": "1003.6 KB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "creak one-shot",
+   "old house"
+  ],
+  "tags": [
+   "mood:eerie",
+   "place:indoor",
+   "mode:zombies",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_indoor",
+  "notes": "May be mistaken for footsteps and mislead players in hiding modes."
+ },
+ {
+  "id": "cave_1",
+  "title": "Cave #1",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/cave-1-s2135.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "1:12",
+  "size": "20.1 MB",
+  "bpm": null,
+  "loops": "Page says easy to loop",
+  "login_needed": false,
+  "use_for": [
+   "drips",
+   "caves",
+   "tunnels"
+  ],
+  "tags": [
+   "mood:dark",
+   "place:underground",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_indoor",
+  "notes": "Assembled from rain, drip and reverb sounds taken from LaSonotheque; not recorded in a cave."
+ },
+ {
+  "id": "trainidle2_wav",
+  "title": "TrainIdle2.WAV",
+  "author": "Ornery",
+  "page_url": "https://freesound.org/people/Ornery/sounds/233344/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "TrainIdle2.WAV"
+  ],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "1:24.213",
+  "size": "23.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "train yard engine"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:railway",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_rail",
+  "notes": "Added in this check. A diesel locomotive cranking up in a real rail yard. The level may change, so choose a steady part."
+ },
+ {
+  "id": "a_freight_train_violently_shunting_cars",
+  "title": "A freight train violently shunting cars",
+  "author": "serøutōnin--deprivəd",
+  "page_url": "https://freesound.org/people/serøutōnin--deprivəd/sounds/723528/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "0:03.012",
+  "size": "519.3 KB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "train yard one-shot"
+  ],
+  "tags": [
+   "mood:tense",
+   "place:railway",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_rail",
+  "notes": "Added in this check. Described as very loud, so play it quietly and far away."
+ },
+ {
+  "id": "freight09dec_wav",
+  "title": "freight09dec.wav",
+  "author": "Heigh-hoo",
+  "page_url": "https://freesound.org/people/Heigh-hoo/sounds/87376/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [
+   "freight09dec.wav"
+  ],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "0:12.628",
+  "size": "2.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "train yard one-shot"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:railway",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_rail",
+  "notes": "Freight train coming to a stop."
+ },
+ {
+  "id": "diesel_locomotive_stopped",
+  "title": "Diesel locomotive stopped",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/diesel-locomotive-stopped-s0369.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit mono",
+  "duration": "0:40",
+  "size": "3.7 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "locomotive shutting down"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:railway",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_rail",
+  "notes": "Corrected in this check: the page describes the engine being shut off, not a steady idle, so do not loop it whole. Low rating (3.7/10)."
+ },
+ {
+  "id": "passage_of_a_train_7",
+  "title": "Passage of a train #7",
+  "author": "Joseph Sardin & Axeline T.",
+  "page_url": "https://bigsoundbank.com/passage-of-a-train-7-s3415.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit mono",
+  "duration": "0:59",
+  "size": "8.2 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "passing freight"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:railway",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_rail",
+  "notes": "Horn at the start."
+ },
+ {
+  "id": "fireplace_3",
+  "title": "Fireplace #3",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/fireplace-3-s2855.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "3:02",
+  "size": "51.1 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "small fire",
+   "lodge fireplace"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:indoor",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_fire",
+  "notes": "Mix to mono for a placed fire."
+ },
+ {
+  "id": "big_branching_fire_3",
+  "title": "Big branching fire #3",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/big-branching-fire-3-s0989.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/16-bit mono",
+  "duration": "2:09",
+  "size": "12.0 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "large fire",
+   "bonfire",
+   "burning wreck"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:field",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_fire",
+  "notes": "Mono, ready for 3D placement."
+ },
+ {
+  "id": "roadworks_3",
+  "title": "Roadworks #3",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/roadworks-3-s1636.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "3:33",
+  "size": "59.7 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "quarry or yard substitute",
+   "construction tower"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:construction",
+   "time:day",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_construction",
+  "notes": "Worker voices possible."
+ },
+ {
+  "id": "large_crowd_applause_wav",
+  "title": "Large crowd applause.wav",
+  "author": "Bansemer",
+  "page_url": "https://freesound.org/people/Bansemer/sounds/160493/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "Large crowd applause.wav"
+  ],
+  "format": "WAV 48 kHz/16-bit stereo",
+  "duration": "1:22.912",
+  "size": "15.2 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "crowd cheer",
+   "robot arena",
+   "race finish"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "place:arena",
+   "mode:race",
+   "mode:win",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_crowd",
+  "notes": "The page says there is no music in it. The event is not named."
+ },
+ {
+  "id": "crowd_cheer",
+  "title": "Crowd Cheer",
+  "author": "FoolBoyMedia",
+  "page_url": "https://freesound.org/people/FoolBoyMedia/sounds/397434/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "one_shot",
+  "file_names": [],
+  "format": "WAV 44.1 kHz/16-bit stereo",
+  "duration": "0:20.405",
+  "size": "3.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "crowd cheer",
+   "round won"
+  ],
+  "tags": [
+   "mood:upbeat",
+   "place:arena",
+   "mode:win",
+   "energy:high"
+  ],
+  "energy": "high",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_crowd",
+  "notes": "Recorded inside a sleeve, so it may be muffled."
+ },
+ {
+  "id": "crowd_of_50_60_people_2",
+  "title": "Crowd of 50-60 People #2",
+  "author": "Joseph Sardin",
+  "page_url": "https://bigsoundbank.com/crowd-of-50-60-people-2-s3516.html",
+  "licence": "CC0 (public domain)",
+  "licence_evidence": "The sound's own page says CC0 (public domain); the site licence page also lists CC0 1.0 and a public domain dedication.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "3:21",
+  "size": "56.4 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": false,
+  "use_for": [
+   "crowd murmur",
+   "lobby"
+  ],
+  "tags": [
+   "mood:neutral",
+   "place:indoor",
+   "place:arena",
+   "mode:party",
+   "energy:medium"
+  ],
+  "energy": "medium",
+  "tag_basis": "Page title, description and tags; not listened to.",
+  "slot": "amb_crowd",
+  "notes": "Real people talking; filter it so words cannot be made out."
+ },
+ {
+  "id": "underwater_loop_amb_wav",
+  "title": "Underwater [Loop] AMB.wav",
+  "author": "DCSFX",
+  "page_url": "https://freesound.org/people/DCSFX/sounds/366159/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [
+   "Underwater [Loop] AMB.wav"
+  ],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "4:00.000",
+  "size": "65.9 MB",
+  "bpm": null,
+  "loops": "Yes, author says loop-able",
+  "login_needed": true,
+  "use_for": [
+   "underwater"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:underwater",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_underwater",
+  "notes": "Layered from scuba recordings; breathing bubbles may be present."
+ },
+ {
+  "id": "underwater_ambience",
+  "title": "Underwater Ambience",
+  "author": "Kinoton",
+  "page_url": "https://freesound.org/people/Kinoton/sounds/393819/",
+  "licence": "CC0 1.0",
+  "licence_evidence": "Creative Commons 0 is the only licence shown for the sound on its own Freesound page.",
+  "status": "confirmed",
+  "kind": "ambience_loop",
+  "file_names": [],
+  "format": "WAV 48 kHz/24-bit stereo",
+  "duration": "5:11.180",
+  "size": "85.5 MB",
+  "bpm": null,
+  "loops": null,
+  "login_needed": true,
+  "use_for": [
+   "underwater",
+   "deep flood"
+  ],
+  "tags": [
+   "mood:calm",
+   "place:underwater",
+   "energy:low"
+  ],
+  "energy": "low",
+  "tag_basis": "Page title, description, tags and visible comments; not listened to.",
+  "slot": "amb_underwater",
+  "notes": "A processed riverside recording."
+ }
+]

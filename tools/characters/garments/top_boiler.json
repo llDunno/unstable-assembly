@@ -1,0 +1,144 @@
+{
+ "id": "top_boiler",
+ "name": "Boiler suit top",
+ "slot": "top",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": [
+    "torso_u",
+    "neck"
+   ],
+   "cut": {
+    "ref": "neck_01",
+    "axis": "tilt",
+    "slope": 0.35,
+    "d": 0.025,
+    "keep": "below"
+   }
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "pelvis",
+    "axis": "z",
+    "d": -0.03,
+    "keep": "above"
+   }
+  },
+  {
+   "region": "arm_u"
+  },
+  {
+   "region": "arm_l",
+   "cut": {
+    "ref": "lowerarm",
+    "axis": "bone",
+    "at": 0.94,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.032,
+  "torso_u": 0.032,
+  "torso_l": 0.034,
+  "thigh": 0.04,
+  "arm_u": 0.038,
+  "arm_l": 0.036,
+  "neck": 0.016
+ },
+ "round": {
+  "arm_u": 0.45,
+  "arm_l": 0.4
+ },
+ "smooth": 16,
+ "min_gap": 0.01,
+ "wsmooth": 3,
+ "bands": {
+  "arm": {
+   "len": 0.04,
+   "ease": 0.014,
+   "role": "trim",
+   "fade": 0.025
+  }
+ },
+ "collar": {
+  "type": "fold",
+  "h": 0.013,
+  "flare": 0.004,
+  "back_h": 0.017,
+  "back_out": 0.004,
+  "drop": 0.005,
+  "thick": 0.01,
+  "role": "main",
+  "rings": 3,
+  "n": 40,
+  "sink": 0.012
+ },
+ "patches": [
+  {
+   "ref": "spine_03",
+   "dx": 0.0,
+   "dz": -0.09,
+   "w": 0.016,
+   "h": 0.52,
+   "rise": 0.004,
+   "role": "trim",
+   "face": "front",
+   "abs_x": true
+  },
+  {
+   "ref": "spine_03",
+   "dx": 0.09,
+   "dz": 0.075,
+   "w": 0.06,
+   "h": 0.06,
+   "rise": 0.005,
+   "role": "second",
+   "face": "front",
+   "abs_x": true,
+   "chamfer": 0.01
+  }
+ ],
+ "folds": {
+  "drape": 0.002,
+  "noise": 0.0016,
+  "count": 5,
+  "count_torso": 7,
+  "creases": [
+   {
+    "bone": "lowerarm",
+    "bend": [
+     0,
+     -1,
+     0
+    ],
+    "amp": 0.005,
+    "width": 0.07
+   }
+  ]
+ },
+ "hide_margin": {
+  "arm": 0.04,
+  "waist": 0.02
+ },
+ "roles": {
+  "torso_u": "main",
+  "torso_l": "main",
+  "thigh": "main",
+  "arm_u": "main",
+  "arm_l": "main",
+  "neck": "main"
+ },
+ "rules": [],
+ "relax": 70,
+ "keep": 0.5
+}

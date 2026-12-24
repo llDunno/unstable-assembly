@@ -1,0 +1,101 @@
+{
+ "id": "top_vest",
+ "name": "Vest",
+ "slot": "top",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": [
+    "torso_u"
+   ],
+   "cuts": [
+    {
+     "ref": "neck_01",
+     "axis": "tilt",
+     "slope": 0.35,
+     "d": 0.02,
+     "keep": "below"
+    },
+    {
+     "ref": "upperarm",
+     "axis": "x_abs",
+     "d": -0.03,
+     "keep": "inner"
+    }
+   ]
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "pelvis",
+    "axis": "z",
+    "d": -0.01,
+    "keep": "above"
+   }
+  },
+  {
+   "region": "arm_u",
+   "cuts": [
+    {
+     "ref": "neck_01",
+     "axis": "tilt",
+     "slope": 0.35,
+     "d": 0.02,
+     "keep": "below"
+    },
+    {
+     "ref": "upperarm",
+     "axis": "x_abs",
+     "d": -0.03,
+     "keep": "inner"
+    }
+   ]
+  }
+ ],
+ "ease": {
+  "default": 0.016,
+  "torso_u": 0.017,
+  "torso_l": 0.034,
+  "thigh": 0.04,
+  "arm_u": 0.017,
+  "neck": 0.014
+ },
+ "smooth": 14,
+ "min_gap": 0.008,
+ "wsmooth": 2,
+ "bands": {
+  "waist": {
+   "len": 0.03,
+   "ease": 0.03,
+   "role": "trim",
+   "fade": 0.02
+  }
+ },
+ "folds": {
+  "drape": 0.0014,
+  "noise": 0.0012,
+  "count_torso": 8
+ },
+ "hide_margin": {
+  "arm": 0.045,
+  "waist": 0.02
+ },
+ "roles": {
+  "torso_u": "main",
+  "torso_l": "main",
+  "thigh": "main",
+  "arm_u": "main",
+  "neck": "main"
+ },
+ "rules": [],
+ "lip_off": [
+  "arm"
+ ]
+}

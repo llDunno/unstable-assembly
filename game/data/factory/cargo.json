@@ -1,0 +1,18 @@
+{
+ "doc": "Vehicle cargo (docs/FACTORY.md section 5): items a vehicle holds in bulk, by prop id; loaders and unloaders move items in and out. default = any vehicle not listed.",
+ "cargo": {
+  "default": 40,
+  "vehicle_motorcycle": 0,
+  "vehicle_car_hatchback": 40,
+  "vehicle_car_sedan": 60,
+  "vehicle_car_taxi": 60,
+  "vehicle_car_police": 60,
+  "vehicle_car_stationwagon": 120,
+  "vehicle_truck_green": 400,
+  "vehicle_truck_purple": 400,
+  "vehicle_truck_red": 400,
+  "vehicle_truck_yellow": 400,
+  "vehicle_spacetruck": 400,
+  "vehicle_spacetruck_large": 800
+ }
+}

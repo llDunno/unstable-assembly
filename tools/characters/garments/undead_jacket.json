@@ -1,0 +1,49 @@
+{
+ "id": "undead_jacket",
+ "name": "Torn jacket",
+ "slot": "outerwear",
+ "regions": [
+  "torso_u",
+  "arm_u",
+  "arm_l"
+ ],
+ "bare": [],
+ "default_thickness": 0.052,
+ "thickness": {
+  "torso_u": 0.054,
+  "arm_u": 0.05,
+  "arm_l": 0.042
+ },
+ "roles": {
+  "torso_u": "main",
+  "arm_u": "main",
+  "arm_l": "main"
+ },
+ "rules": [
+  {
+   "role": "trim",
+   "near_edge": 0.014
+  },
+  {
+   "role": "second",
+   "below_z": 0.03
+  }
+ ],
+ "tatter": {
+  "seed": 17,
+  "borders": [
+   "torso_l",
+   "hand"
+  ],
+  "depth": 0.11,
+  "freq": 11,
+  "holes": 0.0
+ },
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "smooth": 28,
+ "min_gap": 0.03
+}

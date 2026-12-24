@@ -1,0 +1,308 @@
+{
+	"gadget_blockreader": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.25,
+			0.0
+		],
+		"gadget": "blockreader",
+		"mass": 3.0,
+		"name": "Block reader",
+		"path": "res://assets/models/gadgets/blockreader.tscn",
+		"scale": 1.0,
+		"size": [
+			0.5,
+			0.5,
+			0.5
+		]
+	},
+	"gadget_blockwriter": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.25,
+			0.0
+		],
+		"gadget": "blockwriter",
+		"mass": 3.0,
+		"name": "Block writer",
+		"path": "res://assets/models/gadgets/blockwriter.tscn",
+		"scale": 1.0,
+		"size": [
+			0.5,
+			0.5,
+			0.5
+		]
+	},
+	"gadget_button": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.119999997317791,
+			0.0
+		],
+		"gadget": "button",
+		"mass": 3.0,
+		"name": "Button",
+		"path": "res://assets/models/gadgets/button.tscn",
+		"scale": 1.0,
+		"size": [
+			0.5,
+			0.239999994635582,
+			0.5
+		]
+	},
+	"gadget_chip": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.0700000002980232,
+			0.0
+		],
+		"gadget": "chip",
+		"mass": 1.0,
+		"name": "Chip",
+		"path": "res://assets/models/gadgets/chip.tscn",
+		"scale": 1.0,
+		"size": [
+			0.600000023841858,
+			0.140000000596046,
+			0.600000023841858
+		]
+	},
+	"gadget_door": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			1.20000004768372,
+			0.0
+		],
+		"gadget": "door",
+		"mass": 40.0,
+		"name": "Door",
+		"path": "res://assets/models/gadgets/door.tscn",
+		"scale": 1.0,
+		"size": [
+			1.60000002384186,
+			2.40000009536743,
+			0.200000002980232
+		]
+	},
+	"gadget_keypad": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.349999994039536,
+			0.0
+		],
+		"gadget": "keypad",
+		"mass": 3.0,
+		"name": "Keypad",
+		"path": "res://assets/models/gadgets/keypad.tscn",
+		"scale": 1.0,
+		"size": [
+			0.5,
+			0.699999988079071,
+			0.140000000596046
+		]
+	},
+	"gadget_lamp": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.28999999165535,
+			0.0
+		],
+		"gadget": "lamp",
+		"mass": 2.0,
+		"name": "Lamp",
+		"path": "res://assets/models/gadgets/lamp.tscn",
+		"scale": 1.0,
+		"size": [
+			0.400000005960464,
+			0.579999983310699,
+			0.400000005960464
+		]
+	},
+	"gadget_motor": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.330000013113022,
+			0.0
+		],
+		"gadget": "motor",
+		"mass": 8.0,
+		"name": "Motor",
+		"path": "res://assets/models/gadgets/motor.tscn",
+		"scale": 1.0,
+		"size": [
+			0.5,
+			0.660000026226044,
+			0.5
+		]
+	},
+	"gadget_piston": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.600000023841858,
+			0.0
+		],
+		"gadget": "piston",
+		"mass": 20.0,
+		"name": "Piston",
+		"path": "res://assets/models/gadgets/piston.tscn",
+		"scale": 1.0,
+		"size": [
+			0.600000023841858,
+			1.20000004768372,
+			0.600000023841858
+		]
+	},
+	"gadget_plate": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.0500000007450581,
+			0.0
+		],
+		"gadget": "plate",
+		"mass": 25.0,
+		"name": "Pressure plate",
+		"path": "res://assets/models/gadgets/plate.tscn",
+		"scale": 1.0,
+		"size": [
+			1.39999997615814,
+			0.100000001490116,
+			1.39999997615814
+		]
+	},
+	"gadget_proximity": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.200000002980232,
+			0.0
+		],
+		"gadget": "proximity",
+		"mass": 2.0,
+		"name": "Proximity sensor",
+		"path": "res://assets/models/gadgets/proximity.tscn",
+		"scale": 1.0,
+		"size": [
+			0.600000023841858,
+			0.400000005960464,
+			0.600000023841858
+		]
+	},
+	"gadget_ranger": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.200000002980232,
+			0.0
+		],
+		"gadget": "ranger",
+		"mass": 2.0,
+		"name": "Ranger",
+		"path": "res://assets/models/gadgets/ranger.tscn",
+		"scale": 1.0,
+		"size": [
+			0.400000005960464,
+			0.400000005960464,
+			0.550000011920929
+		]
+	},
+	"gadget_screen": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.474999994039536,
+			0.0
+		],
+		"gadget": "screen",
+		"mass": 8.0,
+		"name": "Screen",
+		"path": "res://assets/models/gadgets/screen.tscn",
+		"scale": 1.0,
+		"size": [
+			1.20000004768372,
+			0.949999988079071,
+			0.200000002980232
+		]
+	},
+	"gadget_speaker": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.349999994039536,
+			0.0
+		],
+		"gadget": "speaker",
+		"mass": 5.0,
+		"name": "Speaker",
+		"path": "res://assets/models/gadgets/speaker.tscn",
+		"scale": 1.0,
+		"size": [
+			0.449999988079071,
+			0.699999988079071,
+			0.349999994039536
+		]
+	},
+	"gadget_thruster": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.349999994039536,
+			0.0
+		],
+		"gadget": "thruster",
+		"mass": 5.0,
+		"name": "Wire thruster",
+		"path": "res://assets/models/gadgets/thruster.tscn",
+		"scale": 1.0,
+		"size": [
+			0.5,
+			0.699999988079071,
+			0.5
+		]
+	},
+	"gadget_timer": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.25,
+			0.0
+		],
+		"gadget": "timer",
+		"mass": 2.0,
+		"name": "Timer",
+		"path": "res://assets/models/gadgets/timer.tscn",
+		"scale": 1.0,
+		"size": [
+			0.5,
+			0.5,
+			0.200000002980232
+		]
+	},
+	"gadget_toggle": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.209999993443489,
+			0.0
+		],
+		"gadget": "toggle",
+		"mass": 3.0,
+		"name": "Toggle switch",
+		"path": "res://assets/models/gadgets/toggle.tscn",
+		"scale": 1.0,
+		"size": [
+			0.400000005960464,
+			0.419999986886978,
+			0.5
+		]
+	}
+}

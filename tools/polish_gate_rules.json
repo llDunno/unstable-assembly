@@ -1,0 +1,2890 @@
+{
+ "_about": "Per-item verdict rules of the polish gate (tools/polish_gate.sh). how: auto = every condition in conds must hold (a condition is [key, op, value]; key names a number the gate measured, in scratch/gate/values.json; a * in a key means every matching key must hold (a fourth number in a condition is how many matching keys there must be: fewer is \"not measured\"); a missing key means not measured); person = only a person can judge it; unmeasured = no script yet (say what is missing in note). plan = what docs/POLISH_PLAN.md appendix A said (state letters: Y checked yes, y inferred yes, N checked no, n partly or probably no, ? unknown; then the pointer). Later waves change how/conds when a script exists or a fix lands.",
+ "items": {
+  "1": {
+   "sec": "A",
+   "sev": "A",
+   "proof": "T",
+   "title": "Primary reacts locally within 3 frames (blocks, props, tools, guns tested)",
+   "how": "auto",
+   "plan": "y `tools_game/tool_handler.gd:41` answers in the input event; `combat/weapons.gd:134`; `gfx/block_view.gd:34`",
+   "note": "tested: break and place a block, physgun grab and release, gravity gun punt, weld first click, spawn a prop, fire, hit; every tool: item 10; median of the trials (the worst trial is in the response tables)",
+   "conds": [
+    [
+     "response.lag0.primary.*.first_med",
+     "<=",
+     3,
+     8
+    ]
+   ]
+  },
+  "2": {
+   "sec": "A",
+   "sev": "A",
+   "proof": "T",
+   "title": "Secondary reacts locally within 3 frames",
+   "how": "auto",
+   "plan": "y `tools_game/tool_feedback.gd:118`",
+   "note": "tested: place a block (counted from the button coming up); median of the trials (the worst trial is in the response tables)",
+   "conds": [
+    [
+     "response.lag0.secondary.*.first_med",
+     "<=",
+     3,
+     1
+    ]
+   ]
+  },
+  "3": {
+   "sec": "A",
+   "sev": "A",
+   "proof": "T",
+   "title": "Reload reacts locally within 3 frames",
+   "how": "auto",
+   "plan": "y same; weapon reload when full stays silent",
+   "note": "tested: R with the blaster in Barricade, a mode with ammo (game/tests/gate/gate_response.gd --only=reload_real, step reload_real), at least 3 trials in every lane: the magazine is short by two shots, the server answers with the reload. A real reload has three parts and each is measured on its own (frames after the key): the ARMS (the body's reload motion, started by the key itself: local, the 'first reaction'), the GUN'S TILT and the RELOAD SOUND (both are set when the server's answer arrives: request_reload in combat/weapons.gd). Measured with no delay AND with 100 ms of pretended round trip: what is local does not depend on the delay, what waits for the server does. With the arms alone the verdict sits on a one-frame margin (2 to 4 frames, a coin flip: it said 4 in one run and 3 in the next); the tilt and the sound take 7 to 8 frames at 100 ms, which is what the rule must see. So the reload passes only when the arms move within 3 frames AND the gun and its sound answer within 3 frames at 100 ms as well. The first version measured this in Sandbox, where the blaster has no ammo and R only plays a check chime: that said nothing about a real reload A second measurement stays beside it: gate_response --only=reload in Last Stand on the Bunker (magazine one short, tools/polish_gate.sh steps resp0 and resp100, keys response.lagN.reload.reload_gun.*): R starts the reload pose and sound at once, before the server's RELOADING; median of the trials. Sandbox has nothing to reload and is not counted. The condition of item 3 at no delay reads every row below reload (reload_real and reload_gun).",
+   "conds": [
+    [
+     "response.lag0.reload.*.first_med",
+     "<=",
+     3,
+     1
+    ],
+    [
+     "response.lag100.reload.reload_real.first_med",
+     "<=",
+     3,
+     1
+    ],
+    [
+     "response.lag100.reload.reload_real.tilt_med",
+     "<=",
+     3,
+     1
+    ],
+    [
+     "response.lag100.reload.reload_real.rsound_med",
+     "<=",
+     3,
+     1
+    ],
+    [
+     "response.lag100.reload.reload_real.trials",
+     ">=",
+     3,
+     1
+    ]
+   ]
+  },
+  "4": {
+   "sec": "A",
+   "sev": "B",
+   "proof": "T",
+   "title": "Mouse look applies in the same rendered frame",
+   "how": "auto",
+   "plan": "y `player/local_controller.gd:149`, camera at `:433`",
+   "conds": [
+    [
+     "response.lag0.other.look.first_max",
+     "<=",
+     3
+    ],
+    [
+     "response.lag0.other.look.view_max",
+     "<=",
+     3
+    ]
+   ]
+  },
+  "5": {
+   "sec": "A",
+   "sev": "B",
+   "proof": "T",
+   "title": "Hotbar switch shows the new viewmodel within 100 ms",
+   "how": "auto",
+   "plan": "y equip motion in `gfx/gun_view.gd`",
+   "note": "100 ms = 6 frames at 60 per second",
+   "conds": [
+    [
+     "response.lag0.other.hotbar.first_max",
+     "<=",
+     6
+    ]
+   ]
+  },
+  "6": {
+   "sec": "A",
+   "sev": "A",
+   "proof": "G",
+   "title": "No handler waits for the server before first feedback",
+   "how": "auto",
+   "plan": "y tools, blocks and shots answer locally; prop spawn not checked",
+   "note": "run with 100 ms pretended round trip; median of the trials (the worst trial is in the response tables). The reload is a real one in Barricade (see item 3)",
+   "conds": [
+    [
+     "response.lag100.primary.*.first_med",
+     "<=",
+     3,
+     8
+    ],
+    [
+     "response.lag100.secondary.*.first_med",
+     "<=",
+     3,
+     1
+    ],
+    [
+     "response.lag100.reload.reload_real.first_med",
+     "<=",
+     3,
+     1
+    ]
+   ]
+  },
+  "7": {
+   "sec": "A",
+   "sev": "B",
+   "proof": "T",
+   "title": "Clicks within 0.15 s of cooldown end are buffered",
+   "how": "auto",
+   "plan": "N no buffer anywhere outside jump (`local_controller.gd:5`)",
+   "note": "blaster: second click 0.10 s before the gun is ready; the controller keeps a click that comes up to 0.15 s early (LocalController._click), tests/pl1b_body.gd also covers a waiting release, switching item and the punt window",
+   "conds": [
+    [
+     "click.shots_with_early_second_click",
+     ">=",
+     2
+    ]
+   ]
+  },
+  "8": {
+   "sec": "A",
+   "sev": "C",
+   "proof": "T",
+   "title": "Physgun wheel gives sight or sound",
+   "how": "person",
+   "plan": "? no cue in `tool_gun_anim.gd`; the prop itself moves",
+   "note": "only the hand changes while the wheel turns a held prop (measured, about 4 frames), which cannot be told apart from the prop moving; a person decides whether that counts"
+  },
+  "9": {
+   "sec": "A",
+   "sev": "B",
+   "proof": "T",
+   "title": "No click adds over 2 ms to a frame",
+   "how": "auto",
+   "plan": "? never measured",
+   "note": "time the click handlers need, in microseconds: the input queue is flushed inside the timed part (a handler that runs at the start of the next frame is counted), plus the script time of the two frames after it above a calm frame",
+   "conds": [
+    [
+     "response.lag0.*.*.click_us_med",
+     "<=",
+     2000,
+     16
+    ]
+   ]
+  },
+  "10": {
+   "sec": "B",
+   "sev": "A",
+   "proof": "T",
+   "title": "Every tool x {LMB, RMB, R} x {prop, block, sky} gives hand and sound",
+   "how": "auto",
+   "plan": "y `tool_feedback.gd:70-112`, tests `tests/b_feel.gd`",
+   "note": "13 tools x 3 buttons x prop, block, sky; hand and sound both must answer",
+   "conds": [
+    [
+     "matrix.cells_missing",
+     "==",
+     0
+    ]
+   ]
+  },
+  "11": {
+   "sec": "B",
+   "sev": "A",
+   "proof": "T",
+   "title": "\"Nothing there\" is identical across tools",
+   "how": "auto",
+   "plan": "Y `tool_feedback.gd:160`",
+   "note": "one answer in hand, crosshair and sound for LMB at the sky across all tools",
+   "conds": [
+    [
+     "matrix.nothing_signatures",
+     "==",
+     1
+    ]
+   ]
+  },
+  "12": {
+   "sec": "B",
+   "sev": "A",
+   "proof": "T",
+   "title": "\"Not allowed\" shows a reason",
+   "how": "auto",
+   "plan": "N tools: `tool_server.gd:439` gives ring and sound only. Blocks and props do show text (`ui/refusals.gd`)",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); a refused tool request is answered with a sentence for each cause (ten causes), and the same cause three times in a row sends the text once; the interface shows it in the warn slot. Block and prop refusals already had text (ui/refusals.gd); the 'mode' sentence says whether no tool works or only this one (and which do)",
+   "conds": [
+    [
+     "ui.refusal_texts_per_cause",
+     "==",
+     1
+    ],
+    [
+     "ui.refusal_all_causes_worded",
+     "==",
+     1
+    ],
+    [
+     "ui.refusal_mode_accurate",
+     "==",
+     1
+    ]
+   ]
+  },
+  "13": {
+   "sec": "B",
+   "sev": "B",
+   "proof": "T",
+   "title": "\"Too far\" differs from \"not allowed\"",
+   "how": "auto",
+   "plan": "Y `tool_reticle.gd:50`",
+   "note": "game/tests/gate/gate_feel.gd (step feel, real interface, real input): the gravity gun clicked on a prop of your own that is 12 m away (the tool says too far) and on a frozen prop (the tool says not allowed): the outcome class, the ring round the crosshair (pixels that differ between the two rings), the sound and the words of the server must all differ",
+   "conds": [
+    [
+     "feel.far_vs_denied.outcome_differs",
+     "==",
+     1
+    ],
+    [
+     "feel.far_vs_denied.ring_differs_pixels",
+     ">=",
+     60
+    ],
+    [
+     "feel.far_vs_denied.sound_differs",
+     "==",
+     1
+    ],
+    [
+     "feel.far_vs_denied.text_differs",
+     "==",
+     1
+    ]
+   ]
+  },
+  "14": {
+   "sec": "B",
+   "sev": "B",
+   "proof": "P",
+   "title": "Cooldown shows on the crosshair",
+   "how": "person",
+   "plan": "N `ui/hud.gd:219` static cross",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "15": {
+   "sec": "B",
+   "sev": "A",
+   "proof": "P",
+   "title": "Tool viewmodel moves on click (LMB on a prop, every tool)",
+   "how": "auto",
+   "plan": "Y `tools_game/tool_gun_anim.gd`",
+   "conds": [
+    [
+     "matrix.*.lmb.prop.hand",
+     "==",
+     1,
+     13
+    ]
+   ]
+  },
+  "16": {
+   "sec": "B",
+   "sev": "B",
+   "proof": "P",
+   "title": "Two-click tools preview the second click",
+   "how": "person",
+   "plan": "Y `tool_feedback.gd:268`",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "17": {
+   "sec": "B",
+   "sev": "C",
+   "proof": "T",
+   "title": "Cancel has a sound (weld, rope, axis)",
+   "how": "auto",
+   "plan": "y `tool_feedback.gd:94`",
+   "conds": [
+    [
+     "cancel.*.sound",
+     "==",
+     1,
+     3
+    ]
+   ]
+  },
+  "18": {
+   "sec": "B",
+   "sev": "B",
+   "proof": "P",
+   "title": "Remover and paint outline their target",
+   "how": "person",
+   "plan": "Y `tool_feedback.gd:258`",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "19": {
+   "sec": "B",
+   "sev": "B",
+   "proof": "P",
+   "title": "Others see which tool I hold",
+   "how": "auto",
+   "plan": "n `player/avatar.gd:197`: physgun, gravity gun, one pose for all other tools",
+   "note": "tests/pl1_anim.gd (aim, holds, muzzle, crowd): the barrel of every gun and tool points along the view within 2 degrees at pitch -80 to 80, standing, walking, strafing, crouching and turned (both adult bodies); at least six different holds among the ten aimed things; the muzzle read in a frame is where it is drawn, within 1 cm, for the adult bodies and the classic ones; 16 far bodies in a fight are updated no more often than idle ones (8 per second) Also (team block, tests/pl2_beam.gd, step block): the flash other players see arrives from the server message (beam.server_message_flashes >= 1).",
+   "conds": [
+    [
+     "anim.aim_err_deg_humans",
+     "<=",
+     2.0
+    ],
+    [
+     "anim.holds_distinct",
+     ">=",
+     6
+    ],
+    [
+     "anim.muzzle_cm_near",
+     "<=",
+     1.0
+    ],
+    [
+     "anim.muzzle_cm_classic",
+     "<=",
+     1.0
+    ],
+    [
+     "anim.crowd_far_hz",
+     "<=",
+     8.5
+    ],
+    [
+     "anim.crowd_mixed_fight_ratio",
+     "<=",
+     1.1
+    ],
+    [
+     "beam.server_message_flashes",
+     ">=",
+     1
+    ]
+   ]
+  },
+  "20": {
+   "sec": "C",
+   "sev": "A",
+   "proof": "T",
+   "title": "Holder sees the prop within 0.15 m of the aim ray in a 90 degrees/s sweep at 100 ms ping",
+   "how": "auto",
+   "plan": "y `tools_game/hold_predict.gd`; `tests/b_feel_net.gd` exists",
+   "note": "game/tests/gate/gate_hold.gd (step hold): a scripted mouse sweep of 90 degrees per second (peak) drives a held prop of 5, 60 and 500 kg; client of a server with 100 ms pretended round trip; the furthest the grab point was from the aim ray during the sweep (cm)",
+   "conds": [
+    [
+     "hold.client.lag100.*.ray_max_cm",
+     "<=",
+     15,
+     3
+    ]
+   ]
+  },
+  "21": {
+   "sec": "C",
+   "sev": "A",
+   "proof": "T",
+   "title": "No held-prop jump over 0.3 m per frame",
+   "how": "auto",
+   "plan": "y same",
+   "note": "game/tests/gate/gate_hold.gd: the longest move of the grab point between two drawn frames while the prop rests and sweeps (30 cm), on a listen server and as a client at 100 ms delay; and game/tests/gate/gate_net.gd: the held prop watched for 24 s while walking at 150 ms delay and 2 % loss: moves that no speed of 18 m/s explains (cm). The net run is made 3 times and the worst counts (a bad run in three is a fail: the held prop drawn kilometres away for a frame was seen in 3 of 6 runs); a position that is NaN or any distance counts, nothing is filtered out as absurd",
+   "conds": [
+    [
+     "hold.host.lag0.*.step_max_cm",
+     "<=",
+     30,
+     3
+    ],
+    [
+     "hold.client.lag100.*.step_max_cm",
+     "<=",
+     30,
+     3
+    ],
+    [
+     "net.walk.held_jump_max_cm",
+     "<=",
+     30
+    ],
+    [
+     "net.runs",
+     ">=",
+     3
+    ],
+    [
+     "net.walk.held_jump_runs_over",
+     "==",
+     0
+    ]
+   ]
+  },
+  "22": {
+   "sec": "C",
+   "sev": "B",
+   "proof": "T",
+   "title": "Settle time rises with mass",
+   "how": "auto",
+   "plan": "Y `tools_game/hold_ctrl.gd:8-13`",
+   "note": "game/tests/gate/gate_hold.gd, no delay (listen server): seconds until the grab point stays within 5 cm after a 3 m step of the aim, for 5, 60 and 500 kg; the smaller of the two rises (5 to 60 kg, 60 to 500 kg) must be at least 17 ms (two samples)",
+   "conds": [
+    [
+     "hold.host.lag0.settle_rise_ms_min",
+     ">=",
+     17
+    ]
+   ]
+  },
+  "23": {
+   "sec": "C",
+   "sev": "A",
+   "proof": "P",
+   "title": "LMB at nothing draws a beam",
+   "how": "person",
+   "plan": "y short pulse `tool_feedback.gd:139`, repeats while held `:249`",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "24": {
+   "sec": "C",
+   "sev": "B",
+   "proof": "T",
+   "title": "Hum plays while holding, lower and louder for heavier props, stops with a fade on release",
+   "how": "auto",
+   "plan": "Y audio/hold_sound.gd (hum while holding, strain when blocked), ticked by `tool_feedback.gd`",
+   "conds": [
+    [
+     "probe.hum_while_holding",
+     "==",
+     1
+    ],
+    [
+     "snd.hum_pitch_by_weight",
+     "==",
+     1
+    ],
+    [
+     "snd.loop_stop_fades",
+     "==",
+     1
+    ]
+   ],
+   "note": "hold half: a real client holds a prop and a hum loop is alive; weight and stop: tests/snd_wave3.gd (pitch falls and level rises with weight; the loop fades out and is freed)"
+  },
+  "25": {
+   "sec": "C",
+   "sev": "B",
+   "proof": "T",
+   "title": "Held prop can be rotated",
+   "how": "auto",
+   "plan": "Y hint `tool_handler.gd:60`, `local_controller.gd:146`",
+   "note": "R held, mouse moved 300 pixels",
+   "conds": [
+    [
+     "probe.held_prop_turned_deg",
+     ">=",
+     10
+    ]
+   ]
+  },
+  "26": {
+   "sec": "C",
+   "sev": "B",
+   "proof": "P",
+   "title": "Blocked prop shows strain, not jitter",
+   "how": "person",
+   "plan": "N no strain code",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "27": {
+   "sec": "C",
+   "sev": "B",
+   "proof": "T",
+   "title": "Release keeps velocity within 10 %",
+   "how": "auto",
+   "plan": "y `hold_ctrl.gd:11`",
+   "note": "game/tests/gate/gate_hold.gd, listen server: the prop's speed in the first drawn frame after the physgun let go divided by its speed in the frame before; 5, 60 and 500 kg, after a flick of the mouse",
+   "conds": [
+    [
+     "hold.host.lag0.*.release_keep",
+     ">=",
+     0.9,
+     3
+    ],
+    [
+     "hold.host.lag0.*.release_keep",
+     "<=",
+     1.1,
+     3
+    ]
+   ]
+  },
+  "28": {
+   "sec": "C",
+   "sev": "A",
+   "proof": "T",
+   "title": "Punt has kick, sound, cooldown cue",
+   "how": "person",
+   "plan": "y `tool_feedback.gd:120-143`; the cooldown cue is only \"no reaction\"",
+   "note": "kick and sound are measured (punt row); the cooldown cue is a judgement"
+  },
+  "29": {
+   "sec": "C",
+   "sev": "C",
+   "proof": "P",
+   "title": "Remote beam starts at the hand",
+   "how": "person",
+   "plan": "? not checked",
+   "note": "needs the beam start of wave 4 (beam_fx uses Avatar.muzzle_global() and calls avatar.aim_at(prop_end) every frame while the beam lives); the muzzle is measured by tests/pl1_anim.gd: anim.muzzle_cm_near and anim.muzzle_cm_classic (0 cm: read in the frame it is drawn in), anim.muzzle_cm_detail1/2 (a body with a live beam against a body refreshed every frame, at most 4 cm), anim.muzzle_cm_detail1/2_nobeam (without a beam: 20 and 58 cm, the regular update rate)"
+  },
+  "30": {
+   "sec": "D",
+   "sev": "A",
+   "proof": "P",
+   "title": "Ghost of the held block in the place cell",
+   "how": "person",
+   "plan": "Y `voxel/block_cursor.gd`, picture `V2/deliver/v2_plan_empty.png`",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "31": {
+   "sec": "D",
+   "sev": "A",
+   "proof": "P",
+   "title": "Outline readable on darkest and lightest block",
+   "how": "person",
+   "plan": "y needs two pictures",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "32": {
+   "sec": "D",
+   "sev": "A",
+   "proof": "P",
+   "title": "Invalid placement differs by shape",
+   "how": "person",
+   "plan": "Y grey and hatched, `block_cursor.gd:4`",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "33": {
+   "sec": "D",
+   "sev": "B",
+   "proof": "P",
+   "title": "Ghost and outline distinguishable together",
+   "how": "person",
+   "plan": "",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "34": {
+   "sec": "D",
+   "sev": "A",
+   "proof": "T",
+   "title": "Server denial is never silent",
+   "how": "auto",
+   "plan": "Y `voxel/voxel_world.gd:369`, `ui/refusals.gd`",
+   "note": "game/tests/gate/gate_world.gd (step world): 12 refusals a player can run into are sent to the server as requests and the notice that comes back is read: block out of reach, taken, protected, in the way of a player; prop too far, own limit; tools on a prop of another player, held by another, frozen (gravity gun), punt too far, the same prop twice, out of range. A refusal with no words is silent. A spawn request for a point outside the world (a player at the edge of a map who aims out over it) is counted too (denials.edge_outside_world_silent == 0): it was left out before, which let the item pass while a silent refusal existed Also (team block, tests/pl2_block.gd, step block): all 14 causes of a refused edit give words, a look and a sound (block.refusal.silent), and a row of blocks past the reach says so once.",
+   "conds": [
+    [
+     "denials.silent",
+     "==",
+     0
+    ],
+    [
+     "denials.cases",
+     ">=",
+     10
+    ],
+    [
+     "denials.edge_outside_world_silent",
+     "==",
+     0
+    ],
+    [
+     "block.refusal.silent",
+     "==",
+     0
+    ],
+    [
+     "block.row.far_notices",
+     "==",
+     1
+    ]
+   ]
+  },
+  "35": {
+   "sec": "D",
+   "sev": "B",
+   "proof": "P",
+   "title": "Placed block pops; broken block has debris",
+   "how": "person",
+   "plan": "n TODO: flash and debris too faint",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "36": {
+   "sec": "D",
+   "sev": "B",
+   "proof": "P",
+   "title": "Block viewmodel moves on click",
+   "how": "auto",
+   "plan": "Y `gfx/block_view.gd:34`",
+   "conds": [
+    [
+     "response.lag0.secondary.place_block.hand_med",
+     "<=",
+     3
+    ],
+    [
+     "response.lag0.primary.break_block.hand_med",
+     "<=",
+     3
+    ]
+   ]
+  },
+  "37": {
+   "sec": "D",
+   "sev": "C",
+   "proof": "T",
+   "title": "Prop rotate has a sound",
+   "how": "auto",
+   "plan": "N `rotate` in `audio/sfx.gd:21` is never played",
+   "note": "R on the prop ghost",
+   "conds": [
+    [
+     "response.lag0.other.rotate_prop.sound_med",
+     "<=",
+     3
+    ]
+   ]
+  },
+  "38": {
+   "sec": "D",
+   "sev": "B",
+   "proof": "P",
+   "title": "Ghost fades when sprinting or hurt",
+   "how": "person",
+   "plan": "N only a quiet ghost in fast modes (`block_cursor.gd:13`)",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "39": {
+   "sec": "E",
+   "sev": "A",
+   "proof": "T",
+   "title": "Every weapon fires with hand, sound and effect",
+   "how": "auto",
+   "plan": "Y `combat/weapons.gd`, `combat/fx.gd`",
+   "note": "every weapon, one shot at the sky; light = light, particles, decal or tracer; guns and launchers only for light",
+   "conds": [
+    [
+     "weapon.*.hand_max",
+     "<=",
+     3,
+     11
+    ],
+    [
+     "weapon.*.sound_max",
+     "<=",
+     3,
+     11
+    ],
+    [
+     "weapon.*.light_max",
+     "<=",
+     3,
+     7
+    ]
+   ]
+  },
+  "40": {
+   "sec": "E",
+   "sev": "A",
+   "proof": "T",
+   "title": "Hit marker within round trip + 50 ms",
+   "how": "auto",
+   "plan": "y `combat/combat.gd:135`",
+   "note": "median of the trials; budget = round trip + 50 ms in frames at 60 per second, plus one frame for the loopback and two for the timers that pretend the delay",
+   "conds": [
+    [
+     "response.lag0.primary.hit.confirm_med",
+     "<=",
+     4
+    ],
+    [
+     "response.lag100.primary.hit.confirm_med",
+     "<=",
+     11
+    ]
+   ]
+  },
+  "41": {
+   "sec": "E",
+   "sev": "B",
+   "proof": "T",
+   "title": "Kill differs from hit by sound and shape",
+   "how": "auto",
+   "plan": "N same `hit` sound; colour only (`combat/hit_marker.gd:25`)",
+   "note": "the real hit-confirm handler called for a hit and for a kill; the chime is no louder on average than the pistol (tests/snd_wave3.gd) Also (team gun, tests/gate/gate_gun.gd, step gun): every one of the 11 weapons tells the shooter about a hit, a headshot and a kill are told apart, three marker kinds are distinct.",
+   "conds": [
+    [
+     "probe.kill_sound_differs",
+     "==",
+     1
+    ],
+    [
+     "probe.kill_marker_pixels",
+     ">",
+     0
+    ],
+    [
+     "probe.kill_shape_differs_pixels",
+     ">",
+     20
+    ],
+    [
+     "snd.kill_rms_over_pistol_db",
+     "<=",
+     1.5
+    ],
+    [
+     "gun.confirm_missing",
+     "==",
+     0
+    ],
+    [
+     "gun.confirm_head_strong",
+     "==",
+     1
+    ],
+    [
+     "gun.confirm_kill",
+     "==",
+     1
+    ],
+    [
+     "gun.marker_kinds_distinct",
+     "==",
+     3
+    ]
+   ]
+  },
+  "42": {
+   "sec": "E",
+   "sev": "B",
+   "proof": "P",
+   "title": "Reload shows progress",
+   "how": "person",
+   "plan": "n gun tilt only (`weapons.gd:126`)",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "43": {
+   "sec": "E",
+   "sev": "A",
+   "proof": "T",
+   "title": "Firing while reloading or forbidden gives a standard answer",
+   "how": "auto",
+   "plan": "N silent returns `weapons.gd:137-141`",
+   "note": "game/tests/gate/gate_feel.gd, in Barricade (ammo): fire while the gun reloads (the hand always moves while it reloads, so only the picture of the crosshair and a sound count); in Robot League (the mode forbids guns): fire. A standard answer is a reaction within 3 frames: 999 = silent Also (team gun, tests/gate/gate_gun.gd, step gun): 11 weapons x every state in which a shot cannot happen (still reloading, empty, out of ammo, before and after the round, a mode that keeps weapons from you, a safe zone): no shot goes out, one line is said, a sound starts, no stack of lines, the line comes again after a pause.",
+   "conds": [
+    [
+     "feel.fire_reloading.first_frames",
+     "<=",
+     3
+    ],
+    [
+     "feel.fire_forbidden.first_frames",
+     "<=",
+     3
+    ],
+    [
+     "feel.fire_forbidden.mode_forbids",
+     "==",
+     1
+    ],
+    [
+     "gun.refuse_cases",
+     ">=",
+     60
+    ],
+    [
+     "gun.refuse_ok",
+     ">=",
+     60
+    ],
+    [
+     "gun.refuse_silent",
+     "==",
+     0
+    ],
+    [
+     "gun.refuse_shots",
+     "==",
+     0
+    ],
+    [
+     "gun.refuse_repeat_lines",
+     "==",
+     1
+    ],
+    [
+     "gun.refuse_again_after_gap",
+     "==",
+     1
+    ]
+   ]
+  },
+  "44": {
+   "sec": "E",
+   "sev": "B",
+   "proof": "P",
+   "title": "Crosshair reflects spread or aim",
+   "how": "person",
+   "plan": "N `ui/hud.gd:219`",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "45": {
+   "sec": "E",
+   "sev": "B",
+   "proof": "T",
+   "title": "No identical shot sound twice running",
+   "how": "auto",
+   "plan": "Y three takes per gun in `assets/sounds/voice/`, `combat/n_sfx.gd` picks another take with pitch and level jitter",
+   "note": "three shots per weapon in the game; the sound file, pitch and volume must not repeat exactly. tests/snd_wave3.gd: 12 shots per voice never repeat a take, pitch and level",
+   "conds": [
+    [
+     "weapon.identical_repeats",
+     "==",
+     0
+    ],
+    [
+     "snd.voice_repeats",
+     "==",
+     0
+    ]
+   ]
+  },
+  "46": {
+   "sec": "E",
+   "sev": "C",
+   "proof": "P",
+   "title": "Starter gun has one extra detail (shell, smoke)",
+   "how": "person",
+   "plan": "",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "47": {
+   "sec": "E",
+   "sev": "B",
+   "proof": "T",
+   "title": "Victim gets direction, sound, flash",
+   "how": "auto",
+   "plan": "Y `ui/hud.gd:228-241`",
+   "note": "game/tests/gate/gate_feel.gd (real interface): a hit comes from the front, right, back and left (the message of the server to the victim, Combat._cl_damage): the arrow on the screen points that way (within 25 degrees), the hurt sound plays and the edge of the screen flashes, all within 3 frames of the message",
+   "conds": [
+    [
+     "feel.victim.arrow_right_way",
+     "==",
+     4
+    ],
+    [
+     "feel.victim.sound",
+     "==",
+     4
+    ],
+    [
+     "feel.victim.edge_flash",
+     "==",
+     4
+    ],
+    [
+     "feel.victim.all_three_within_frames",
+     "<=",
+     3
+    ]
+   ]
+  },
+  "48": {
+   "sec": "F",
+   "sev": "A",
+   "proof": "T",
+   "title": "Flight glides 0.3 to 0.8 s to rest",
+   "how": "auto",
+   "plan": "y TODO \"fixed\"; not measured",
+   "note": "time to 5 % of the top speed after letting go",
+   "conds": [
+    [
+     "flight.glide_s",
+     ">=",
+     0.3
+    ],
+    [
+     "flight.glide_s",
+     "<=",
+     0.8
+    ]
+   ]
+  },
+  "49": {
+   "sec": "F",
+   "sev": "A",
+   "proof": "T",
+   "title": "Leaving flight at speed causes no correction",
+   "how": "auto",
+   "plan": "y TODO \"FIXED\"",
+   "note": "fly up and forward at full speed, let go in the air: the corrections the server counts (a stop in mid air) and the largest step of the body; tests/pl1b_body.gd does the same with a 28 m/s level flight too",
+   "conds": [
+    [
+     "flight.leave_corrections",
+     "==",
+     0
+    ],
+    [
+     "flight.leave_max_step_m",
+     "<=",
+     1.0
+    ]
+   ]
+  },
+  "50": {
+   "sec": "F",
+   "sev": "B",
+   "proof": "T",
+   "title": "Entering flight keeps velocity",
+   "how": "auto",
+   "plan": "y `local_controller.gd:115` no longer zeroes it",
+   "note": "share of the running speed kept the moment flight starts",
+   "conds": [
+    [
+     "flight.enter_speed_kept",
+     ">=",
+     0.9
+    ]
+   ]
+  },
+  "51": {
+   "sec": "F",
+   "sev": "B",
+   "proof": "T",
+   "title": "Coyote time and jump buffer work at 0.1 s",
+   "how": "auto",
+   "plan": "Y `local_controller.gd:5-6`",
+   "note": "jump pressed 0.1 s before landing; jump pressed 0.1 s after walking off an edge",
+   "conds": [
+    [
+     "jump.buffer_0_1s",
+     "==",
+     1
+    ],
+    [
+     "jump.coyote_0_1s",
+     "==",
+     1
+    ]
+   ]
+  },
+  "52": {
+   "sec": "F",
+   "sev": "B",
+   "proof": "T",
+   "title": "Every fall over 0.4 m has a sound",
+   "how": "auto",
+   "plan": "N only over 9 m/s (`local_controller.gd:303`)",
+   "note": "falls of 0.6 m and 1.5 m",
+   "conds": [
+    [
+     "fall.*.land_sound",
+     "==",
+     1,
+     2
+    ]
+   ]
+  },
+  "53": {
+   "sec": "F",
+   "sev": "B",
+   "proof": "T",
+   "title": "Camera dips on hard landing",
+   "how": "auto",
+   "plan": "N gun dips, camera does not",
+   "note": "fall of 6 m, camera drop in centimetres beyond its own rest movement; the design asks for about 5 cm",
+   "conds": [
+    [
+     "probe.fall_600_cm.camera_dip_cm",
+     ">=",
+     3.0
+    ]
+   ]
+  },
+  "54": {
+   "sec": "F",
+   "sev": "B",
+   "proof": "T",
+   "title": "Steps vary and follow surface",
+   "how": "auto",
+   "plan": "Y `player/footsteps.gd`, `assets/sounds/mat/`",
+   "note": "game/tests/gate/gate_world.gd: steps on stone, planks, glass, grass and water: the sound family follows the ground and the file played is of that family; 16 steps in a row on each ground never repeat the same file, pitch and volume; the pitch varies by at least 3 %",
+   "conds": [
+    [
+     "steps.follow_ground",
+     "==",
+     5
+    ],
+    [
+     "steps.families",
+     ">=",
+     4
+    ],
+    [
+     "steps.identical_in_a_row",
+     "==",
+     0
+    ],
+    [
+     "steps.files_used",
+     ">=",
+     12
+    ],
+    [
+     "steps.pitch_spread_pct",
+     ">=",
+     3
+    ]
+   ]
+  },
+  "55": {
+   "sec": "F",
+   "sev": "B",
+   "proof": "T",
+   "title": "Others' steps audible",
+   "how": "auto",
+   "plan": "Y `player/footsteps.gd:3`",
+   "note": "game/tests/gate/gate_world.gd: a remote player walks at 4 m/s at 5, 20 and 45 m from the listener: a voice starts for the strides, its level at the listener (own level less the fall-off by distance) is at least -40 dB at 5 and 20 m, none beyond the reach of 32 m, none while the other crouches. The level is computed from the voice's own properties (its volume and the fall-off of its distance), it is not captured from the bus: the number says how loud the game asks the voice to be, not what reaches the speaker",
+   "conds": [
+    [
+     "steps.other.5m.steps",
+     ">=",
+     3
+    ],
+    [
+     "steps.other.5m.level_db",
+     ">=",
+     -40
+    ],
+    [
+     "steps.other.20m.steps",
+     ">=",
+     3
+    ],
+    [
+     "steps.other.20m.level_db",
+     ">=",
+     -40
+    ],
+    [
+     "steps.other.45m.steps",
+     "==",
+     0
+    ],
+    [
+     "steps.other.crouched_steps",
+     "==",
+     0
+    ]
+   ]
+  },
+  "56": {
+   "sec": "F",
+   "sev": "C",
+   "proof": "T",
+   "title": "Blocked uncrouch gives feedback",
+   "how": "auto",
+   "plan": "N `local_controller.gd:335`",
+   "note": "crouch under a ceiling 1.6 m up, let go of the key: stays low, one refusal (sound and the words \"No room to stand up\"), stands up when the ceiling goes",
+   "conds": [
+    [
+     "uncrouch.stayed_low",
+     "==",
+     1
+    ],
+    [
+     "uncrouch.refused",
+     "==",
+     1
+    ],
+    [
+     "uncrouch.stands_when_free",
+     "==",
+     1
+    ]
+   ]
+  },
+  "57": {
+   "sec": "G",
+   "sev": "A",
+   "proof": "G",
+   "title": "Shake is noise-based (smooth in time, the same at any frame rate)",
+   "how": "auto",
+   "plan": "N `local_controller.gd:442` random per frame",
+   "note": "the real camera code stepped at fixed steps: lag-1 correlation of the tilt at 240 steps a second (needs 0.5; white noise is about 0) and at 60 (needs 0.2: the noise runs at 22 Hz, so at 60 it is a tremor, not a slow sway), and the size at 60 against 240 (0.8 to 1.25)",
+   "conds": [
+    [
+     "probe.shake_autocorr",
+     ">=",
+     0.5
+    ],
+    [
+     "probe.shake_autocorr_60",
+     ">=",
+     0.2
+    ],
+    [
+     "probe.shake_rate_ratio",
+     ">=",
+     0.8
+    ],
+    [
+     "probe.shake_rate_ratio",
+     "<=",
+     1.25
+    ]
+   ]
+  },
+  "58": {
+   "sec": "G",
+   "sev": "A",
+   "proof": "T",
+   "title": "Shake setting off removes all shake (and shake exists when on)",
+   "how": "auto",
+   "plan": "Y `comfort/comfort.gd:15` (a switch, not a slider)",
+   "conds": [
+    [
+     "probe.shake_level0_rms_deg",
+     "<=",
+     0.001
+    ],
+    [
+     "probe.shake_reduced_rms_deg",
+     "<=",
+     0.001
+    ],
+    [
+     "probe.shake_off_rms_deg",
+     "<=",
+     0.001
+    ],
+    [
+     "probe.shake_rms_deg",
+     ">",
+     0.01
+    ],
+    [
+     "probe.shake_half_ratio",
+     ">=",
+     0.4
+    ],
+    [
+     "probe.shake_half_ratio",
+     "<=",
+     0.6
+    ]
+   ],
+   "note": "through the controls of the Comfort page: the slider at 0 %, reduced motion on, the old reduce_shake key; the slider at 50 % gives half the size; on, the shake is there"
+  },
+  "59": {
+   "sec": "G",
+   "sev": "B",
+   "proof": "G",
+   "title": "No first-person camera translation except landing",
+   "how": "auto",
+   "plan": "",
+   "note": "first person: standing with a full shake and a gun kick, walking, sprinting: the camera stays at the eye of the body (shake and kick turn the view, only the landing dip moves it, see item 53)",
+   "conds": [
+    [
+     "comfort.cam_translation_cm",
+     "<=",
+     0.5
+    ]
+   ]
+  },
+  "60": {
+   "sec": "G",
+   "sev": "B",
+   "proof": "T",
+   "title": "FOV eases; one default",
+   "how": "auto",
+   "plan": "Y `ui/settings_panel.gd:12`, `local_controller.gd:446`",
+   "note": "one default in the code; a change of 20 degrees moves at most half in the first frame",
+   "conds": [
+    [
+     "static.fov_distinct_defaults",
+     "==",
+     1
+    ],
+    [
+     "probe.fov_first_frame_share",
+     "<=",
+     0.5
+    ]
+   ]
+  },
+  "61": {
+   "sec": "G",
+   "sev": "B",
+   "proof": "P",
+   "title": "Third-person boom never clips walls",
+   "how": "person",
+   "plan": "y ray in `local_controller.gd:424`",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "62": {
+   "sec": "G",
+   "sev": "C",
+   "proof": "T",
+   "title": "Vehicle camera follows yaw smoothly",
+   "how": "auto",
+   "plan": "? play",
+   "note": "measured: a sedan through a left bend with the mouse still (tests/gate/gate_vehicle.gd, in the probes): the car turns, the view ends within 0.35 rad of its heading, never turns by itself faster than 2.6 rad/s nor changes that by more than 6 rad/s^2 (made-up bend at 30, 60 and 144 frames a second). How it feels is still for a person: the first watching test, item 11 of the tally sheet",
+   "conds": [
+    [
+     "vehicle.cam.turned_rad",
+     ">=",
+     0.8
+    ],
+    [
+     "vehicle.cam.gap_end_rad",
+     "<=",
+     0.35
+    ],
+    [
+     "vehicle.cam.max_omega",
+     "<=",
+     2.6
+    ],
+    [
+     "vehicle.cam.max_alpha",
+     "<=",
+     6.0
+    ],
+    [
+     "vehicle.wheels.front_rad",
+     ">=",
+     0.08
+    ],
+    [
+     "vehicle.wheels.rear_rad",
+     "<=",
+     0.02
+    ]
+   ]
+  },
+  "63": {
+   "sec": "G",
+   "sev": "B",
+   "proof": "T",
+   "title": "Death and respawn transition, not cut",
+   "how": "auto",
+   "plan": "? `comfort/spectate.gd` exists; no fade found",
+   "note": "measured proxies: the death view never moves more than 30 cm in a frame (it eases out at 5 m/s, a slow frame is capped, no cut), the respawn starts under a veil of at least 0.5 that is gone within 1 s, the own body is never drawn while the lens is inside it and its bounding rectangle stays under 75 % of the picture; a person still looks at the picture sequence in deliver/body (the proof of the list is P)",
+   "conds": [
+    [
+     "probe.death_cam_step_cm",
+     "<=",
+     30.0
+    ],
+    [
+     "probe.respawn_veil_start",
+     ">=",
+     0.5
+    ],
+    [
+     "probe.death_body_inside_lens",
+     "<=",
+     0
+    ],
+    [
+     "probe.death_body_cover_pct",
+     "<=",
+     75.0
+    ],
+    [
+     "probe.respawn_veil_s",
+     "<=",
+     1.0
+    ]
+   ]
+  },
+  "64": {
+   "sec": "H",
+   "sev": "A",
+   "proof": "G",
+   "title": "Every sound name defined is played somewhere",
+   "how": "auto",
+   "plan": "N at least `rotate`; a full check is a wave 0 script",
+   "note": "orphans are listed in the sound table below",
+   "conds": [
+    [
+     "sounds.orphans_defined",
+     "==",
+     0
+    ]
+   ]
+  },
+  "65": {
+   "sec": "H",
+   "sev": "A",
+   "proof": "T",
+   "title": "Every action has a sound, every sound played exists",
+   "how": "auto",
+   "plan": "N prop rotate, block and tool selection, small landings",
+   "note": "no name is played that does not exist, and each tested action makes a sound",
+   "conds": [
+    [
+     "sounds.played_missing",
+     "==",
+     0
+    ],
+    [
+     "response.lag0.other.jump.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.secondary.place_block.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.primary.break_block.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.primary.grab.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.primary.release.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.primary.punt.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.primary.weld_first.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.primary.spawn_prop.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.other.rotate_prop.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.primary.fire.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.reload.reload_gun.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.primary.hit.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.other.use.sound_med",
+     "<",
+     999
+    ],
+    [
+     "response.lag0.other.hotbar.sound_med",
+     "<",
+     999
+    ]
+   ]
+  },
+  "66": {
+   "sec": "H",
+   "sev": "B",
+   "proof": "T",
+   "title": "Master never clips in the effect storm (1 dB to spare)",
+   "how": "auto",
+   "plan": "N no limiter on any bus",
+   "note": "peak of the master bus during the effect storm, read 60 times a second (Dummy audio driver); the Master bus has a limiter (audio/sfx.gd) with its ceiling at -1.5 dB. tests/snd_wave3.gd runs a second storm of explosions, impacts and gunfire without the graphics",
+   "conds": [
+    [
+     "audio.master_peak_db.*",
+     "<=",
+     -1.0,
+     3
+    ],
+    [
+     "snd.storm_peak_db",
+     "<=",
+     -1.0
+    ],
+    [
+     "snd.limiter_on_master",
+     "==",
+     1
+    ]
+   ]
+  },
+  "67": {
+   "sec": "H",
+   "sev": "B",
+   "proof": "T",
+   "title": "Repeated sounds vary",
+   "how": "auto",
+   "plan": "Y every one-shot of `audio/sfx.gd` and `combat/n_sfx.gd` jitters pitch and level and never repeats a take",
+   "note": "tests/snd_wave3.gd plays every Sfx name 8 times and every gun, swing and reload voice 12 times: file, pitch and level never repeat",
+   "conds": [
+    [
+     "snd.vary_identical",
+     "==",
+     0
+    ],
+    [
+     "snd.vary_take_repeats",
+     "==",
+     0
+    ],
+    [
+     "snd.voice_repeats",
+     "==",
+     0
+    ]
+   ]
+  },
+  "68": {
+   "sec": "H",
+   "sev": "B",
+   "proof": "T",
+   "title": "Loops have no seam",
+   "how": "auto",
+   "plan": "Y the loops are made with whole cycles (tools_dev/snd_wave3.py), the loop point is checked on the imported samples",
+   "note": "tests/snd_wave3.gd reads the samples of the 14 loops: the jump from the last sample to the first is within the ordinary steps of the sound (worst 4 x the usual step; a click is above 6), and the stream is set to loop",
+   "conds": [
+    [
+     "snd.loops_checked",
+     ">=",
+     14
+    ],
+    [
+     "snd.loops_bad",
+     "==",
+     0
+    ],
+    [
+     "snd.loop_seam_worst_ratio",
+     "<=",
+     6.0
+    ]
+   ]
+  },
+  "69": {
+   "sec": "H",
+   "sev": "B",
+   "proof": "T",
+   "title": "World sounds attenuate; own sounds flat",
+   "how": "auto",
+   "plan": "Y `audio/sfx.gd` and `combat/n_sfx.gd` (positional players for world sounds, flat players for own)",
+   "note": "tests/snd_wave3.gd measures the SFX bus: an explosion heard at 8, 20 and 45 m, the same sound flat with the listener moved 80 m, and a rifle shot at 10 and 80 m; an enemy pistol and SMG shot 25 m away must still peak above -19 dBFS on the bus (captured, tests/snd_wave3.gd)",
+   "conds": [
+    [
+     "snd.world_drop_db",
+     ">=",
+     10.0
+    ],
+    [
+     "snd.gun_drop_db",
+     ">=",
+     6.0
+    ],
+    [
+     "snd.own_flat_delta_db",
+     "<=",
+     1.5
+    ],
+    [
+     "snd.enemy_pistol_25m_db",
+     ">=",
+     -19.0
+    ],
+    [
+     "snd.enemy_smg_25m_db",
+     ">=",
+     -19.0
+    ]
+   ]
+  },
+  "70": {
+   "sec": "H",
+   "sev": "B",
+   "proof": "T",
+   "title": "Music ducks under stingers",
+   "how": "auto",
+   "plan": "N none; music is off by default (`sfx.gd:58`)",
+   "conds": [
+    [
+     "audio.music_duck_db",
+     ">=",
+     3.0
+    ]
+   ]
+  },
+  "71": {
+   "sec": "H",
+   "sev": "C",
+   "proof": "W",
+   "title": "Prop impacts differ by material",
+   "how": "person",
+   "plan": "Y `props/mat_sound.gd`",
+   "note": "judged by listening or with a stopwatch"
+  },
+  "72": {
+   "sec": "H",
+   "sev": "B",
+   "proof": "T",
+   "title": "Volume sliders act at once; 0 is silent",
+   "how": "auto",
+   "plan": "y `sfx.gd:49`",
+   "conds": [
+    [
+     "volume.zero_db_max",
+     "<=",
+     -60
+    ],
+    [
+     "volume.half_error_db",
+     "<=",
+     0.5
+    ]
+   ]
+  },
+  "73": {
+   "sec": "I",
+   "sev": "A",
+   "proof": "P",
+   "title": "Every panel has a 60 to 200 ms transition",
+   "how": "auto",
+   "plan": "N only toasts, notices and the announcement tween",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); every panel of the interface (spawn menu, pause, settings, scoreboard, wardrobe, store, dialog, result panel) is opened with visible = true and must be mid-fade one frame later and fully shown after 0.3 s; open 140 ms, close 100 ms. Panels that modes build themselves are the rollout teams' (they use Motion.open)",
+   "conds": [
+    [
+     "ui.panels_with_transition",
+     "==",
+     8
+    ],
+    [
+     "ui.panel_open_ms",
+     ">=",
+     60
+    ],
+    [
+     "ui.panel_open_ms",
+     "<=",
+     200
+    ],
+    [
+     "ui.panel_close_ms",
+     ">=",
+     60
+    ],
+    [
+     "ui.panel_close_ms",
+     "<=",
+     200
+    ]
+   ]
+  },
+  "74": {
+   "sec": "I",
+   "sev": "A",
+   "proof": "P",
+   "title": "Buttons show hover, press, disabled",
+   "how": "auto",
+   "plan": "y theme styles and sounds (`ui/ui_kit.gd:32`); no press motion",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); theme: hover, pressed and disabled each differ from normal; a pressed button shrinks to 96 % and springs back (not with reduced motion: tested too)",
+   "conds": [
+    [
+     "ui.button_states",
+     "==",
+     3
+    ],
+    [
+     "ui.button_press_motion",
+     "==",
+     1
+    ]
+   ]
+  },
+  "75": {
+   "sec": "I",
+   "sev": "A",
+   "proof": "P",
+   "title": "Announcements never overlap",
+   "how": "auto",
+   "plan": "N pictures: `.tools/z_sheet.png`, `V5/deliver/v5_heist_attack_hud.png`, `v5_telephone_build_hud.png`, `v5_timeloop_hud_bridges.png`, `V3/deliver/shot_v3_spot_study.png`",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); the announcement queue shows one message at a time (same text once, stale dropped); with every slot filled at 1280x720 and 1920x1080 and interface sizes 75, 100 and 150 % no two on-screen items overlap and none leaves the screen, also with the result panel up. Pictures of every mode are the integrator's check; one voice: the rule card yields to a mode's own card and the banner objective yields to a card that says the same; a stretched frame goes back to the screen size (the hotbar stayed below the screen in Flood); Barricade and Flood panels sit in slots (tests/pl1u_modes.gd, run by the ui step); in addition (game/tests/pl1m_layout.sh, step layout) the panels of 22 modes are measured (the 12 of team m2 and, since the review fixes, Fort Wars, Prop Hunt, Turncoat, Hide and Seek, Deadlands, Last Zone, Last Stand, Time Loop, Barricade and Flood; only Sandbox, which has no rounds, is left to pl1u_screen) in the real interface while the mode runs: at 1280x720 (75, 100 and 150 % interface size) and 1024x768 at 150 %, in the build phase and in play, with the rule card and the start words up, no two overlap and none is off the screen, never two cards stand under the banner at once (a step card replaces the rule card) and the banner, score and cards end above 45 % of the height (60 % at interface size 150 %; the count is part of the overlaps number). In Slipstream the runners that share the start pad are not drawn when their head is at the camera (heads_clear; the start picture was a head filling the view).  The 11 modes that team m2 did not measure are also measured by game/tests/gate/gate_layout_rest.sh (step layout), so all modes of Registry.MODES have been measured by at least one of the two scripts. Modes added later join this list (docs/polish/next/ names them); a mode that is not in the list is not measured",
+   "conds": [
+    [
+     "ui.queue_one_at_a_time",
+     "==",
+     1
+    ],
+    [
+     "ui.queue_merges_same_text",
+     "==",
+     1
+    ],
+    [
+     "ui.queue_drops_stale",
+     "==",
+     1
+    ],
+    [
+     "ui.layout_overlaps_total",
+     "==",
+     0
+    ],
+    [
+     "ui.one_voice",
+     "==",
+     1
+    ],
+    [
+     "ui.frame_restored",
+     "==",
+     1
+    ],
+    [
+     "layout.slipstream.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.racecircuit.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.racedownhill.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.racerelay.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.robots.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.millrace.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.telephone.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.heist.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.gungame.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.brawl.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.koth.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.skystack.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.fortwars.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.prophunt.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.traitor.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.hideseek.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.deadlands.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.lastzone.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.laststand.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.timeloop.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.barricade.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.flood.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.slipstream.heads_clear",
+     "==",
+     1
+    ],
+    [
+     "layout.sandbox.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.fortwars.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.prophunt.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.traitor.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.hideseek.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.deadlands.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.lastzone.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.barricade.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.laststand.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.flood.overlaps",
+     "==",
+     0
+    ],
+    [
+     "layout.timeloop.overlaps",
+     "==",
+     0
+    ]
+   ]
+  },
+  "76": {
+   "sec": "I",
+   "sev": "B",
+   "proof": "P",
+   "title": "Hotbar selection animates and ticks",
+   "how": "auto",
+   "plan": "N `ui/hotbar.gd:33` swaps a style",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); a new selection rises over about 100 ms (3.4 of 8 px at 40 ms), a quiet tick plays, with reduced motion it changes at once",
+   "conds": [
+    [
+     "ui.hotbar_animates",
+     "==",
+     1
+    ],
+    [
+     "ui.hotbar_ticks",
+     "==",
+     1
+    ],
+    [
+     "ui.hotbar_calm_instant",
+     "==",
+     1
+    ]
+   ]
+  },
+  "77": {
+   "sec": "I",
+   "sev": "B",
+   "proof": "P",
+   "title": "Numbers ease; health shows recent loss",
+   "how": "auto",
+   "plan": "n not found",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); after a hit the pale lost segment stays and drains, the health number eases; with reduced motion both jump",
+   "conds": [
+    [
+     "ui.health_shows_loss",
+     "==",
+     1
+    ],
+    [
+     "ui.number_eases",
+     "==",
+     1
+    ]
+   ]
+  },
+  "78": {
+   "sec": "I",
+   "sev": "B",
+   "proof": "T",
+   "title": "Hint updates within 0.2 s",
+   "how": "auto",
+   "plan": "y `ui/hud.gd:211`",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); the hint line changes in the frame of a change of the selected slot (a 0.2 s tick before)",
+   "conds": [
+    [
+     "ui.hint_update_ms",
+     ">=",
+     0
+    ],
+    [
+     "ui.hint_update_ms",
+     "<=",
+     200
+    ]
+   ]
+  },
+  "79": {
+   "sec": "I",
+   "sev": "B",
+   "proof": "P",
+   "title": "Text contrast 4.5:1 on bright sky",
+   "how": "auto",
+   "plan": "y dark panels behind text in all pictures; the big announcement has only an outline",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); text on the announcement plate: 14 sample colours (all the colours modes use and the worst cases) go through GameScreen.legible() and are measured against the plate over a white sky; the other texts sit on the dark Hud panel, now 90 % opaque",
+   "conds": [
+    [
+     "ui.announce_contrast_min",
+     ">=",
+     4.5
+    ]
+   ]
+  },
+  "80": {
+   "sec": "I",
+   "sev": "C",
+   "proof": "W",
+   "title": "Tooltips on spawn-menu items",
+   "how": "auto",
+   "plan": "N tooltips only in Forge and clip editor",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); every tile of the six tabs gets a tooltip with its name, facts (hardness, damage, mass, size, keys) and what a click does",
+   "conds": [
+    [
+     "ui.spawn_tiles",
+     ">=",
+     100
+    ],
+    [
+     "ui.spawn_tiles_without_tip",
+     "==",
+     0
+    ]
+   ]
+  },
+  "81": {
+   "sec": "I",
+   "sev": "B",
+   "proof": "P",
+   "title": "UI scale 75 to 150 %",
+   "how": "auto",
+   "plan": "n 80 to 150 (`comfort/comfort.gd:7`)",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); the slot layout is built at both resolutions at 75, 100 and 150 % and nothing overlaps or leaves the screen (at 150 % on 1280x720 the result panel scrolls and the least important lines give way, see GameScreen level); also 1024x600 at 150 % and 800x600 at 125 % (the hotbar slots shrink); 800x600 at 150 % is not solved",
+   "conds": [
+    [
+     "ui.scale_min",
+     "<=",
+     75
+    ],
+    [
+     "ui.scale_max",
+     ">=",
+     150
+    ],
+    [
+     "ui.layout_overlaps_1280x720_75",
+     "==",
+     0
+    ],
+    [
+     "ui.layout_overlaps_1280x720_100",
+     "==",
+     0
+    ],
+    [
+     "ui.layout_overlaps_1280x720_150",
+     "==",
+     0
+    ],
+    [
+     "ui.layout_overlaps_1920x1080_75",
+     "==",
+     0
+    ],
+    [
+     "ui.layout_overlaps_1920x1080_100",
+     "==",
+     0
+    ],
+    [
+     "ui.layout_overlaps_1920x1080_150",
+     "==",
+     0
+    ],
+    [
+     "ui.layout_overlaps_1024x600_150",
+     "==",
+     0
+    ],
+    [
+     "ui.layout_overlaps_800x600_125",
+     "==",
+     0
+    ]
+   ]
+  },
+  "82": {
+   "sec": "J",
+   "sev": "A",
+   "proof": "G",
+   "title": "Own blocks, shots and held prop are predicted",
+   "how": "auto",
+   "plan": "Y `hold_predict.gd`, block prediction, local shots",
+   "note": "game/tests/gate/gate_net.gd (150 ms, 2 % loss): a block placed shows in the same frame and stays; a block the server refuses (inside the own body) shows at once and is put back when the answer comes; the shot answers locally (item 6, 100 ms: the fire row); the held prop is drawn within 15 cm of the aim ray at 100 ms (item 20)",
+   "conds": [
+    [
+     "net.pred.block_local_frames",
+     "<=",
+     1
+    ],
+    [
+     "net.pred.block_kept",
+     "==",
+     1
+    ],
+    [
+     "net.pred.deny_predicted",
+     "==",
+     1
+    ],
+    [
+     "net.pred.deny_revert_ms",
+     "<=",
+     500
+    ],
+    [
+     "response.lag100.primary.fire.first_med",
+     "<=",
+     3
+    ],
+    [
+     "hold.client.lag100.*.ray_max_cm",
+     "<=",
+     15,
+     3
+    ]
+   ]
+  },
+  "83": {
+   "sec": "J",
+   "sev": "A",
+   "proof": "T",
+   "title": "Mirrors move at render rate",
+   "how": "auto",
+   "plan": "N `props/prop.gd:294` steps mirrors in the physics tick; players are fine (`player/remote_player.gd:45`); since wave 2 PropManager poses every mirror in every drawn frame (Prop.render_rate_mirrors)",
+   "note": "share of drawn frames (over 90 per second) in which a flying prop moved, and how far (95th percentile, cm) a drawn frame is from where the snapshots put the prop at the start of that frame",
+   "conds": [
+    [
+     "probe.mirror_changed_share",
+     ">=",
+     0.9
+    ],
+    [
+     "probe.mirror_err_p95_cm",
+     "<=",
+     5.0
+    ]
+   ]
+  },
+  "84": {
+   "sec": "J",
+   "sev": "B",
+   "proof": "T",
+   "title": "At 150 ms and 2 % loss nothing teleports over 1 m",
+   "how": "auto",
+   "plan": "",
+   "note": "game/tests/gate/gate_net.gd (step net): a server, a walker and a late joiner; every handler waits 75 ms each way (150 ms) and 2 % of the snapshots and inputs are dropped; the walker holds a prop and walks a square for 24 s; nothing may move by more than 100 cm in a drawn frame beyond what 12 m/s (bodies) or 18 m/s (props) explains: the own camera, the held prop as the holder sees it, the other body and the prop as the late joiner sees them. The run is made 3 times and the worst of each number counts (net.runs, net.walk.held_jump_runs_over: runs in which the held prop jumped over 1 m); a position that is NaN or any distance counts, nothing is filtered out as absurd",
+   "conds": [
+    [
+     "net.lag_ms",
+     "==",
+     150
+    ],
+    [
+     "net.loss_pct",
+     "==",
+     2
+    ],
+    [
+     "net.walk.own_jump_max_cm",
+     "<=",
+     100
+    ],
+    [
+     "net.walk.held_jump_max_cm",
+     "<=",
+     100
+    ],
+    [
+     "net.late.remote_jump_max_cm",
+     "<=",
+     100
+    ],
+    [
+     "net.late.prop_jump_max_cm",
+     "<=",
+     100
+    ],
+    [
+     "net.runs",
+     ">=",
+     3
+    ],
+    [
+     "net.walk.held_jump_runs_over",
+     "==",
+     0
+    ]
+   ]
+  },
+  "85": {
+   "sec": "J",
+   "sev": "B",
+   "proof": "T",
+   "title": "Corrections under 3 m ease over 100 ms",
+   "how": "auto",
+   "plan": "",
+   "note": "game/tests/gate/gate_net.gd: the server moves the standing walker by 2 m and sends the correction; the camera is followed for 1.5 s: the correction must be spread over 90 to 400 ms (not a cut) and the first drawn frame may show at most 60 % of it",
+   "conds": [
+    [
+     "net.corr.distance_cm",
+     "<",
+     300
+    ],
+    [
+     "net.corr.ease_ms",
+     ">=",
+     90
+    ],
+    [
+     "net.corr.ease_ms",
+     "<=",
+     400
+    ],
+    [
+     "net.corr.first_frame_share",
+     "<=",
+     0.6
+    ]
+   ]
+  },
+  "86": {
+   "sec": "J",
+   "sev": "B",
+   "proof": "T",
+   "title": "Lost connection shows within 2 s",
+   "how": "auto",
+   "plan": "? no indicator found",
+   "note": "game/tests/gate/gate_net.gd: the server stops answering for 3.5 s (the process is held still); every drawn frame of the client where nothing came for 2 s or more must show the banner of ui/link_banner.gd (the banner of the real interface: the walker runs without --no-ui and reads ui.link of the UiRoot it plays in; net.link.banner_is_real says so) and it must go away after",
+   "conds": [
+    [
+     "net.link.max_silence_s",
+     ">=",
+     3.0
+    ],
+    [
+     "net.link.banner_shown",
+     "==",
+     1
+    ],
+    [
+     "net.link.frames_over_2s_without_banner",
+     "==",
+     0
+    ],
+    [
+     "net.link.cleared_after",
+     "==",
+     1
+    ],
+    [
+     "shell.loading.banner_in_interface",
+     "==",
+     1
+    ],
+    [
+     "net.link.banner_is_real",
+     "==",
+     1
+    ]
+   ]
+  },
+  "87": {
+   "sec": "J",
+   "sev": "C",
+   "proof": "P",
+   "title": "Overlay shows ping",
+   "how": "person",
+   "plan": "Y `ui/net_overlay.gd`",
+   "note": "judged on a picture or picture sequence; no script reads pictures yet"
+  },
+  "88": {
+   "sec": "J",
+   "sev": "B",
+   "proof": "T",
+   "title": "Late joiners see beams and frozen states",
+   "how": "auto",
+   "plan": "y `core/game.gd:218`",
+   "note": "game/tests/gate/gate_net.gd: the late joiner comes 22 s after a walker who holds a prop with the physgun and a frozen prop: 3 s after the world is synced it sees the frozen prop frozen, the held prop held by that walker and the beam",
+   "conds": [
+    [
+     "net.late.sees_frozen",
+     "==",
+     1
+    ],
+    [
+     "net.late.sees_held",
+     "==",
+     1
+    ],
+    [
+     "net.late.sees_beam",
+     "==",
+     1
+    ]
+   ]
+  },
+  "89": {
+   "sec": "K",
+   "sev": "A",
+   "proof": "T",
+   "title": "Loading over 1 s shows progress; cancel works",
+   "how": "auto",
+   "plan": "Y `ui/loading_screen.gd`",
+   "note": "game/tests/gate/gate_shell.gd (step shell, real interface, headless): the chunks of the world are let through one every 35 ms so that the load takes over a second: the loading screen is up all along, its bar and its words follow the chunks that arrived (more than 4 values, never back, a percentage in the words); Cancel pressed one second into a second load: the menu is back within a second, the connection is closed, no world is left, it stays that way and one more join works",
+   "conds": [
+    [
+     "shell.loading.seconds",
+     ">=",
+     1.0
+    ],
+    [
+     "shell.loading.progress_values",
+     ">=",
+     4
+    ],
+    [
+     "shell.loading.progress_never_back",
+     "==",
+     1
+    ],
+    [
+     "shell.loading.visible_all_along",
+     "==",
+     1
+    ],
+    [
+     "shell.loading.words_with_percent",
+     "==",
+     1
+    ],
+    [
+     "shell.loading.bar_range",
+     ">=",
+     0.5
+    ],
+    [
+     "shell.cancel.was_loading_after_1s",
+     "==",
+     1
+    ],
+    [
+     "shell.cancel.ms_to_menu",
+     "<=",
+     1000
+    ],
+    [
+     "shell.cancel.stays_in_menu",
+     "==",
+     1
+    ],
+    [
+     "shell.cancel.rejoin_works",
+     "==",
+     1
+    ]
+   ]
+  },
+  "90": {
+   "sec": "K",
+   "sev": "B",
+   "proof": "P",
+   "title": "World fades in",
+   "how": "auto",
+   "plan": "? none found",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); after finish() the loading screen is half transparent 150 ms later and gone after 0.75 s, over the world (the cut was immediate before)",
+   "conds": [
+    [
+     "ui.loading_fades",
+     "==",
+     1
+    ]
+   ]
+  },
+  "91": {
+   "sec": "K",
+   "sev": "B",
+   "proof": "T",
+   "title": "Start, end, win, lose each have sight and sound",
+   "how": "auto",
+   "plan": "y sounds exist; per mode measured now",
+   "note": "tests/pl1m1_rounds.gd, one real round per mode with the real interface (tests/pl1m1_rounds.sh; modes: laststand barricade flood lastzone traitor deadlands prophunt hideseek fortwars timeloop): the countdown numbers and the start word were announced AND put up by the screen, a tick and the start sound were heard, the end shows the result panel and plays the win or lose sound, and the player gets 'You win' / 'You lose' from the real state push (chip), keeps it through more END states (chip_stays) and has none left in the next session (chip_gone); a quiet result or a player who was not in the round gets none. 10 modes so far; the count in the conditions is the number of modes measured (raise it when more are added) ALSO: game/tests/pl1m_cues.sh (run by tools/polish_gate.sh, step cues): every one of the 21 modes with rounds is played through on a real host with fast phases. Start: the 'round_start' sound is sent and a start word is announced after it (not a countdown digit; the word of start_text(), and for Telephone 'Build!' and for Robot League 'Build your robot!', which say their first step themselves); never \"GO!\" and \"Fight!\" together. End: the result is in the mode state (what the result panel shows) and every winner was sent 'round_win', every other player 'round_lose'. Sandbox and Millrace have no rounds. Hearing and seeing it is for a person: the test measures what is sent ALSO tests/l5_barricade.gd on Town (step ui of the gate): the Beacon stands on the ground and all four gates have a walkers path to it (Barricade on Town, the first map offered, once had none and no wave could be cleared)",
+   "conds": [
+    [
+     "rounds.*.count_sight",
+     "==",
+     1,
+     10
+    ],
+    [
+     "rounds.*.count_sound",
+     "==",
+     1,
+     10
+    ],
+    [
+     "rounds.*.start_sight",
+     "==",
+     1,
+     10
+    ],
+    [
+     "rounds.*.start_sound",
+     "==",
+     1,
+     10
+    ],
+    [
+     "rounds.*.end_sight",
+     "==",
+     1,
+     10
+    ],
+    [
+     "rounds.*.end_sound",
+     "==",
+     1,
+     10
+    ],
+    [
+     "rounds.*.chip",
+     "==",
+     1,
+     10
+    ],
+    [
+     "rounds.*.chip_stays",
+     "==",
+     1,
+     10
+    ],
+    [
+     "rounds.*.chip_gone",
+     "==",
+     1,
+     10
+    ],
+    [
+     "barricade_map.town.paths",
+     "==",
+     4
+    ],
+    [
+     "barricade_map.town.beacon_on_ground",
+     "==",
+     1
+    ],
+    [
+     "cues.*.start_sound",
+     "==",
+     1,
+     21
+    ],
+    [
+     "cues.*.start_sight",
+     "==",
+     1,
+     21
+    ],
+    [
+     "cues.*.one_word",
+     "==",
+     1,
+     21
+    ],
+    [
+     "cues.*.end_sound",
+     "==",
+     1,
+     21
+    ],
+    [
+     "cues.*.end_sight",
+     "==",
+     1,
+     21
+    ],
+    [
+     "cues.*.win_lose_ok",
+     "==",
+     1,
+     21
+    ]
+   ]
+  },
+  "92": {
+   "sec": "K",
+   "sev": "B",
+   "proof": "T",
+   "title": "Last-10-seconds cue",
+   "how": "auto",
+   "plan": "n only in Sky Stack; every timed play phase of 25 s or more has it now",
+   "note": "tests/pl1m1_rounds.gd: the clock is set to 10.6 s before the end of play; '10 seconds left' and a number were put up by the screen and five or more ticks were heard. Modes with no round clock (waves: Last Stand, Barricade) write last10_na=1 and count as passed. 10 modes so far ALSO: game/tests/pl1m_cues.sh (step cues): in the play phase the clock is set to 10.6 s; at least two 'countdown' ticks are sent (at 10 and from 5) and a line or number is announced (Sky Stack's earthquake and Robot League's fights have their own words: the tick only). -1 means the play phase is under 25 s and has no cue",
+   "conds": [
+    [
+     "rounds.*.last10_sight",
+     "==",
+     1,
+     10
+    ],
+    [
+     "rounds.*.last10_sound",
+     "==",
+     1,
+     10
+    ],
+    [
+     "cues.*.last_ten_sound",
+     "!=",
+     0,
+     21
+    ],
+    [
+     "cues.*.last_ten_sight",
+     "!=",
+     0,
+     21
+    ]
+   ]
+  },
+  "93": {
+   "sec": "K",
+   "sev": "C",
+   "proof": "P",
+   "title": "Loading tips",
+   "how": "auto",
+   "plan": "",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); every load shows a tip with the player's own keys, and the next load shows a different one",
+   "conds": [
+    [
+     "ui.loading_tip",
+     "==",
+     1
+    ]
+   ]
+  },
+  "94": {
+   "sec": "K",
+   "sev": "B",
+   "proof": "T",
+   "title": "Return to menu freezes under 250 ms",
+   "how": "auto",
+   "plan": "",
+   "note": "game/tests/gate/gate_shell.gd: the call the pause menu's button makes (Game.leave and the menu) plus the frames after it, timed: a client leaving a loaded world (headless) and a host leaving a world with 200 props and 400 blocks in a window of the invisible desktop",
+   "conds": [
+    [
+     "shell.leave.client_ms",
+     "<=",
+     250
+    ],
+    [
+     "shell.leave.host_ms",
+     "<=",
+     250
+    ],
+    [
+     "shell.leave.host_props",
+     ">=",
+     150
+    ]
+   ]
+  },
+  "95": {
+   "sec": "L",
+   "sev": "A",
+   "proof": "G",
+   "title": "Settings for shake, flash, bob, reduced motion (each one changes something)",
+   "how": "auto",
+   "plan": "N shake and flash only (`comfort/comfort_page.gd`)",
+   "note": "each control of the Comfort page is used and its effect measured: shake slider (size 0 and half), reduced motion (no shake, no sprint widening, hand still), flash slider (the hurt vignette is gone at 0 and half at 50), view bob (the hand travels much less while walking); the player must really have walked (3 m or more) for the hand numbers to count",
+   "conds": [
+    [
+     "comfort.controls_found",
+     "==",
+     4
+    ],
+    [
+     "comfort.walk_m",
+     ">=",
+     3.0
+    ],
+    [
+     "probe.shake_level0_rms_deg",
+     "<=",
+     0.001
+    ],
+    [
+     "probe.shake_half_ratio",
+     ">=",
+     0.4
+    ],
+    [
+     "probe.shake_half_ratio",
+     "<=",
+     0.6
+    ],
+    [
+     "probe.shake_reduced_rms_deg",
+     "<=",
+     0.001
+    ],
+    [
+     "comfort.flash_on",
+     ">",
+     0.2
+    ],
+    [
+     "comfort.flash_off",
+     "<=",
+     0.001
+    ],
+    [
+     "comfort.flash_half_ratio",
+     ">=",
+     0.4
+    ],
+    [
+     "comfort.flash_half_ratio",
+     "<=",
+     0.6
+    ],
+    [
+     "comfort.hand_travel_bob_on",
+     ">",
+     0.05
+    ],
+    [
+     "comfort.bob_off_ratio",
+     "<=",
+     0.5
+    ],
+    [
+     "comfort.sprint_fov_widening_deg",
+     ">=",
+     3.0
+    ],
+    [
+     "comfort.calm_hand_ratio",
+     "<=",
+     0.5
+    ]
+   ]
+  },
+  "96": {
+   "sec": "L",
+   "sev": "A",
+   "proof": "T",
+   "title": "No full-screen flash over 3 per second",
+   "how": "auto",
+   "plan": "",
+   "note": "game/tests/gate/gate_feel.gd (step feel, a window of the invisible desktop): the worst the game does to the whole screen for 6 s each (explosions at 10 per second close to the lens, hits at 10 per second, both, a rapid gun); the mean brightness of every drawn frame is read and the pairs of opposing changes of 10 % or more are counted in every second (WCAG 2.3.1: at most 3). The same with the limiter of Comfort off is in the table. The largest swing must reach 10 % or the test did not provoke anything Also (team block, tests/pl2_flash.gd, step block, windowed, at night): explosions, impacts, block edits and hits together for 6 s, counted the WCAG way (a rise of 10 percent luminance over a quarter of the screen): at most 3 a second; both measurements must hold.",
+   "conds": [
+    [
+     "flash.worst_per_second",
+     "<=",
+     3
+    ],
+    [
+     "flash.largest_swing",
+     ">=",
+     0.1
+    ],
+    [
+     "flash.wcag_per_second_max",
+     "<=",
+     3
+    ]
+   ]
+  },
+  "97": {
+   "sec": "L",
+   "sev": "A",
+   "proof": "P",
+   "title": "No meaning by colour alone",
+   "how": "person",
+   "plan": "n ghost and ring use shape; kill marker and team scores use colour",
+   "note": "tests/pl1u_screen.gd (run by tools/polish_gate.sh, step ui, in the real interface); measured: five marks with five shapes and colours, team chips with their own shape (ui.marks_distinct_shapes, ui.team_shapes_distinct). Still for a person: the kill marker (wave 4) and the markers each mode draws in the world (the rollout teams use Marks)"
+  },
+  "98": {
+   "sec": "L",
+   "sev": "B",
+   "proof": "T",
+   "title": "Low quality halves particles and drops effect lights",
+   "how": "auto",
+   "plan": "n particles yes (`gfx/quality.gd:19`), lights no",
+   "note": "effect storm at Low against High; and the hard limits of plan 5.3 at every level: at most 400 particles and 8 effect lights alive at once (the pooled budget FxPool.admit in gfx/fx_pool.gd is asked by every one-shot burst; the storm peaks of the old Fx.reserve were 738 / 545 / 206 before it, now 400 / 390 / 203); the storm is 10 explosions or impacts a second on purpose, and the peak of particles at High is also shown in the table of effect caps against the budget of about 400 Also (team block, tests/pl2_fx.gd, step block): the same storm with the effects of the pooled budget; low_vs_high at most 0.5, and fire of 144 cells inside the budget (400 at High, 300 at Medium).",
+   "conds": [
+    [
+     "storm.low_vs_high_particles",
+     "<=",
+     0.5
+    ],
+    [
+     "storm.low.lights_peak",
+     "==",
+     0
+    ],
+    [
+     "storm.*.particles_peak",
+     "<=",
+     400,
+     3
+    ],
+    [
+     "storm.*.lights_peak",
+     "<=",
+     8,
+     3
+    ],
+    [
+     "fx.storm.low_vs_high_particles",
+     "<=",
+     0.5
+    ],
+    [
+     "fx.storm.highfire.particles_peak",
+     "<=",
+     400
+    ],
+    [
+     "fx.storm.mediumfire.particles_peak",
+     "<=",
+     300
+    ]
+   ]
+  },
+  "99": {
+   "sec": "L",
+   "sev": "B",
+   "proof": "T",
+   "title": "Worst effect storm holds 60 fps on the Low target machine",
+   "how": "auto",
+   "plan": "? optimisation stage",
+   "note": "the storm of item 98 at Low: this PC is not the Low target machine. Frame rate in the storm (at least 240 per second: a machine four times slower still holds 60) and the worst frame (50 ms) are measured here and are a proxy; this item is never 'pass' and never 'fail': 'partly measured' with the numbers, until somebody runs the storm on the target machine (tools/polish_gate.sh --only=storm there)",
+   "conds": [
+    [
+     "storm.low.fps",
+     ">=",
+     240
+    ],
+    [
+     "storm.low.worst_ms",
+     "<=",
+     50
+    ]
+   ],
+   "partial": "not run on the Low target machine; this is the development PC",
+   "proxy": true
+  },
+  "100": {
+   "sec": "L",
+   "sev": "B",
+   "proof": "T",
+   "title": "Node count returns to baseline 5 s after the storm",
+   "how": "auto",
+   "plan": "",
+   "note": "nodes 5 s after the storm minus nodes before it Also (team block, tests/pl2_fx.gd, step block): the node count after its own storm, 3 levels.",
+   "conds": [
+    [
+     "storm.*.nodes_delta",
+     "<=",
+     10,
+     3
+    ],
+    [
+     "fx.storm.*.nodes_delta",
+     "<=",
+     10,
+     3
+    ]
+   ]
+  }
+ },
+ "pending": [
+  {
+   "team": "gun",
+   "item": 44,
+   "test": "tests/gate/gate_gun.gd (values.gun.json), from docs/polish/next/gun.md",
+   "key": "gun.cross_spread_shotgun_over_blaster",
+   "op": "==",
+   "value": 1,
+   "note": ""
+  },
+  {
+   "team": "gun",
+   "item": 44,
+   "test": "tests/gate/gate_gun.gd (values.gun.json), from docs/polish/next/gun.md",
+   "key": "gun.cross_ads_closes",
+   "op": "==",
+   "value": 1,
+   "note": ""
+  },
+  {
+   "team": "gun",
+   "item": 42,
+   "test": "tests/gate/gate_gun.gd (values.gun.json), from docs/polish/next/gun.md",
+   "key": "gun.cross_reload_progress_mid",
+   "op": ">=",
+   "value": 0.3,
+   "note": "reload progress at half time"
+  },
+  {
+   "team": "gun",
+   "item": 42,
+   "test": "tests/gate/gate_gun.gd (values.gun.json), from docs/polish/next/gun.md",
+   "key": "gun.cross_reload_progress_mid",
+   "op": "<=",
+   "value": 0.7,
+   "note": ""
+  },
+  {
+   "team": "gun",
+   "item": 42,
+   "test": "tests/gate/gate_gun.gd (values.gun.json), from docs/polish/next/gun.md",
+   "key": "gun.cross_reload_done",
+   "op": "==",
+   "value": 1,
+   "note": ""
+  },
+  {
+   "team": "gun",
+   "item": 14,
+   "test": "tests/gate/gate_gun.gd (values.gun.json), from docs/polish/next/gun.md",
+   "key": "gun.cross_cd_after_shot",
+   "op": ">",
+   "value": 0.5,
+   "note": "the crosshair's pause after a slow shot"
+  },
+  {
+   "team": "gun",
+   "item": 14,
+   "test": "tests/gate/gate_gun.gd (values.gun.json), from docs/polish/next/gun.md",
+   "key": "gun.cross_cd_after_wait",
+   "op": "==",
+   "value": 0,
+   "note": ""
+  },
+  {
+   "team": "block",
+   "item": 35,
+   "test": "tests/pl2_block.gd (values.block.json), from docs/polish/next/block.md",
+   "key": "block.pop_ms",
+   "op": ">=",
+   "value": 60,
+   "note": ""
+  },
+  {
+   "team": "block",
+   "item": 35,
+   "test": "tests/pl2_block.gd (values.block.json), from docs/polish/next/block.md",
+   "key": "block.pop_ms",
+   "op": "<=",
+   "value": 120,
+   "note": ""
+  },
+  {
+   "team": "block",
+   "item": 38,
+   "test": "tests/pl2_block.gd (values.block.json), from docs/polish/next/block.md",
+   "key": "block.ghost.aside_hurt",
+   "op": "<=",
+   "value": 0.3,
+   "note": "the ghost's strength while hurt (0.15 on their branch)"
+  },
+  {
+   "team": "block",
+   "item": 38,
+   "test": "tests/pl2_block.gd (values.block.json), from docs/polish/next/block.md",
+   "key": "block.ghost.aside_sprint",
+   "op": "<=",
+   "value": 0.3,
+   "note": ""
+  },
+  {
+   "team": "tool",
+   "item": 29,
+   "test": "tests/pl2_beams.gd (values.tool_beams.json), docs/polish/next/tool.md",
+   "key": "beam.cm.others_worst",
+   "op": "<=",
+   "value": 2,
+   "note": "cm between the start of a remote beam and the drawn muzzle"
+  },
+  {
+   "team": "tool",
+   "item": 29,
+   "test": "tests/pl2_beams.gd",
+   "key": "beam.cm.own_third",
+   "op": "<=",
+   "value": 2,
+   "note": ""
+  },
+  {
+   "team": "tool",
+   "item": 29,
+   "test": "tests/pl2_beams.gd",
+   "key": "beam.cm.trailer_puppet",
+   "op": "<=",
+   "value": 2,
+   "note": ""
+  },
+  {
+   "team": "tool",
+   "item": 19,
+   "test": "tests/pl2_beams.gd --part=bytes (values.tool_beams.json): COMPUTED from the size of one flash message and the rate cap, not measured with 6 players; the 2-client measurement is tests/pl2_flash_net.sh (prints only, no values file)",
+   "key": "flash.worst_bytes_per_s_6_players",
+   "op": "<=",
+   "value": 2500,
+   "note": "the tool-click flash others see: bytes a second a client gets with 6 players"
+  },
+  {
+   "team": "block",
+   "item": 29,
+   "test": "tests/pl2_beam.gd (values.beam.json), from docs/polish/next/block.md section 1b",
+   "key": "beam.start_to_muzzle_cm",
+   "op": "<=",
+   "value": 2,
+   "note": "cm between the start of a remote beam and the drawn muzzle, standing and walking (the old start was up to 90.8 cm away)"
+  },
+  {
+   "team": "block",
+   "item": 29,
+   "test": "tests/pl2_beam.gd (values.beam.json)",
+   "key": "beam.lag_cm_walking",
+   "op": "<=",
+   "value": 0.5,
+   "note": "the beam starts where this frame put the hand (was 8.55 cm behind a walking player)"
+  },
+  {
+   "team": "block",
+   "item": 97,
+   "test": "tests/pl2_fx.gd (values.fx.json), windowed",
+   "key": "fx.first_use_ms.worst",
+   "op": "<=",
+   "value": 33,
+   "note": "the first use of any effect costs no more than two frames"
+  },
+  {
+   "team": "surv",
+   "item": "-",
+   "test": "tests/pl9s_play.sh (values.surv.<mode>.json), from docs/polish/next/surv.md",
+   "key": "surv.*",
+   "op": "==",
+   "value": 1,
+   "count": 15,
+   "note": "15 checks of the five survival modes (laststand 4, lastzone 2, deadlands 3, traitor 2, timeloop 4 and more), each 1 = pass"
+  }
+ ]
+}

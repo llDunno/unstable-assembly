@@ -1,0 +1,60 @@
+{
+	"base": 0,
+	"coll": "auto",
+	"features": [
+		{
+			"id": 1,
+			"name": "Sphere",
+			"p": {
+				"op": "add",
+				"pos": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"rot": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"seg": 24,
+				"size": [
+					0.5,
+					0.6,
+					0.5
+				]
+			},
+			"sup": false,
+			"type": "sphere"
+		},
+		{
+			"id": 2,
+			"name": "Cylinder",
+			"p": {
+				"op": "cut",
+				"pos": [
+					0.0,
+					0.35,
+					0.0
+				],
+				"rot": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"seg": 24,
+				"size": [
+					0.3,
+					0.3,
+					0.3
+				],
+				"taper": 1.0
+			},
+			"sup": false,
+			"type": "cylinder"
+		}
+	],
+	"mat": 4,
+	"v": 1,
+	"vars": {}
+}

@@ -1,0 +1,108 @@
+{
+	"base": 0,
+	"coll": "auto",
+	"features": [
+		{
+			"id": 1,
+			"name": "Cylinder",
+			"p": {
+				"op": "add",
+				"pos": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"rot": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"seg": 32,
+				"size": [
+					0.6,
+					0.1,
+					0.6
+				],
+				"taper": 1.0
+			},
+			"sup": false,
+			"type": "cylinder"
+		},
+		{
+			"id": 2,
+			"name": "Box",
+			"p": {
+				"op": "add",
+				"pos": [
+					0.0,
+					0.0,
+					0.33
+				],
+				"rot": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"size": [
+					0.08,
+					0.1,
+					0.12
+				]
+			},
+			"sup": false,
+			"type": "box"
+		},
+		{
+			"id": 3,
+			"name": "Pattern",
+			"p": {
+				"angle": 360.0,
+				"axis": "y",
+				"center": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"count": 12,
+				"kind": "circular",
+				"src": 2,
+				"step": [
+					0.2,
+					0.0,
+					0.0
+				]
+			},
+			"sup": false,
+			"type": "pattern"
+		},
+		{
+			"id": 4,
+			"name": "Cylinder",
+			"p": {
+				"op": "cut",
+				"pos": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"rot": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"seg": 24,
+				"size": [
+					0.16,
+					0.3,
+					0.16
+				],
+				"taper": 1.0
+			},
+			"sup": false,
+			"type": "cylinder"
+		}
+	],
+	"mat": 7,
+	"v": 1,
+	"vars": {}
+}

@@ -1,0 +1,16 @@
+# Sound cues laid under the film from the game's OWN sound files (game/assets/sounds), for events that really happen in the shot but whose sound the
+# movie writer did not record (the game plays no positional sound for them, or the voice was out of range of the film camera).
+# Nothing from outside the game. One line:  SHOT  t0  file[,file2,...]  gain_db  [n=count step=seconds]
+# t0 is seconds after the start of the shot's cut; several files are used in turn. gain_db is relative to the file's own level.
+A1   0.00  physgun_hum.wav                                                    -3
+A1   1.00  physgun_release.wav                                                -2
+A1   1.00  punt.wav                                                           -9
+A4   0.12  placement-a.ogg,placement-b.ogg,placement-c.ogg,placement-d.ogg    -4   n=4 step=0.42
+B3   0.50  toggle.ogg,click.wav                                               -3
+B3   1.10  toggle.ogg,click.wav                                               -3
+D5   0.05  removal-a.ogg,removal-c.ogg,removal-b.ogg,removal-d.ogg            -6   n=18 step=0.13
+D5   0.20  explode.wav                                                        -16
+D6   0.00  walking.ogg                                                        -14  n=3 step=0.9
+D6   1.20  toggle.ogg,click.wav                                               -2   n=4 step=0.4
+D6   2.50  click.wav                                                          -1
+F1   0.50  placement-a.ogg                                                    0

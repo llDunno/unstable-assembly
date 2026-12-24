@@ -1,0 +1,133 @@
+{
+ "id": "bot_cargo",
+ "name": "Cargo trousers",
+ "slot": "bottom",
+ "palette": [
+  "second",
+  "main",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": "torso_l",
+   "cut": {
+    "ref": "spine_01",
+    "axis": "z",
+    "d": 0.0,
+    "keep": "below"
+   }
+  },
+  {
+   "region": "thigh"
+  },
+  {
+   "region": "calf",
+   "cut": {
+    "ref": "calf",
+    "axis": "bone",
+    "at": 0.9,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.016,
+  "torso_l": 0.011,
+  "thigh": 0.062,
+  "calf": 0.062
+ },
+ "round": {
+  "thigh": 0.85,
+  "calf": 0.95
+ },
+ "smooth": 20,
+ "min_gap": 0.01,
+ "wsmooth": 3,
+ "bands": {
+  "waist": {
+   "len": 0.035,
+   "ease": 0.012,
+   "role": "trim",
+   "fade": 0.02
+  },
+  "leg": {
+   "len": 0.03,
+   "ease": 0.018,
+   "fade": 0.04
+  }
+ },
+ "patches": [
+  {
+   "ref": "thigh",
+   "dx": 0.0,
+   "dz": -0.15,
+   "w": 0.13,
+   "h": 0.15,
+   "rise": 0.012,
+   "role": "second",
+   "face": "side",
+   "chamfer": 0.015,
+   "mirror": true
+  },
+  {
+   "ref": "thigh",
+   "dx": 0.0,
+   "dz": -0.075,
+   "w": 0.13,
+   "h": 0.03,
+   "rise": 0.015,
+   "role": "trim",
+   "face": "side",
+   "mirror": true
+  }
+ ],
+ "folds": {
+  "drape": 0.0035,
+  "noise": 0.0014,
+  "creases": [
+   {
+    "bone": "calf",
+    "bend": [
+     0,
+     1,
+     0
+    ],
+    "amp": 0.005,
+    "width": 0.09
+   },
+   {
+    "bone": "thigh",
+    "bend": [
+     0,
+     -1,
+     0
+    ],
+    "amp": 0.004,
+    "width": 0.09
+   }
+  ]
+ },
+ "hide_margin": {
+  "waist": 0.0,
+  "leg": 0.03
+ },
+ "roles": {
+  "torso_l": "main",
+  "thigh": "main",
+  "calf": "main"
+ },
+ "rules": [],
+ "flare": {
+  "thigh": [
+   -0.012,
+   0.0
+  ],
+  "calf": [
+   0.0,
+   -0.012
+  ]
+ },
+ "round_max": 0.03,
+ "keep": 0.8,
+ "relax": 40
+}

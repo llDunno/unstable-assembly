@@ -1,0 +1,855 @@
+[
+ {
+  "key": "air",
+  "name": "Air",
+  "color": "#000000",
+  "hardness": 0,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": true,
+  "mat": "stone"
+ },
+ {
+  "key": "grass",
+  "name": "Grass",
+  "color": "#5c8a3c",
+  "hardness": 2,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "dirt",
+  "tex": [
+   "grass_top",
+   "grass_side",
+   "dirt"
+  ]
+ },
+ {
+  "key": "dirt",
+  "name": "Dirt",
+  "color": "#8a5a3a",
+  "hardness": 2,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "dirt",
+  "tex": "dirt"
+ },
+ {
+  "key": "stone",
+  "name": "Stone",
+  "color": "#8d929b",
+  "hardness": 5,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "stone",
+  "tex": "stone"
+ },
+ {
+  "key": "cobble",
+  "name": "Cobblestone",
+  "color": "#767b84",
+  "hardness": 5,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "stone",
+  "tex": "cobble"
+ },
+ {
+  "key": "sand",
+  "name": "Sand",
+  "color": "#d9c78e",
+  "hardness": 2,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "sand",
+  "tex": "sand"
+ },
+ {
+  "key": "snow",
+  "name": "Snow",
+  "color": "#eef3f7",
+  "hardness": 1,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "snow",
+  "tex": "snow"
+ },
+ {
+  "key": "ice",
+  "name": "Ice",
+  "color": "#a8dcf5",
+  "hardness": 2,
+  "alpha": 0.75,
+  "light": false,
+  "hidden": false,
+  "mat": "ice",
+  "tex": "ice"
+ },
+ {
+  "key": "log",
+  "name": "Log",
+  "color": "#7b5432",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "wood",
+  "tex": [
+   "log_top",
+   "log_side",
+   "log_top"
+  ]
+ },
+ {
+  "key": "planks",
+  "name": "Planks",
+  "color": "#c39358",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "wood",
+  "tex": "planks"
+ },
+ {
+  "key": "leaves",
+  "name": "Leaves",
+  "color": "#4c9a3d",
+  "hardness": 1,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plant",
+  "tex": "leaves",
+  "cutout": true
+ },
+ {
+  "key": "brick",
+  "name": "Brick",
+  "color": "#b5533f",
+  "hardness": 5,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "stone",
+  "tex": "brick"
+ },
+ {
+  "key": "concrete",
+  "name": "Concrete",
+  "color": "#b9bcc2",
+  "hardness": 7,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "stone",
+  "tex": "concrete"
+ },
+ {
+  "key": "metal",
+  "name": "Metal Plate",
+  "color": "#8fa3b5",
+  "hardness": 10,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "metal",
+  "tex": "metal"
+ },
+ {
+  "key": "glass",
+  "name": "Glass",
+  "color": "#cfeffb",
+  "hardness": 1,
+  "alpha": 0.35,
+  "light": false,
+  "hidden": false,
+  "mat": "glass",
+  "tex": "glass"
+ },
+ {
+  "key": "obsidian",
+  "name": "Obsidian",
+  "color": "#2d2440",
+  "hardness": 20,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "stone",
+  "tex": "obsidian"
+ },
+ {
+  "key": "lamp",
+  "name": "Lamp",
+  "color": "#ffd98a",
+  "hardness": 2,
+  "alpha": 1.0,
+  "light": true,
+  "hidden": false,
+  "mat": "glass",
+  "tex": "lamp"
+ },
+ {
+  "key": "neon_pink",
+  "name": "Neon Pink",
+  "color": "#ff4fae",
+  "hardness": 2,
+  "alpha": 1.0,
+  "light": true,
+  "hidden": false,
+  "mat": "glass",
+  "tex": "neon_pink"
+ },
+ {
+  "key": "neon_cyan",
+  "name": "Neon Cyan",
+  "color": "#3fe8f5",
+  "hardness": 2,
+  "alpha": 1.0,
+  "light": true,
+  "hidden": false,
+  "mat": "glass",
+  "tex": "neon_cyan"
+ },
+ {
+  "key": "red",
+  "name": "Red Block",
+  "color": "#b8453b",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": "red"
+ },
+ {
+  "key": "orange",
+  "name": "Orange Block",
+  "color": "#d4803a",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": "orange"
+ },
+ {
+  "key": "yellow",
+  "name": "Yellow Block",
+  "color": "#dcbf4e",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": "yellow"
+ },
+ {
+  "key": "green",
+  "name": "Green Block",
+  "color": "#5b9b57",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": "green"
+ },
+ {
+  "key": "blue",
+  "name": "Blue Block",
+  "color": "#4772b5",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": "blue"
+ },
+ {
+  "key": "purple",
+  "name": "Purple Block",
+  "color": "#7a58a8",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": "purple"
+ },
+ {
+  "key": "white",
+  "name": "White Block",
+  "color": "#e6e6e2",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": "white"
+ },
+ {
+  "key": "black",
+  "name": "Black Block",
+  "color": "#2c2e33",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": "black"
+ },
+ {
+  "key": "tnt",
+  "name": "TNT",
+  "color": "#d8392f",
+  "hardness": 1,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "explosive",
+  "tex": [
+   "tnt_top",
+   "tnt_side",
+   "tnt_bottom"
+  ]
+ },
+ {
+  "key": "bounce",
+  "name": "Bounce Pad",
+  "color": "#7dff9a",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "rubber",
+  "tex": [
+   "bounce_top",
+   "bounce_side",
+   "bounce_side"
+  ]
+ },
+ {
+  "key": "bedrock",
+  "name": "Bedrock",
+  "color": "#3a3c42",
+  "hardness": 0,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": true,
+  "mat": "stone",
+  "tex": "bedrock"
+ },
+ {
+  "key": "core_red",
+  "name": "Red Core",
+  "color": "#ff3b30",
+  "hardness": 0,
+  "alpha": 1.0,
+  "light": true,
+  "hidden": true,
+  "mat": "metal",
+  "tex": "core_red"
+ },
+ {
+  "key": "core_blue",
+  "name": "Blue Core",
+  "color": "#2f7bff",
+  "hardness": 0,
+  "alpha": 1.0,
+  "light": true,
+  "hidden": true,
+  "mat": "metal",
+  "tex": "core_blue"
+ },
+ {
+  "key": "water",
+  "name": "Water",
+  "color": "#3a74d6",
+  "hardness": 0,
+  "alpha": 0.6,
+  "light": false,
+  "hidden": true,
+  "solid": false,
+  "fluid": true,
+  "mat": "water",
+  "tex": "water"
+ },
+ {
+  "key": "gravel",
+  "name": "Gravel",
+  "color": "#8c8a86",
+  "hardness": 2,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "gravel",
+  "tex": "gravel"
+ },
+ {
+  "key": "charcoal",
+  "name": "Charcoal",
+  "color": "#2a2826",
+  "hardness": 1,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "charcoal",
+  "tex": "charcoal"
+ },
+ {
+  "key": "ladder",
+  "name": "Ladder",
+  "color": "#9a7040",
+  "hardness": 1,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "solid": false,
+  "pick": true,
+  "mat": "wood",
+  "tex": "ladder",
+  "cutout": true
+ },
+ {
+  "key": "iron_ore",
+  "name": "Iron Ore",
+  "color": "#8f7a6c",
+  "hardness": 5,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "stone",
+  "tex": "iron_ore"
+ },
+ {
+  "key": "copper_ore",
+  "name": "Copper Ore",
+  "color": "#8d8a78",
+  "hardness": 5,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "stone",
+  "tex": "copper_ore"
+ },
+ {
+  "key": "coal_ore",
+  "name": "Coal Ore",
+  "color": "#4a4a50",
+  "hardness": 4,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "stone",
+  "tex": "coal_ore"
+ },
+ {
+  "key": "clay",
+  "name": "Clay",
+  "color": "#b9774f",
+  "hardness": 2,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "dirt",
+  "tex": "clay"
+ },
+ {
+  "key": "lb_wire",
+  "name": "Signal Wire",
+  "color": "#8a5f24",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": "lb_wire"
+ },
+ {
+  "key": "lb_wire_on",
+  "name": "Signal Wire (on)",
+  "color": "#ffb347",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": true,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": "lb_wire_on",
+  "alt": "lb_wire"
+ },
+ {
+  "key": "lb_switch",
+  "name": "Switch",
+  "color": "#6c6f78",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_switch_top",
+   "lb_body",
+   "lb_body"
+  ]
+ },
+ {
+  "key": "lb_switch_on",
+  "name": "Switch (on)",
+  "color": "#ffb347",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": true,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_switch_on_top",
+   "lb_switch_on_side",
+   "lb_body"
+  ],
+  "alt": "lb_switch"
+ },
+ {
+  "key": "lb_lamp",
+  "name": "Signal Lamp",
+  "color": "#8c8374",
+  "hardness": 2,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "glass",
+  "tex": "lb_lamp"
+ },
+ {
+  "key": "lb_lamp_on",
+  "name": "Signal Lamp (on)",
+  "color": "#ffd98a",
+  "hardness": 2,
+  "alpha": 1.0,
+  "light": true,
+  "hidden": false,
+  "mat": "glass",
+  "tex": "lb_lamp_on",
+  "alt": "lb_lamp"
+ },
+ {
+  "key": "lb_and",
+  "name": "AND Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_and_0",
+   "lb_gate_side",
+   "lb_body"
+  ]
+ },
+ {
+  "key": "lb_and_1",
+  "name": "AND Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_and_1",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_and"
+ },
+ {
+  "key": "lb_and_2",
+  "name": "AND Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_and_2",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_and"
+ },
+ {
+  "key": "lb_and_3",
+  "name": "AND Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_and_3",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_and"
+ },
+ {
+  "key": "lb_or",
+  "name": "OR Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_or_0",
+   "lb_gate_side",
+   "lb_body"
+  ]
+ },
+ {
+  "key": "lb_or_1",
+  "name": "OR Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_or_1",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_or"
+ },
+ {
+  "key": "lb_or_2",
+  "name": "OR Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_or_2",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_or"
+ },
+ {
+  "key": "lb_or_3",
+  "name": "OR Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_or_3",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_or"
+ },
+ {
+  "key": "lb_xor",
+  "name": "XOR Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_xor_0",
+   "lb_gate_side",
+   "lb_body"
+  ]
+ },
+ {
+  "key": "lb_xor_1",
+  "name": "XOR Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_xor_1",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_xor"
+ },
+ {
+  "key": "lb_xor_2",
+  "name": "XOR Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_xor_2",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_xor"
+ },
+ {
+  "key": "lb_xor_3",
+  "name": "XOR Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_xor_3",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_xor"
+ },
+ {
+  "key": "lb_not",
+  "name": "NOT Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_not_0",
+   "lb_gate_side",
+   "lb_body"
+  ]
+ },
+ {
+  "key": "lb_not_1",
+  "name": "NOT Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_not_1",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_not"
+ },
+ {
+  "key": "lb_not_2",
+  "name": "NOT Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_not_2",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_not"
+ },
+ {
+  "key": "lb_not_3",
+  "name": "NOT Gate",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_not_3",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_not"
+ },
+ {
+  "key": "lb_delay",
+  "name": "Delay",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_delay_0",
+   "lb_gate_side",
+   "lb_body"
+  ]
+ },
+ {
+  "key": "lb_delay_1",
+  "name": "Delay",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_delay_1",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_delay"
+ },
+ {
+  "key": "lb_delay_2",
+  "name": "Delay",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_delay_2",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_delay"
+ },
+ {
+  "key": "lb_delay_3",
+  "name": "Delay",
+  "color": "#4a4d55",
+  "hardness": 3,
+  "alpha": 1.0,
+  "light": false,
+  "hidden": false,
+  "mat": "plastic",
+  "tex": [
+   "lb_delay_3",
+   "lb_gate_side",
+   "lb_body"
+  ],
+  "alt": "lb_delay"
+ }
+]

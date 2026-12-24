@@ -1,0 +1,595 @@
+[
+ {
+  "name": "Site foreman",
+  "body": 7,
+  "colors": [
+   4,
+   13,
+   51,
+   29,
+   26,
+   56
+  ],
+  "parts": {
+   "face": "face_stern",
+   "hair": "hair_crop",
+   "top": {
+    "id": "top_work_shirt",
+    "c": [
+     51,
+     24,
+     26
+    ]
+   },
+   "bottom": {
+    "id": "bot_work",
+    "c": [
+     29,
+     31,
+     26
+    ]
+   },
+   "shoes": {
+    "id": "shoe_work",
+    "c": [
+     31,
+     27,
+     29
+    ]
+   },
+   "gloves": {
+    "id": "glove_work",
+    "c": [
+     61,
+     31,
+     26
+    ]
+   },
+   "outerwear": {
+    "id": "out_hivis",
+    "c": [
+     62,
+     26,
+     24
+    ]
+   }
+  },
+  "acc": [
+   {
+    "id": "head_hardhat",
+    "c": [
+     62,
+     26,
+     29
+    ]
+   },
+   {
+    "id": "waist_belt",
+    "c": [
+     31,
+     37,
+     27
+    ]
+   }
+  ],
+  "sliders": {
+   "shoulders": 0.95,
+   "width": 0.98
+  }
+ },
+ {
+  "name": "Weekend",
+  "body": 8,
+  "colors": [
+   2,
+   19,
+   53,
+   50,
+   26,
+   56
+  ],
+  "parts": {
+   "face": "face_grin",
+   "hair": "hair_ponytail",
+   "top": {
+    "id": "top_hoodie",
+    "c": [
+     53,
+     28,
+     30
+    ]
+   },
+   "bottom": {
+    "id": "bot_jeans",
+    "c": [
+     50,
+     24,
+     26
+    ]
+   },
+   "shoes": {
+    "id": "shoe_trainers",
+    "c": [
+     28,
+     25,
+     26
+    ]
+   }
+  },
+  "acc": [
+   {
+    "id": "neck_headphones",
+    "c": [
+     29,
+     63,
+     26
+    ]
+   },
+   {
+    "id": "back_pack",
+    "c": [
+     52,
+     26,
+     29
+    ]
+   }
+  ],
+  "sliders": {
+   "shoulders": 0.96
+  }
+ },
+ {
+  "name": "Lab",
+  "body": 7,
+  "colors": [
+   1,
+   18,
+   24,
+   26,
+   29,
+   58
+  ],
+  "parts": {
+   "face": "face_wry",
+   "hair": "hair_swept",
+   "top": {
+    "id": "top_jumper",
+    "c": [
+     50,
+     24,
+     26
+    ],
+    "pat": 2
+   },
+   "bottom": {
+    "id": "bot_cargo",
+    "c": [
+     27,
+     28,
+     26
+    ]
+   },
+   "shoes": {
+    "id": "shoe_boots",
+    "c": [
+     28,
+     27,
+     26
+    ]
+   },
+   "outerwear": {
+    "id": "out_labcoat",
+    "c": [
+     24,
+     52,
+     26
+    ]
+   }
+  },
+  "acc": [
+   {
+    "id": "face_glasses",
+    "c": [
+     29
+    ]
+   },
+   {
+    "id": "neck_lanyard",
+    "c": [
+     63,
+     24
+    ]
+   },
+   {
+    "id": "chest_badge",
+    "c": [
+     24,
+     52
+    ]
+   }
+  ],
+  "sliders": {
+   "shoulders": 0.95,
+   "width": 0.98
+  }
+ },
+ {
+  "name": "Courier",
+  "body": 8,
+  "colors": [
+   6,
+   12,
+   63,
+   24,
+   29,
+   60
+  ],
+  "parts": {
+   "face": "face_neutral",
+   "hair": "hair_braids",
+   "top": {
+    "id": "top_jersey",
+    "c": [
+     63,
+     24,
+     29
+    ],
+    "pat": 2
+   },
+   "bottom": {
+    "id": "bot_track",
+    "c": [
+     29,
+     27,
+     63
+    ]
+   },
+   "shoes": {
+    "id": "shoe_trainers",
+    "c": [
+     63,
+     24,
+     29
+    ]
+   },
+   "outerwear": {
+    "id": "out_bomber",
+    "c": [
+     44,
+     29,
+     24
+    ]
+   }
+  },
+  "acc": [
+   {
+    "id": "head_cap",
+    "c": [
+     29,
+     63,
+     24
+    ]
+   },
+   {
+    "id": "back_tube",
+    "c": [
+     60,
+     31,
+     29
+    ]
+   },
+   {
+    "id": "waist_pouch",
+    "c": [
+     31,
+     37,
+     27
+    ]
+   }
+  ],
+  "sliders": {
+   "shoulders": 0.96
+  }
+ },
+ {
+  "name": "Rainy day",
+  "body": 8,
+  "colors": [
+   0,
+   14,
+   56,
+   50,
+   24,
+   57
+  ],
+  "parts": {
+   "face": "face_tired",
+   "hair": "hair_side",
+   "top": {
+    "id": "top_jumper",
+    "c": [
+     56,
+     24,
+     26
+    ],
+    "pat": 2
+   },
+   "bottom": {
+    "id": "bot_jeans",
+    "c": [
+     49,
+     31,
+     26
+    ]
+   },
+   "shoes": {
+    "id": "shoe_wellies",
+    "c": [
+     41,
+     29,
+     31
+    ]
+   },
+   "outerwear": {
+    "id": "out_rain",
+    "c": [
+     62,
+     26,
+     29
+    ]
+   }
+  },
+  "acc": [
+   {
+    "id": "head_bucket",
+    "c": [
+     62,
+     26,
+     29
+    ]
+   },
+   {
+    "id": "neck_scarf",
+    "c": [
+     32,
+     24
+    ]
+   }
+  ],
+  "sliders": {
+   "shoulders": 0.96
+  }
+ },
+ {
+  "name": "Workshop",
+  "body": 7,
+  "colors": [
+   7,
+   12,
+   43,
+   28,
+   29,
+   61
+  ],
+  "parts": {
+   "face": "face_wry",
+   "hair": "hair_afro",
+   "top": {
+    "id": "top_boiler",
+    "c": [
+     43,
+     29,
+     26
+    ]
+   },
+   "bottom": {
+    "id": "bot_work",
+    "c": [
+     29,
+     31,
+     26
+    ]
+   },
+   "shoes": {
+    "id": "shoe_work",
+    "c": [
+     31,
+     27,
+     29
+    ]
+   },
+   "gloves": {
+    "id": "glove_rubber",
+    "c": [
+     62,
+     26,
+     29
+    ]
+   }
+  },
+  "acc": [
+   {
+    "id": "face_goggles",
+    "c": [
+     27,
+     51,
+     26
+    ]
+   },
+   {
+    "id": "waist_tape",
+    "c": [
+     62,
+     26,
+     29
+    ]
+   },
+   {
+    "id": "sh_radio",
+    "c": [
+     26,
+     62,
+     27
+    ]
+   }
+  ],
+  "sliders": {
+   "shoulders": 0.95,
+   "width": 0.98
+  }
+ },
+ {
+  "name": "Field trip",
+  "body": 8,
+  "colors": [
+   3,
+   16,
+   32,
+   37,
+   31,
+   62
+  ],
+  "parts": {
+   "face": "face_grin",
+   "hair": "hair_curls",
+   "top": {
+    "id": "top_flannel",
+    "c": [
+     32,
+     24,
+     33
+    ],
+    "pat": 1
+   },
+   "bottom": {
+    "id": "bot_shorts",
+    "c": [
+     37,
+     31,
+     30
+    ]
+   },
+   "shoes": {
+    "id": "shoe_sandals",
+    "c": [
+     37,
+     31,
+     29
+    ]
+   }
+  },
+  "acc": [
+   {
+    "id": "head_widebrim",
+    "c": [
+     61,
+     31,
+     37
+    ]
+   },
+   {
+    "id": "chest_rig",
+    "c": [
+     44,
+     31,
+     29
+    ]
+   },
+   {
+    "id": "back_antenna",
+    "c": [
+     26,
+     63,
+     27
+    ]
+   }
+  ],
+  "sliders": {
+   "shoulders": 0.96
+  }
+ },
+ {
+  "name": "Wasteland",
+  "body": 7,
+  "colors": [
+   5,
+   12,
+   31,
+   47,
+   29,
+   59
+  ],
+  "parts": {
+   "face": "face_scarred",
+   "hair": "hair_buzz",
+   "top": {
+    "id": "top_vest",
+    "c": [
+     31,
+     37,
+     30
+    ]
+   },
+   "bottom": {
+    "id": "bot_cargo",
+    "c": [
+     47,
+     37,
+     31
+    ]
+   },
+   "shoes": {
+    "id": "shoe_boots",
+    "c": [
+     37,
+     31,
+     29
+    ]
+   },
+   "gloves": {
+    "id": "glove_fingerless",
+    "c": [
+     31,
+     37,
+     29
+    ]
+   }
+  },
+  "acc": [
+   {
+    "id": "face_bandana",
+    "c": [
+     33
+    ]
+   },
+   {
+    "id": "back_tank",
+    "c": [
+     41,
+     26,
+     29
+    ]
+   },
+   {
+    "id": "sh_plate",
+    "c": [
+     27,
+     63,
+     29
+    ]
+   },
+   {
+    "id": "waist_chain",
+    "c": [
+     26,
+     28,
+     27
+    ]
+   }
+  ],
+  "sliders": {
+   "shoulders": 0.95,
+   "width": 0.98
+  }
+ }
+]

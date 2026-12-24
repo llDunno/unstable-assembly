@@ -1,0 +1,18 @@
+Sources of the recordings in this folder (assets/sounds/voice)
+
+1. "The Free Firearm Sound Library" - recordings of real firearms, listed on https://opengameart.org/content/the-free-firearm-sound-library
+   under CC0 (checked for this project on 2026-12-21, docs/ASSETS_READY.md).
+   Used for: blaster, repeater, smg, rifle, sniper, shotgun (each shot is one cut-out shot of a recording, filtered, shaped and
+   given a synthetic body; the far layers are cut from the mid-distance recordings and filtered).
+2. "Gun Reload Sounds" - listed on https://opengameart.org/content/gun-reload-sounds under CC0 (same check).
+   Used for: reload, reload_rifle, reload_shotgun (resampled to 32 kHz, trimmed, three variants by pitch and tone).
+3. Everything else in this folder (launcher, throw, swing_knife, swing_bat, swing_axe, empty) and the other new sounds of
+   wave 3 in assets/sounds (kill, deny, snap, rotate, horn, doors, engines, hum, strain, tyres, machines) were made for this
+   project from tones and noise by game/tools_dev/snd_wave3.py and snd_guns.py.
+
+The files are numbered; the names of the guns that were recorded are not used anywhere in the game.
+
+Licence: CC0 1.0 Universal (Public Domain Dedication), https://creativecommons.org/publicdomain/zero/1.0/legalcode
+To the extent possible under law, the persons who associated CC0 with these works have waived all copyright and related or
+neighbouring rights to them. You can copy, modify, distribute and perform the work, even for commercial purposes, all without
+asking permission. The dedication makes no warranty about the work and does not limit the rights of others.

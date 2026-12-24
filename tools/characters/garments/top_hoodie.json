@@ -1,0 +1,141 @@
+{
+ "id": "top_hoodie",
+ "name": "Hoodie",
+ "slot": "top",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": [
+    "torso_u",
+    "neck"
+   ],
+   "cut": {
+    "ref": "neck_01",
+    "axis": "tilt",
+    "slope": 0.3,
+    "d": 0.03,
+    "keep": "below"
+   }
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "pelvis",
+    "axis": "z",
+    "d": -0.05,
+    "keep": "above"
+   }
+  },
+  {
+   "region": "arm_u"
+  },
+  {
+   "region": "arm_l",
+   "cut": {
+    "ref": "lowerarm",
+    "axis": "bone",
+    "at": 0.94,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.038,
+  "torso_u": 0.04,
+  "torso_l": 0.034,
+  "thigh": 0.04,
+  "arm_u": 0.04,
+  "arm_l": 0.036,
+  "neck": 0.02
+ },
+ "round": {
+  "arm_u": 0.5,
+  "arm_l": 0.4
+ },
+ "smooth": 18,
+ "min_gap": 0.012,
+ "wsmooth": 4,
+ "bands": {
+  "arm": {
+   "len": 0.045,
+   "ease": 0.011,
+   "role": "trim",
+   "fade": 0.03
+  },
+  "waist": {
+   "len": 0.05,
+   "ease": 0.03,
+   "role": "trim",
+   "fade": 0.03
+  }
+ },
+ "collar": {
+  "type": "hood",
+  "h": 0.05,
+  "flare": 0.03,
+  "back_h": 0.1,
+  "back_out": 0.06,
+  "drop": 0.03,
+  "back_drop": 0.14,
+  "thick": 0.006,
+  "role": "main",
+  "rings": 4,
+  "n": 40,
+  "sink": 0.01
+ },
+ "patches": [
+  {
+   "ref": "pelvis",
+   "dx": 0.0,
+   "dz": 0.11,
+   "w": 0.24,
+   "h": 0.12,
+   "rise": 0.012,
+   "role": "second",
+   "face": "front",
+   "abs_x": true,
+   "chamfer": 0.0
+  }
+ ],
+ "folds": {
+  "drape": 0.0026,
+  "noise": 0.0016,
+  "count": 5,
+  "count_torso": 8,
+  "creases": [
+   {
+    "bone": "lowerarm",
+    "bend": [
+     0,
+     -1,
+     0
+    ],
+    "amp": 0.006,
+    "width": 0.08,
+    "count": 3
+   }
+  ]
+ },
+ "hide_margin": {
+  "arm": 0.05,
+  "waist": 0.03
+ },
+ "roles": {
+  "torso_u": "main",
+  "torso_l": "main",
+  "thigh": "main",
+  "arm_u": "main",
+  "arm_l": "main",
+  "neck": "main"
+ },
+ "rules": [],
+ "relax": 70,
+ "keep": 0.5
+}

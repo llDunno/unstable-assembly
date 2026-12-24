@@ -1,0 +1,1049 @@
+[
+ {
+  "id": 201,
+  "group": "Foundations that multiply",
+  "title": "Everything is made of something",
+  "today": "props carry only mass, blocks only hardness and alpha (`props/prop.gd`, `data/blocks.json`)",
+  "should": "one material per block, prop, vehicle, npc and Forge model (section 1)",
+  "size": "M",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 202,
+  "group": "Foundations that multiply",
+  "title": "E does the obvious thing, and says so",
+  "today": "E reaches vehicles, gadgets and a mode hook; no prompt (`player/player_manager.gd` `_sv_use`)",
+  "should": "data-driven verb per prop with a crosshair prompt: E Sit, E Open, E Eat",
+  "size": "M",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 203,
+  "group": "Foundations that multiply",
+  "title": "Things change state",
+  "today": "a prop can only vanish (`props/prop_manager.gd` `remove`), though Lit, Cooked, Broken, Dirty siblings exist",
+  "should": "`swap(pid, def)` keeps id, pose, owner, tint, welds; `data/states.json` maps event to sibling",
+  "size": "M",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   201
+  ]
+ },
+ {
+  "id": 204,
+  "group": "Foundations that multiply",
+  "title": "The world keeps going after I stop",
+  "today": "only TNT timers (`voxel/voxel_world.gd` `_ignite`)",
+  "should": "one budgeted server cell simulation woken by `block_changed`",
+  "size": "M",
+  "delight": 3,
+  "wave": 1,
+  "depends_on": [
+   201
+  ]
+ },
+ {
+  "id": 205,
+  "group": "Foundations that multiply",
+  "title": "Materials sound like themselves",
+  "today": "one break, place, step and impact sound for all (`audio/sfx.gd` MAP)",
+  "should": "sound and debris colour from material: 8 families x step, hit, break, scrape",
+  "size": "M",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   201
+  ]
+ },
+ {
+  "id": 206,
+  "group": "Foundations that multiply",
+  "title": "Nature cannot grief more than its starter",
+  "today": "only explosions check the attacker's rights (`combat/combat.gd` `_break_blocks`)",
+  "should": "every effect has an instigator, obeys `can_edit_block`/`may_modify`, is rate-limited, logged",
+  "size": "S",
+  "delight": 3,
+  "wave": 1,
+  "depends_on": [
+   204
+  ]
+ },
+ {
+  "id": 207,
+  "group": "I hit it",
+  "title": "Shot glass breaks",
+  "today": "a shot at a block does nothing (`combat/combat.gd` `_sv_fire`, world branch)",
+  "should": "brittle blocks (glass, ice) break from any hit of 10+ damage, with shards",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   201
+  ]
+ },
+ {
+  "id": 208,
+  "group": "I hit it",
+  "title": "Bottles smash",
+  "today": "a bottle has the same 30 HP floor as a crate (`props/prop.gd` `setup`)",
+  "should": "brittle props: HP x0.2, break at 4 m/s impact instead of 9",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   201
+  ]
+ },
+ {
+  "id": 209,
+  "group": "I hit it",
+  "title": "Breaking leaves wreckage",
+  "today": "broken props disappear in a puff",
+  "should": "swap to the Broken, Cracked, Destroyed or Pieces sibling where one exists",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   203
+  ]
+ },
+ {
+  "id": 210,
+  "group": "I hit it",
+  "title": "A thrown fridge hurts",
+  "today": "props never damage players (no call in `props/`)",
+  "should": "above 6 m/s: damage (v-6) x sqrt(mass) x 1.5, cap 80 (guess); off in Sandbox",
+  "size": "M",
+  "delight": 5,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 211,
+  "group": "I hit it",
+  "title": "Ropes can be cut",
+  "today": "ropes end only by tool or undo (`props/constraint_manager.gd`)",
+  "should": "a shot, knife or flame within 0.3 m of the line cuts it",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 212,
+  "group": "I hit it",
+  "title": "Explosions respect materials",
+  "today": "a sphere removes every visible block alike (`_break_blocks`)",
+  "should": "break chance = falloff x 6 / hardness: ragged craters, sand slumps in",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   201,
+   215
+  ]
+ },
+ {
+  "id": 213,
+  "group": "I hit it",
+  "title": "Every surface answers a hit",
+  "today": "one impact sound and decal (`combat/fx.gd`)",
+  "should": "sparks on metal, splinters on wood, dust on dirt, ricochet whine",
+  "size": "S",
+  "delight": 3,
+  "wave": 1,
+  "depends_on": [
+   205
+  ]
+ },
+ {
+  "id": 214,
+  "group": "I hit it",
+  "title": "Hard blocks feel hard",
+  "today": "`hardness` is never read in `voxel/`; every block breaks in one click",
+  "should": "modes may set dig time = hardness x 0.08 s; Sandbox stays instant",
+  "size": "S",
+  "delight": 3,
+  "wave": 2,
+  "depends_on": [
+   201
+  ]
+ },
+ {
+  "id": 215,
+  "group": "I let go of it",
+  "title": "Sand and gravel fall (moonshot 31)",
+  "today": "sand is an ordinary static block",
+  "should": "rule in wave 1",
+  "size": "M",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   204
+  ]
+ },
+ {
+  "id": 216,
+  "group": "I let go of it",
+  "title": "Cut trees come down",
+  "today": "logs and leaves float when the trunk is cut",
+  "should": "log and leaf cells with no path to ground within 12 cells creak, then fall",
+  "size": "M",
+  "delight": 5,
+  "wave": 3,
+  "depends_on": [
+   215
+  ]
+ },
+ {
+  "id": 217,
+  "group": "I let go of it",
+  "title": "Ice is slippery",
+  "today": "ground acceleration is 60 on every block (`player/local_controller.gd` `_walk`)",
+  "should": "acceleration x block friction (ice 0.1); props and wheels too",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   201
+  ]
+ },
+ {
+  "id": 218,
+  "group": "I let go of it",
+  "title": "I can stand on moving things",
+  "today": "not verified: no platform handling found in `local_controller.gd`",
+  "should": "ride truck beds, pistons, carried props; keep their velocity on jump",
+  "size": "M",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 219,
+  "group": "I set fire to it",
+  "title": "Fire spreads (moonshot 32)",
+  "today": "no fire in the game",
+  "should": "rule in wave 1: fuel, caps, rights",
+  "size": "L",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   201,
+   204,
+   206
+  ]
+ },
+ {
+  "id": 220,
+  "group": "I set fire to it",
+  "title": "A lit candle gives light",
+  "today": "Candle Lit, Torch Lit and lanterns are plain meshes",
+  "should": "lit siblings light, heat and ignite; E toggles",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   202,
+   203
+  ]
+ },
+ {
+  "id": 221,
+  "group": "I set fire to it",
+  "title": "Fire can be put out",
+  "today": "no fire",
+  "should": "water, rain, a loose block on top, or crouching for a burning player",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   219,
+   225
+  ]
+ },
+ {
+  "id": 222,
+  "group": "I set fire to it",
+  "title": "Smoke rises and fills rooms",
+  "today": "none",
+  "should": "client particles that pool under ceilings and leave through holes",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   219
+  ]
+ },
+ {
+  "id": 223,
+  "group": "I set fire to it",
+  "title": "Stoves cook",
+  "today": "Stove, Oven, Burger Uncooked/Cooked/Trash, Ham, Stew are inert",
+  "should": "food on a lit stove or fire: Cooked after 8 s, Trash 20 s later",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   203,
+   220
+  ]
+ },
+ {
+  "id": 224,
+  "group": "I set fire to it",
+  "title": "Ice melts, water freezes",
+  "today": "ice is static",
+  "should": "ice beside heat becomes water; water refreezes only on cold maps",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   219,
+   225
+  ]
+ },
+ {
+  "id": 225,
+  "group": "I put it in water",
+  "title": "There is water to get into (moonshot 4)",
+  "today": "water is a plane outside the map (`gfx/horizon.gd` `_water`)",
+  "should": "non-solid water block, flow rule in wave 1",
+  "size": "L",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   204
+  ]
+ },
+ {
+  "id": 226,
+  "group": "I put it in water",
+  "title": "Wood floats, metal sinks",
+  "today": "none",
+  "should": "buoyancy from density; a closed container floats",
+  "size": "M",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   201,
+   225
+  ]
+ },
+ {
+  "id": 227,
+  "group": "I put it in water",
+  "title": "I can swim",
+  "today": "none",
+  "should": "gravity x0.15, 3 m/s, jump swims up, no fall damage, muffled sound",
+  "size": "M",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   225
+  ]
+ },
+ {
+  "id": 228,
+  "group": "I put it in water",
+  "title": "Wet things are wet",
+  "today": "none",
+  "should": "wet for 30 s: cannot ignite, drips, cloth weighs double",
+  "size": "S",
+  "delight": 3,
+  "wave": 2,
+  "depends_on": [
+   225,
+   219
+  ]
+ },
+ {
+  "id": 229,
+  "group": "I put it in water",
+  "title": "Taps and hydrants run",
+  "today": "Kitchencounter Sink and Firehydrant are inert",
+  "should": "a sink stream douses and washes Plate Dirty; a broken hydrant jets 20 s and lifts props",
+  "size": "S",
+  "delight": 5,
+  "wave": 2,
+  "depends_on": [
+   202,
+   203,
+   225
+  ]
+ },
+ {
+  "id": 230,
+  "group": "I put it in water",
+  "title": "Things splash",
+  "today": "none",
+  "should": "client splash and sound scaled by mass x speed",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   225,
+   205
+  ]
+ },
+ {
+  "id": 231,
+  "group": "I plug it in",
+  "title": "Metal carries current",
+  "today": "wires are abstract port links (`logic/logic_manager.gd`)",
+  "should": "a Spark gadget makes touching metal and water live (256 cells); a Probe reads it",
+  "size": "M",
+  "delight": 5,
+  "wave": 2,
+  "depends_on": [
+   201,
+   204
+  ]
+ },
+ {
+  "id": 232,
+  "group": "I plug it in",
+  "title": "Live metal shocks",
+  "today": "none",
+  "should": "10 damage per second and a twitch; wood and rubber insulate; live water shocks swimmers; an oversized net trips",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   231
+  ]
+ },
+ {
+  "id": 233,
+  "group": "I plug it in",
+  "title": "Lamps light",
+  "today": "Lamp Standing, Lamp Table, Streetlight are inert; only the gadget lamp glows",
+  "should": "E switches them; they also light on a live net",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   202,
+   220
+  ]
+ },
+ {
+  "id": 234,
+  "group": "I press E on it",
+  "title": "Chairs are for sitting",
+  "today": "vehicles only, driver only (`vehicles/vehicle_manager.gd` `enter`); a sit animation exists",
+  "should": "30+ chairs, couches, benches seat players; a carried chair carries its sitter (43)",
+  "size": "M",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   202
+  ]
+ },
+ {
+  "id": 235,
+  "group": "I press E on it",
+  "title": "Beds are for sleeping",
+  "today": "7 bed props are inert",
+  "should": "lie down; sets a respawn point in Sandbox",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   234
+  ]
+ },
+ {
+  "id": 236,
+  "group": "I press E on it",
+  "title": "Containers contain",
+  "today": "Chest, Trunk, Crate, Barrel, Fridge, Cabinet are solid lumps",
+  "should": "E opens a grid; stored props leave the prop cap, add mass, spill on break",
+  "size": "M",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   202
+  ]
+ },
+ {
+  "id": 237,
+  "group": "I press E on it",
+  "title": "Doors open",
+  "today": "only the wired gadget door slides (`logic/gadget_defs.gd`); 12 door props are loose slabs",
+  "should": "E swings a door 90 degrees about its edge; it stops for a body",
+  "size": "M",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   202
+  ]
+ },
+ {
+  "id": 238,
+  "group": "I press E on it",
+  "title": "Windows and grates open",
+  "today": "Wall Window Closed/Open, Floor Tile Grate/Open pairs are inert",
+  "should": "E swaps the pair; open passes shots, smoke, water",
+  "size": "S",
+  "delight": 3,
+  "wave": 1,
+  "depends_on": [
+   203
+  ]
+ },
+ {
+  "id": 239,
+  "group": "I press E on it",
+  "title": "Food is edible",
+  "today": "37 food props are inert; `items/item_manager.gd` is a stub",
+  "should": "E eats: +10 HP, cooked +25, burnt -5; leaves Plate Dirty; no hunger",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   202,
+   203
+  ]
+ },
+ {
+  "id": 240,
+  "group": "I press E on it",
+  "title": "Knives chop",
+  "today": "Lettuce, Onion, Carrot, Potato, Cheese, Tomato have unused chopped siblings",
+  "should": "a knife hit on food on a Cuttingboard steps to the next sibling",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   203
+  ]
+ },
+ {
+  "id": 241,
+  "group": "I press E on it",
+  "title": "Keys fit locks",
+  "today": "Key and Keyring are inert",
+  "should": "an owner locks a door or chest; a Key painted the same tint opens it",
+  "size": "S",
+  "delight": 5,
+  "wave": 2,
+  "depends_on": [
+   236,
+   237
+  ]
+ },
+ {
+  "id": 242,
+  "group": "I press E on it",
+  "title": "I can write on things",
+  "today": "text only on the Screen gadget",
+  "should": "Book, Menu, Plaque, Gravestone hold 120 characters; host can disable",
+  "size": "S",
+  "delight": 5,
+  "wave": 2,
+  "depends_on": [
+   202
+  ]
+ },
+ {
+  "id": 243,
+  "group": "I press E on it",
+  "title": "Ladders and ropes are climbable",
+  "today": "no ladder; no climb code",
+  "should": "a ladder block (3 m/s); E on a rope climbs it",
+  "size": "M",
+  "delight": 5,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 244,
+  "group": "I press E on it",
+  "title": "I can pull myself up",
+  "today": "jump apex 1.3 m; a 2-block ledge needs stairs",
+  "should": "hold jump facing a ledge up to 2.2 m",
+  "size": "M",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 245,
+  "group": "I press E on it",
+  "title": "Bushes are soft, cacti are not",
+  "today": "Bush and Cactus are rigid",
+  "should": "bushes let players through, rustle, hide name tags; a cactus pricks for 2",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   201
+  ]
+ },
+ {
+  "id": 246,
+  "group": "I pick it up",
+  "title": "I can carry small things by hand",
+  "today": "carrying needs the Physgun or Gravity Gun item (`tools_game/tool_server.gd`)",
+  "should": "hold E on a prop up to 20 kg with any item out; LMB throws at 8 m/s",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   202
+  ]
+ },
+ {
+  "id": 247,
+  "group": "I pick it up",
+  "title": "I can turn what I hold",
+  "today": "the Physgun cannot rotate (`tools_game/tool_handler.gd` `hint`)",
+  "should": "hold R and move the mouse; Shift snaps to 45 degrees",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 248,
+  "group": "I drive it",
+  "title": "Friends can ride along",
+  "today": "`enter` refuses when a driver exists",
+  "should": "seat lists: cars 4, trucks 2 plus the bed, motorcycle 2",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   234
+  ]
+ },
+ {
+  "id": 249,
+  "group": "I drive it",
+  "title": "Cars have horns",
+  "today": "none",
+  "should": "H: positional horn; npcs react (moonshot 134)",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   205
+  ]
+ },
+ {
+  "id": 250,
+  "group": "I drive it",
+  "title": "Headlights",
+  "today": "none",
+  "should": "L toggles two pooled spotlights; brake lights automatic",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 251,
+  "group": "I drive it",
+  "title": "Crashes matter",
+  "today": "immune: `breakable = mass < 700` (`props/prop.gd`)",
+  "should": "above 8 m/s lost: occupants hurt, sparks, smoke under 30%; no explosion",
+  "size": "M",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   210
+  ]
+ },
+ {
+  "id": 252,
+  "group": "I look and listen",
+  "title": "I have a flashlight",
+  "today": "none",
+  "should": "G toggles a spotlight others can see",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 253,
+  "group": "I look and listen",
+  "title": "I hear others walk",
+  "today": "only my own steps play, one sound, no position (`local_controller.gd`)",
+  "should": "positional steps for everyone by ground material; crouching is silent",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": [
+   205
+  ]
+ },
+ {
+  "id": 254,
+  "group": "I look and listen",
+  "title": "Walls muffle sound",
+  "today": "3D pool without occlusion (`audio/sfx.gd`)",
+  "should": "one ray per voice at 5 Hz: -10 dB and low-pass when blocked",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 255,
+  "group": "I look and listen",
+  "title": "Loudness is one number",
+  "today": "`npc_manager.noise()` is a stub",
+  "should": "every sound event has a loudness feeding npcs, captions, clip detection",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   205
+  ]
+ },
+ {
+  "id": 256,
+  "group": "I look and listen",
+  "title": "Props clatter and scrape",
+  "today": "props sound only when they break",
+  "should": "client-side sounds from mirror velocity change; no network",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   205
+  ]
+ },
+ {
+  "id": 257,
+  "group": "I look and listen",
+  "title": "It can be dark",
+  "today": "no clock; sun fixed per map (`core/map_def.gd` `sky`)",
+  "should": "host sets a fixed hour now; the cycle is moonshot 30",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 258,
+  "group": "I look and listen",
+  "title": "Walls hide name tags",
+  "today": "tags draw through walls (`player/avatar.gd` `no_depth_test`)",
+  "should": "tags hide behind cover unless a teammate; modes choose",
+  "size": "S",
+  "delight": 3,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 259,
+  "group": "I build",
+  "title": "Undo undoes blocks",
+  "today": "undo covers props, constraints, tint, freeze, not blocks (`prop_manager.gd` `_undo_apply`)",
+  "should": "Z reverts your last 64 block edits where the cell is unchanged since",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 260,
+  "group": "I build",
+  "title": "Middle click picks",
+  "today": "none",
+  "should": "copies the aimed block or prop into the hotbar slot",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 261,
+  "group": "I build",
+  "title": "Tell me why not",
+  "today": "a refusal is an error beep (`prop_manager.gd` `_sv_spawn`)",
+  "should": "toast with the reason: limit 60/60, too far, mode forbids",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 262,
+  "group": "I build",
+  "title": "Whose is this?",
+  "today": "owner, mass, material are invisible",
+  "should": "hold Alt: owner, mass, material, state of the aimed thing",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   201
+  ]
+ },
+ {
+  "id": 263,
+  "group": "I build",
+  "title": "Things line up",
+  "today": "ghost turns in 45 degree steps only (`tools_game/prop_handler.gd`)",
+  "should": "hold Alt: 0.25 m grid and face-to-face snap",
+  "size": "M",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 264,
+  "group": "I build",
+  "title": "Drag a row of blocks",
+  "today": "holding repeats every 0.2 s (`voxel/block_handler.gd`)",
+  "should": "drag places a straight line with a count",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 265,
+  "group": "I point, talk, watch",
+  "title": "I can point at things",
+  "today": "none",
+  "should": "X: named marker at the aim point for 5 s",
+  "size": "S",
+  "delight": 5,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 266,
+  "group": "I point, talk, watch",
+  "title": "Chat appears over heads",
+  "today": "chat lives in a box (`ui/chat_box.gd`)",
+  "should": "the last line floats over the speaker for 4 s within 20 m",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 267,
+  "group": "I point, talk, watch",
+  "title": "I can wave",
+  "today": "no emotes (`player/avatar.gd` STATES)",
+  "should": "wheel of six: wave, point, cheer, sit, shrug, lie",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 268,
+  "group": "I point, talk, watch",
+  "title": "Dead players watch",
+  "today": "a dead player keeps a body camera (`_dead_step`)",
+  "should": "click cycles living players; free camera where the mode allows",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 269,
+  "group": "I point, talk, watch",
+  "title": "I can mute someone",
+  "today": "none",
+  "should": "scoreboard click mutes their chat, pings and speakers for me",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 270,
+  "group": "I need it my way",
+  "title": "Captions for sounds",
+  "today": "none",
+  "should": "optional captions with a direction arrow, from the sound table",
+  "size": "S",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   205,
+   255
+  ]
+ },
+ {
+  "id": 271,
+  "group": "I need it my way",
+  "title": "Colour is never the only signal",
+  "today": "fixed colours (`props/prop.gd` HIGHLIGHT, PALETTE)",
+  "should": "three palettes; live, hot, wet, team states also carry an icon",
+  "size": "S",
+  "delight": 3,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 272,
+  "group": "I need it my way",
+  "title": "Hold or toggle",
+  "today": "crouch, sprint, grab, spawn menu are hold only",
+  "should": "a toggle option for each",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": []
+ },
+ {
+  "id": 273,
+  "group": "I need it my way",
+  "title": "Readable text",
+  "today": "no UI scale (`ui/settings_panel.gd`)",
+  "should": "UI scale 80 to 150%; sliders for flash and shake",
+  "size": "S",
+  "delight": 3,
+  "wave": 2,
+  "depends_on": []
+ },
+ {
+  "id": 274,
+  "group": "I host",
+  "title": "I choose what nature does",
+  "today": "server.cfg has no physics rules",
+  "should": "`[rules]` per element: off, contained, on; `/rule` live; mode defaults",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   204
+  ]
+ },
+ {
+  "id": 275,
+  "group": "I host",
+  "title": "I can undo a disaster",
+  "today": "`/cleanup` deletes all props; blocks cannot be restored (`connect/services.gd`)",
+  "should": "`/rollback <player or sim> <minutes>` from the effect and edit log",
+  "size": "M",
+  "delight": 4,
+  "wave": 2,
+  "depends_on": [
+   206,
+   259
+  ]
+ },
+ {
+  "id": 276,
+  "group": "I host",
+  "title": "Stop everything",
+  "today": "none",
+  "should": "`/freeze`: sleeps all props, pauses the simulation",
+  "size": "S",
+  "delight": 4,
+  "wave": 1,
+  "depends_on": [
+   204
+  ]
+ },
+ {
+  "id": 277,
+  "group": "I host",
+  "title": "I can see the load",
+  "today": "F3 is a client overlay (`ui/net_overlay.gd`)",
+  "should": "burning cells, flowing water, awake props against caps; admins warned at 80%",
+  "size": "S",
+  "delight": 3,
+  "wave": 1,
+  "depends_on": [
+   204
+  ]
+ },
+ {
+  "id": 278,
+  "group": "Sixteen of us at once",
+  "title": "One arsonist cannot use up the fire",
+  "today": "none",
+  "should": "caps split per instigator: cap / active starters",
+  "size": "S",
+  "delight": 3,
+  "wave": 1,
+  "depends_on": [
+   219
+  ]
+ },
+ {
+  "id": 279,
+  "group": "Sixteen of us at once",
+  "title": "Doors and seats in a crowd",
+  "today": "none",
+  "should": "one user at a time with a clear prompt; doors never crush; owners may lock",
+  "size": "S",
+  "delight": 3,
+  "wave": 1,
+  "depends_on": [
+   237,
+   234
+  ]
+ },
+ {
+  "id": 280,
+  "group": "Sixteen of us at once",
+  "title": "Sixteen horns",
+  "today": "no rate limit found on the speaker gadget",
+  "should": "per-source rate limit and distance cap for horns, speakers, pings",
+  "size": "S",
+  "delight": 3,
+  "wave": 1,
+  "depends_on": [
+   249
+  ]
+ },
+ {
+  "id": 281,
+  "group": "Sixteen of us at once",
+  "title": "Wreckage is not my quota",
+  "today": "400 props in total (`prop_manager.gd` `spawn`)",
+  "should": "swaps and spills keep the original owner; debris is client-only",
+  "size": "S",
+  "delight": 3,
+  "wave": 1,
+  "depends_on": [
+   203
+  ]
+ },
+ {
+  "id": 282,
+  "group": "The world answers",
+  "title": "Wind is one vector (moonshot 5)",
+  "today": "none",
+  "should": "one server vector bends smoke, biases fire, sways banners",
+  "size": "S",
+  "delight": 4,
+  "wave": 3,
+  "depends_on": [
+   219,
+   222
+  ]
+ },
+ {
+  "id": 283,
+  "group": "The world answers",
+  "title": "Creatures react (moonshot 38)",
+  "today": "`npc/npc_manager.gd` is a stub",
+  "should": "one table: flee fire, startle at loud sounds, avoid water, gather at light",
+  "size": "M",
+  "delight": 4,
+  "wave": 4,
+  "depends_on": [
+   255
+  ]
+ }
+]

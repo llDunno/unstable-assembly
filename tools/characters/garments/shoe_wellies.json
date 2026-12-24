@@ -1,0 +1,69 @@
+{
+ "id": "shoe_wellies",
+ "name": "Wellingtons",
+ "slot": "shoes",
+ "palette": [
+  "trim",
+  "second",
+  "main"
+ ],
+ "cover": [
+  {
+   "region": "foot"
+  },
+  {
+   "region": "calf",
+   "cut": {
+    "ref": "calf",
+    "axis": "bone",
+    "at": 0.2,
+    "keep": "dist"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.022,
+  "foot": 0.016,
+  "calf": 0.044
+ },
+ "round": {
+  "calf": 1.0
+ },
+ "round_max": 0.03,
+ "smooth": 12,
+ "min_gap": 0.012,
+ "floor_z": -0.0095,
+ "wsmooth": 6,
+ "shoe": {
+  "sole_h": 0.03,
+  "sole_out": 0.008,
+  "toe_up": 0.01,
+  "toe_out": 0.01
+ },
+ "bands": {
+  "leg": {
+   "len": 0.05,
+   "ease": 0.046,
+   "role": "second",
+   "fade": 0.02
+  }
+ },
+ "folds": {
+  "drape": 0.0012,
+  "noise": 0.0008
+ },
+ "hide_margin": {
+  "leg": 0.0
+ },
+ "roles": {
+  "foot": "main",
+  "calf": "main"
+ },
+ "rules": [
+  {
+   "role": "second",
+   "below_z": 0.0305
+  }
+ ],
+ "inner_shell": true
+}

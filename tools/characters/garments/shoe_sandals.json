@@ -1,0 +1,43 @@
+{
+ "id": "shoe_sandals",
+ "name": "Sandals",
+ "slot": "shoes",
+ "palette": [
+  "trim",
+  "second",
+  "main"
+ ],
+ "cover": [
+  {
+   "region": "foot"
+  }
+ ],
+ "ease": {
+  "default": 0.009,
+  "foot": 0.009
+ },
+ "smooth": 2,
+ "min_gap": 0.006,
+ "floor_z": -0.0095,
+ "no_hide": true,
+ "shoe": {
+  "sandal": true,
+  "sole_h": 0.014,
+  "sole_out": 0.004,
+  "toe_up": 0.0,
+  "toe_out": 0.0,
+  "cap": false,
+  "strap_ys": [
+   -0.03,
+   0.05,
+   0.085
+  ],
+  "strap_w": 0.016,
+  "toe_room": 0.01
+ },
+ "hide_margin": {},
+ "roles": {
+  "foot": "main"
+ },
+ "rules": []
+}

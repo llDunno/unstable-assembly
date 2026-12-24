@@ -1,0 +1,30 @@
+# Sharing and the Store (built by X3)
+
+Free items only. No catalogue, upload service or central server: an item travels from the server you are on, as a `.wear` file, or as a text code that holds the whole item. Spec: `WARDROBE.md` sections 4, 9, 10, 11. Code: `game/share/`.
+
+## What we took from the Roblox avatar system, and what players complain about
+Taken (ideas and usability only): one description per avatar made of body, colours, clothing and several accessories at fixed attachment points ([appearance](https://create.roblox.com/docs/characters/appearance)); an item page with the creator's name; try-on before wearing; items validated against measurable limits with a specific message. Left out: currency, resale, limited items, a hosted catalogue, image uploads, cages.
+Complaints (forum posts, anecdotal): copied items sold as originals and takedowns that depend on which moderator answers ([thread](https://devforum.roblox.com/t/moderation-loopholes-resulting-in-a-flood-of-copied-faces-on-the-catalog/3427509)); disputed counter-notices; unexplained automated decisions; per-type limits that lose items on save. Our answer: nothing is sold, so copying costs nobody; the maker's signature travels with every copy and a remix keeps `based_on`; hosts decide, the reporter is told why, there is no ranking; one budget, no silent drops.
+
+## Contents
+- `item_check.gd` rules (name, point, recipe whitelist, `mesh_import` refused, numbers, size box, 2000 triangles). Without the Forge kernel only primitives are accepted (`ShareHooks.baker` widens that).
+- `item_codec.gd` canonical JSON, id (SHA-256 without maker fields), `.wear` file (`WEAR`, format, **raw size u32**, zstd, CRC-32), code `W1:` + base64url. Own decoder only. The raw-size field is an addition to the spec: it lets decompression be capped without engine errors.
+- `maker_key.gd` optional RSA-2048 maker key, separate from identity; signature over id + maker name; tag = 4 characters + colour from the key hash.
+- `item_mesh.gd` preview mesh (from `Wardrobe.bake`), a real character as mannequin, 16x16x16 shape signature (see "What shape blocking catches").
+- `item_store.gd` mine, server cache (256 MB), hidden items and makers, `use_folders` for tests.
+- `share_server.gd` / `share_client.gd` / `share_hub.gd` (`Game.share`) the network flow; `looks.gd` the policy (`custom_looks`: off, shelf, settled, open); `share_lists.gd` shelf, allow and block lists, export and merge as JSON.
+- `store_screen.gd`, `share_card.gd`, `item_preview.gd`, `thumb_cache.gd` the Store (key N, pause menu, main menu).
+
+## Server rules
+Items are asked for from the wearer (`ITEM_NEED`), arrive in 3 KB parts (`ITEM_DATA`), are decoded, matched to their id, checked against this server's triangle limit and policy, compared with blocked shapes, then stored. At most 3 transfers in flight, 12 new items a minute per player and 40 for the whole server; 32 KB/s out per client; only shelf, worn-now or offered-to-you items can be fetched. Six bad messages in a minute kick. Reports (six fixed reasons, no free text) go to admins only; without an admin online three reporters hide an item for everyone until a host looks (an item on the shelf is never hidden this way). Three items the host blocked from one maker block that maker. A player who has three of their items blocked by the host is put on built-in looks for a day; the host can give them back at once (Reports tab, "Allow <name>"). Being refused by the server's policy (shelf only, settled timer, off) or by a shape match is never a strike. Reports, hidden items, restrictions and automatic hides are saved in `lists.json` and survive a restart; none of it is exported. Shape work for a new upload runs on a worker thread and only when the host has blocked a shape. Host files: `share/lists.json`, export `share_export.json`, import `share_import.json` (merge); `--share-dir=` overrides the folder.
+
+## What shape blocking catches
+When a host blocks an item, its id and its shape are put on the block list (at most 200 shapes, never pushed out by newer ones; the host is told when the list or the item list is full). The shape is the item's primitives sampled on a 16x16x16 grid fitted to its own bounds, so moving or resizing the whole item does not change it. A new upload whose shape is at least 85 percent the same is refused and hidden by its id only: this adds nothing to the host's lists and gives the player no strike. Measured on a two-part hat: moved 5 cm 1.00, 10 percent bigger 1.00, one size changed by 1 cm 1.00, turned 8 degrees 0.94. It does not catch a different model of the same idea, a larger rotation, or different proportions. Two very simple items of the same proportions (two cubes) look alike to it, so a blocked cube also blocks other cubes. Hosts can always block by id and by maker.
+
+## For the other builders
+- X2: `Game.share.server.require(peer, hex)` and `check_wear(peer, hex)` (server), `Game.share.client.need(ids)`, `offer(id)`, `Game.share.may_draw(id)`, `ItemStore.lookup(id)` (named `lookup`, not `get`, which Object owns), `Game.share.store.keep(ItemCodec.from_variant(d), "made")`, `Looks.policy()`. Hooks to set: `ShareHooks.try_on / wear / validator / baker / open_in_forge / builtin_items`.
+- The merged build: items are the Forge's recipe format (`WardrobeItem`), colours are `WardrobePalette`, `BuiltinItems` is the starter shelf of sample recipes (the wardrobe's own clothes and accessories are scripted meshes in `WardrobeCatalog`), and `ItemCheck.BOX` is `Wardrobe.BOX`. `ShareHooks` now holds `try_on`, `set_worn`, `worn_ids` and `open_in_forge`; the recipe baker is `Wardrobe.set_baker`.
+- Core edits: `core/proto.gd` (ids 380-399, `VERSION` is 4 for them), `core/game.gd` (`Game.share`), `core/input_setup.gd` (`store` = N), `ui/ui_root.gd`, `ui/main_menu.gd`, `ui/pause_menu.gd` (Store button, open, close).
+
+## Tests
+`x3_codec.gd`, `x3_store.gd` (headless units), `x3_net.sh` (dedicated servers s1-s4 with 12 clients), `x3_fuzz.sh [seed]`, `x3_shot.gd` (screenshots, `./gd shot`).

@@ -1,0 +1,136 @@
+{
+ "id": "bot_jeans",
+ "name": "Jeans",
+ "slot": "bottom",
+ "palette": [
+  "second",
+  "main",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": "torso_l",
+   "cut": {
+    "ref": "spine_01",
+    "axis": "z",
+    "d": 0.0,
+    "keep": "below"
+   }
+  },
+  {
+   "region": "thigh"
+  },
+  {
+   "region": "calf",
+   "cut": {
+    "ref": "calf",
+    "axis": "bone",
+    "at": 0.9,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.014,
+  "torso_l": 0.011,
+  "thigh": 0.056,
+  "calf": 0.05
+ },
+ "round": {
+  "thigh": 0.85,
+  "calf": 0.95
+ },
+ "flare": {
+  "thigh": [
+   -0.012,
+   0.0
+  ],
+  "calf": [
+   0.0,
+   -0.012
+  ]
+ },
+ "smooth": 20,
+ "min_gap": 0.008,
+ "wsmooth": 3,
+ "bands": {
+  "waist": {
+   "len": 0.035,
+   "ease": 0.012,
+   "role": "trim",
+   "fade": 0.02
+  },
+  "leg": {
+   "len": 0.02,
+   "ease": 0.022,
+   "fade": 0.03
+  }
+ },
+ "patches": [
+  {
+   "ref": "pelvis",
+   "dx": 0.07,
+   "dz": 0.01,
+   "w": 0.1,
+   "h": 0.1,
+   "rise": 0.003,
+   "role": "trim",
+   "face": "back",
+   "chamfer": 0.02,
+   "abs_x": true,
+   "mirror": true
+  },
+  {
+   "ref": "pelvis",
+   "dx": 0.08,
+   "dz": 0.075,
+   "w": 0.075,
+   "h": 0.07,
+   "rise": 0.003,
+   "role": "second",
+   "face": "front",
+   "chamfer": 0.015,
+   "abs_x": true,
+   "mirror": true
+  }
+ ],
+ "folds": {
+  "drape": 0.0035,
+  "noise": 0.0012,
+  "creases": [
+   {
+    "bone": "calf",
+    "bend": [
+     0,
+     1,
+     0
+    ],
+    "amp": 0.004,
+    "width": 0.08
+   },
+   {
+    "bone": "thigh",
+    "bend": [
+     0,
+     -1,
+     0
+    ],
+    "amp": 0.003,
+    "width": 0.09
+   }
+  ]
+ },
+ "hide_margin": {
+  "waist": 0.0,
+  "leg": 0.03
+ },
+ "roles": {
+  "torso_l": "main",
+  "thigh": "main",
+  "calf": "main"
+ },
+ "rules": [],
+ "round_max": 0.03,
+ "keep": 0.8,
+ "relax": 40
+}

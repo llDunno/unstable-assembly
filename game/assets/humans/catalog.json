@@ -1,0 +1,48 @@
+{
+ "hair": {
+  "hair_crop": {
+   "m": "crop",
+   "f": "crop"
+  },
+  "hair_side": {
+   "m": "side",
+   "f": "side"
+  },
+  "hair_swept": {
+   "m": "swept",
+   "f": "swept"
+  },
+  "hair_curls": {
+   "m": "curls",
+   "f": "curls"
+  },
+  "hair_bun": {
+   "m": "bun",
+   "f": "bun"
+  },
+  "hair_ponytail": {
+   "m": "ponytail",
+   "f": "ponytail"
+  },
+  "hair_braids": {
+   "m": "braids",
+   "f": "braids"
+  },
+  "hair_afro": {
+   "m": "afro",
+   "f": "afro"
+  },
+  "hair_buzz": {
+   "m": "buzz",
+   "f": "buzz"
+  },
+  "hair_long": {
+   "m": "long",
+   "f": "long"
+  }
+ },
+ "default_hair": {
+  "m": "side",
+  "f": "long"
+ }
+}

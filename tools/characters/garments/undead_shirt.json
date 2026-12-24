@@ -1,0 +1,54 @@
+{
+ "id": "undead_shirt",
+ "name": "Torn long-sleeved shirt",
+ "slot": "top",
+ "regions": [
+  "torso_u",
+  "arm_u",
+  "arm_l"
+ ],
+ "bare": [
+  "torso_u",
+  "arm_u",
+  "arm_l"
+ ],
+ "default_thickness": 0.03,
+ "thickness": {
+  "torso_u": 0.03,
+  "arm_u": 0.034,
+  "arm_l": 0.03
+ },
+ "roles": {
+  "torso_u": "main",
+  "arm_u": "main",
+  "arm_l": "main"
+ },
+ "rules": [
+  {
+   "role": "trim",
+   "near_edge": 0.012
+  },
+  {
+   "role": "second",
+   "below_z": 0.03
+  }
+ ],
+ "tatter": {
+  "seed": 7,
+  "borders": [
+   "torso_l",
+   "hand"
+  ],
+  "depth": 0.1,
+  "freq": 12,
+  "holes": 0.12,
+  "hole_size": 0.09
+ },
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "smooth": 24,
+ "min_gap": 0.014
+}

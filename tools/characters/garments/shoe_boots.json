@@ -1,0 +1,64 @@
+{
+ "id": "shoe_boots",
+ "name": "Boots",
+ "slot": "shoes",
+ "palette": [
+  "trim",
+  "second",
+  "main"
+ ],
+ "cover": [
+  {
+   "region": "foot"
+  },
+  {
+   "region": "calf",
+   "cut": {
+    "ref": "calf",
+    "axis": "bone",
+    "at": 0.62,
+    "keep": "dist"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.016,
+  "foot": 0.015,
+  "calf": 0.038
+ },
+ "round": {
+  "calf": 0.7
+ },
+ "smooth": 8,
+ "min_gap": 0.009,
+ "floor_z": -0.0095,
+ "wsmooth": 6,
+ "shoe": {
+  "sole_h": 0.03,
+  "sole_out": 0.006,
+  "toe_up": 0.012,
+  "toe_out": 0.009
+ },
+ "bands": {
+  "leg": {
+   "len": 0.035,
+   "ease": 0.04,
+   "role": "main",
+   "fade": 0.02
+  }
+ },
+ "hide_margin": {
+  "leg": 0.0
+ },
+ "roles": {
+  "foot": "main",
+  "calf": "main"
+ },
+ "rules": [
+  {
+   "role": "second",
+   "below_z": 0.0305
+  }
+ ],
+ "inner_shell": true
+}

@@ -1,0 +1,5 @@
+[
+ {"key": "lamp_off", "name": "Lamp (off)", "color": "#2c2e33", "hardness": 2, "alpha": 1.0, "light": false, "hidden": true, "mat": "glass", "tex": "black"},
+ {"key": "neon_pink_off", "name": "Neon Pink (off)", "color": "#2c2e33", "hardness": 2, "alpha": 1.0, "light": false, "hidden": true, "mat": "glass", "tex": "black"},
+ {"key": "neon_cyan_off", "name": "Neon Cyan (off)", "color": "#2c2e33", "hardness": 2, "alpha": 1.0, "light": false, "hidden": true, "mat": "glass", "tex": "black"}
+]

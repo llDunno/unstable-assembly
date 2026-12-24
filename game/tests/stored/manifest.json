@@ -1,0 +1,1020 @@
+{
+	"commit": "9fe5a51",
+	"files": [
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 0,
+				"chips_compile": 0,
+				"cons": 0,
+				"gadgets": 0,
+				"props": 3,
+				"wires": 1
+			},
+			"file": "blueprints/zoo_switch_lamp.byb",
+			"hash": "e405b43ca26c78d5043109c577d5679d8091425afc663769b87200af87ac5884",
+			"kind": "blueprint",
+			"note": "machine zoo: switch and lamp",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 0,
+				"cons": 0,
+				"hash": "d6089e8af6c070e8f2d7ac296588082220e0d50715a72a6c6a65966204846188",
+				"leftover": 0,
+				"props": 3,
+				"wires": 1
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 0,
+				"chips_compile": 0,
+				"cons": 0,
+				"gadgets": 2,
+				"props": 4,
+				"wires": 2
+			},
+			"file": "blueprints/zoo_doorbell.byb",
+			"hash": "ab4419686e5e5b3dfe5af7c4896430d869a27b297234b1711e7cf06bd371406c",
+			"kind": "blueprint",
+			"note": "machine zoo: doorbell",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 0,
+				"cons": 0,
+				"hash": "d56466e39ade4da125272f68b1fdb85c2ec778a0790a361cb454b05857a49781",
+				"leftover": 0,
+				"props": 4,
+				"wires": 2
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 0,
+				"gadgets": 1,
+				"props": 4,
+				"wires": 2
+			},
+			"file": "blueprints/zoo_blinker.byb",
+			"hash": "ed2d6d4e2eda9a739598639588f0d54a5d3043d87b0d165c012a8764b9427913",
+			"kind": "blueprint",
+			"note": "machine zoo: blinker",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 1,
+				"cons": 0,
+				"hash": "8adf85396e40532990a3b6f64a588e7b02af528c28e9d272d709a71fe7f3b708",
+				"leftover": 0,
+				"props": 4,
+				"wires": 2
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 0,
+				"chips_compile": 0,
+				"cons": 0,
+				"gadgets": 2,
+				"props": 2,
+				"wires": 1
+			},
+			"file": "blueprints/zoo_keypad_door.byb",
+			"hash": "02cdec548632c69ad32795671d6d556ae3b3345119c4ef33b8516767a98074a0",
+			"kind": "blueprint",
+			"note": "machine zoo: code door",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 0,
+				"cons": 0,
+				"hash": "b07586d615fb544691323f9bf84de89eb603c45ed20686f3005b818d8741119f",
+				"leftover": 0,
+				"props": 2,
+				"wires": 1
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 0,
+				"chips_compile": 0,
+				"cons": 1,
+				"gadgets": 1,
+				"props": 3,
+				"wires": 1
+			},
+			"file": "blueprints/zoo_lift.byb",
+			"hash": "a4ed6f7d444364bedde025af7a0ca21c7089197016af7c6db5a7e0357c9257f5",
+			"kind": "blueprint",
+			"note": "machine zoo: lift",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 0,
+				"cons": 1,
+				"hash": "ae8ab9eb1bf7fd3a5da500114c4417d308d768595398b8edbe0033e0cef5c14f",
+				"leftover": 0,
+				"props": 3,
+				"wires": 1
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 0,
+				"gadgets": 1,
+				"props": 4,
+				"wires": 2
+			},
+			"file": "blueprints/zoo_counter.byb",
+			"hash": "048516495ed80ca06ba69a5e69942dbd2f294a1285bcea5f4fb4070bd6bc7c43",
+			"kind": "blueprint",
+			"note": "machine zoo: counter",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 1,
+				"cons": 0,
+				"hash": "5e629d49c019d79bf5685103c6c251c3c697ffba06bc8f71794e86f47b86719a",
+				"leftover": 0,
+				"props": 4,
+				"wires": 2
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 0,
+				"gadgets": 3,
+				"props": 6,
+				"wires": 4
+			},
+			"file": "blueprints/zoo_combo_lock.byb",
+			"hash": "340859111a461619f60838d80c9d65f02bfb3f5e4086226795ec6eb0a7f27411",
+			"kind": "blueprint",
+			"note": "machine zoo: combination lock",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 1,
+				"cons": 0,
+				"hash": "6e77fd6752aaa267a21d138af5422f6b59258b5ba3d68948596c6bc765a3a0ca",
+				"leftover": 0,
+				"props": 6,
+				"wires": 4
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 0,
+				"gadgets": 3,
+				"props": 5,
+				"wires": 3
+			},
+			"file": "blueprints/zoo_vending.byb",
+			"hash": "717ba609559f0a7a148c3d51b4ec3f85e1447b8933bb4d62bf81053bcd689fc8",
+			"kind": "blueprint",
+			"note": "machine zoo: vending machine",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 1,
+				"cons": 0,
+				"hash": "d874a1d676fe0563374b91c6fefdb9c26bebf2ce5281bc9cb83b75bab373e927",
+				"leftover": 0,
+				"props": 5,
+				"wires": 3
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 0,
+				"chips_compile": 0,
+				"cons": 4,
+				"gadgets": 0,
+				"props": 6,
+				"wires": 4
+			},
+			"file": "blueprints/zoo_pallet_cart.byb",
+			"hash": "e8877452353859103ee4ecf144375f87c180ac7572507959882b81a0b1e21280",
+			"kind": "blueprint",
+			"note": "machine zoo: pallet cart",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 0,
+				"cons": 4,
+				"hash": "4731eb43aa4c7be463bbda5350e3288115f54b479374a7b5b48176b63f174377",
+				"leftover": 0,
+				"props": 6,
+				"wires": 4
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 0,
+				"chips_compile": 0,
+				"cons": 5,
+				"gadgets": 0,
+				"props": 6,
+				"wires": 12
+			},
+			"file": "blueprints/zoo_sofa_car.byb",
+			"hash": "1943d0c7b1249f9f7c3c8c3df90c1877854a31a4c2fce09f5ee0cbbeb822af06",
+			"kind": "blueprint",
+			"note": "machine zoo: sofa car",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 0,
+				"cons": 5,
+				"hash": "9dc3c280f2bb5849a92e159dac2c7b38a98ca2601209ab964b6a6478df780bf7",
+				"leftover": 0,
+				"props": 6,
+				"wires": 12
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 6,
+				"gadgets": 0,
+				"props": 7,
+				"wires": 4
+			},
+			"file": "blueprints/zoo_tank.byb",
+			"hash": "af762d869a609e64efffa3b8987fb276f745f645345ddaa298809c8e5e10ef8c",
+			"kind": "blueprint",
+			"note": "machine zoo: tank",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 1,
+				"cons": 6,
+				"hash": "5d296affc2bd984c51c6f92a8366f17bc6c916246dfbff2c8460e0a90988531a",
+				"leftover": 0,
+				"props": 7,
+				"wires": 4
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 6,
+				"gadgets": 0,
+				"props": 8,
+				"wires": 5
+			},
+			"file": "blueprints/zoo_rover_avoider.byb",
+			"hash": "5db32a97b07e2cf1ce3722d1e40fb1d8d4b07242b45cdebb520ac52f7e83a509",
+			"kind": "blueprint",
+			"note": "machine zoo: rover",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 1,
+				"cons": 6,
+				"hash": "1654b765c4bc65a8e422fd378bdaca816b55dd1bb01a7688a9d52e1143e73a19",
+				"leftover": 0,
+				"props": 8,
+				"wires": 5
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 7,
+				"gadgets": 0,
+				"props": 8,
+				"wires": 6
+			},
+			"file": "blueprints/robot_rammer.byb",
+			"hash": "db789ab12a43339dbebbacb03dad37d1f32b87a23fd9af6cfe0a836a66b50cf2",
+			"kind": "blueprint",
+			"note": "house robot rammer with its program",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 1,
+				"cons": 7,
+				"hash": "5e1b8a43be55d4770cf38b6d31ad87cd34be1dae89f5de957a4c5d378e30f5b9",
+				"leftover": 0,
+				"props": 8,
+				"wires": 6
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 13,
+				"gadgets": 0,
+				"props": 14,
+				"wires": 14
+			},
+			"file": "blueprints/robot_hunter.byb",
+			"hash": "e90de9a81ac81cd26fc70c411e85d692edda543f35d5f94d8f54756240a536b3",
+			"kind": "blueprint",
+			"note": "house robot hunter with its program",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 1,
+				"cons": 13,
+				"hash": "66c653067d40cf768161a6a1f73c88f08ac58181306d46d950b9dbd6ab86a00b",
+				"leftover": 0,
+				"props": 14,
+				"wires": 14
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 0,
+				"gadgets": 0,
+				"props": 5,
+				"wires": 3
+			},
+			"file": "blueprints/zoo_traffic_light_plain.json",
+			"hash": "3d1488565e59aad2ee1a8becf559e237a90ed2c0f70819a0999c857a9d4da6ec",
+			"kind": "blueprint",
+			"note": "the same kind of file as plain JSON, which the game still reads",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 1,
+				"cons": 0,
+				"hash": "d2ca0b862237c08119d9eb1a788cc36f5c3d2454c22e6e0dab100fc41d3d8cbc",
+				"leftover": 0,
+				"props": 5,
+				"wires": 3
+			}
+		},
+		{
+			"counts": {
+				"blocks": 0,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 0,
+				"gadgets": 2,
+				"props": 5,
+				"wires": 3
+			},
+			"file": "blueprints/zoo_latch_code.txt",
+			"hash": "e23ba8e19c8e4eac3a575d96dc68415cba6642708f833c3b7c95b666d6fce18f",
+			"kind": "blueprint",
+			"note": "the BYB1: text code you paste into chat",
+			"spawn": {
+				"blocks": 0,
+				"chips_held": 1,
+				"cons": 0,
+				"hash": "73daabef315b4f09e373fff762391e3691ab7d880fe5efd5134477ecfcf28171",
+				"leftover": 0,
+				"props": 5,
+				"wires": 3
+			}
+		},
+		{
+			"counts": {
+				"blocks": 110,
+				"chips": 0,
+				"chips_compile": 0,
+				"cons": 0,
+				"gadgets": 0,
+				"props": 1,
+				"wires": 0
+			},
+			"file": "blueprints/hut_with_blocks.byb",
+			"hash": "9f1ffbf00bd0eebb42a13f596fb4ba71bd0476afdd2c3daec9817138830b3fb6",
+			"kind": "blueprint",
+			"note": "a hut of stone, planks and glass with a table inside",
+			"spawn": {
+				"blocks": 110,
+				"chips_held": 0,
+				"cons": 0,
+				"hash": "196d00d08d583435265c62c88e6bc22f84d15ece8a6ca336eb4b85fba6b3eac8",
+				"leftover": 0,
+				"props": 1,
+				"wires": 0
+			}
+		},
+		{
+			"counts": {
+				"inputs": 2,
+				"lines": 18,
+				"outputs": 2
+			},
+			"file": "chips/counter.bl",
+			"hash": "40ebf000baed7b269007c5fcf6a9b7c062c4e7752d36840ab0516293c267d3a2",
+			"kind": "chip",
+			"note": "BlockLua example: Counter",
+			"spawn": {
+				"chip": true,
+				"held": 1
+			}
+		},
+		{
+			"counts": {
+				"inputs": 2,
+				"lines": 18,
+				"outputs": 1
+			},
+			"file": "chips/door_controller.bl",
+			"hash": "f211348c8ee0c2335771d46db2b13286956e72fedc126e7e9210241b1b8667e1",
+			"kind": "chip",
+			"note": "BlockLua example: Door controller",
+			"spawn": {
+				"chip": true,
+				"held": 1
+			}
+		},
+		{
+			"counts": {
+				"inputs": 0,
+				"lines": 19,
+				"outputs": 3
+			},
+			"file": "chips/traffic_light.bl",
+			"hash": "4b534a10637831721031a963f6160709d4a37900e89fe78d812a9c835e5f5466",
+			"kind": "chip",
+			"note": "BlockLua example: Traffic light",
+			"spawn": {
+				"chip": true,
+				"held": 1
+			}
+		},
+		{
+			"counts": {
+				"inputs": 3,
+				"lines": 11,
+				"outputs": 4
+			},
+			"file": "chips/gate_logic.bl",
+			"hash": "b9ffe6543ec3c1324a03f82cf0de5c6ea7a549b2b1aad7aacc3e033366ae6319",
+			"kind": "chip",
+			"note": "BlockLua example: Gate logic",
+			"spawn": {
+				"chip": true,
+				"held": 1
+			}
+		},
+		{
+			"counts": {
+				"acc": 2,
+				"body": 7,
+				"bytes": 75,
+				"denials": 0
+			},
+			"file": "outfits/man.outfit",
+			"hash": "eb89bce782fd63d760cf4923367ed18803cdcc9f22b51d1ac83772a97ee07570",
+			"kind": "outfit",
+			"note": "outfit, binary form",
+			"spawn": {
+				"tris": 17024
+			}
+		},
+		{
+			"counts": {
+				"acc": 1,
+				"body": 8,
+				"bytes": 65,
+				"denials": 0
+			},
+			"file": "outfits/woman.outfit",
+			"hash": "16d655d697985352fd35b706cb9b3626d17700513da59eb64b2e7ce2040a3261",
+			"kind": "outfit",
+			"note": "outfit, binary form",
+			"spawn": {
+				"tris": 16727
+			}
+		},
+		{
+			"counts": {
+				"acc": 0,
+				"body": 0,
+				"bytes": 55,
+				"denials": 0
+			},
+			"file": "outfits/knight.outfit",
+			"hash": "9583695faac8eafc23a0e15f7aa03609e47897f9eda0d401dcaa74e8b28c61bc",
+			"kind": "outfit",
+			"note": "outfit, binary form",
+			"spawn": {
+				"tris": 0
+			}
+		},
+		{
+			"counts": {
+				"acc": 3,
+				"body": 0,
+				"bytes": 85,
+				"denials": 0
+			},
+			"file": "outfits/random_a.outfit",
+			"hash": "f6c9f83af44309b4a5e022fe9cb14bdb7d0f4f80c3a2bf5f99a7096a2e22da21",
+			"kind": "outfit",
+			"note": "outfit, binary form",
+			"spawn": {
+				"tris": 200
+			}
+		},
+		{
+			"counts": {
+				"acc": 2,
+				"body": 1,
+				"bytes": 75,
+				"denials": 0
+			},
+			"file": "outfits/random_b.outfit",
+			"hash": "c5c140c76030fa2031ec0c8e3892c3133650d199d4ed0a93303958e275c2068a",
+			"kind": "outfit",
+			"note": "outfit, binary form",
+			"spawn": {
+				"tris": 312
+			}
+		},
+		{
+			"counts": {
+				"acc": 2,
+				"body": 7,
+				"bytes": 75,
+				"denials": 0
+			},
+			"file": "outfits/man_text.txt",
+			"hash": "eb89bce782fd63d760cf4923367ed18803cdcc9f22b51d1ac83772a97ee07570",
+			"kind": "outfit",
+			"note": "the same outfit in its base64 text form (what settings keep)",
+			"spawn": {
+				"tris": 17024
+			}
+		},
+		{
+			"counts": {
+				"features": 3,
+				"tris": 180
+			},
+			"file": "items/hard_hat.wear",
+			"hash": "0fb1174ebb01654d1d3f3691552f0684fd7c736d373e801c48793523a5be37f7",
+			"kind": "item",
+			"note": "starter item Hard Hat as a .wear file",
+			"spawn": {
+				"shapes": 3
+			}
+		},
+		{
+			"counts": {
+				"features": 3,
+				"tris": 72
+			},
+			"file": "items/backpack.wear",
+			"hash": "c039efcf2332c1a811be3f62fba55fbeba33fe4e00f378fe7647f2480bdee22c",
+			"kind": "item",
+			"note": "starter item Backpack as a .wear file",
+			"spawn": {
+				"shapes": 3
+			}
+		},
+		{
+			"counts": {
+				"features": 2,
+				"tris": 168
+			},
+			"file": "items/shoulder_plate.wear",
+			"hash": "2aef6e1799c20918930d1c13fc73b040aae592886ee15e41bba44fada3e5939f",
+			"kind": "item",
+			"note": "starter item Shoulder Plate as a .wear file",
+			"spawn": {
+				"shapes": 2
+			}
+		},
+		{
+			"counts": {
+				"features": 3,
+				"tris": 36
+			},
+			"file": "items/tool_bib.wear",
+			"hash": "16f647b0400c58b06131090f1ee04ff4ce5970d37dc2b5322f504b6807c048e3",
+			"kind": "item",
+			"note": "starter item Tool Bib as a .wear file",
+			"spawn": {
+				"shapes": 3
+			}
+		},
+		{
+			"counts": {
+				"features": 2,
+				"tris": 60
+			},
+			"file": "items/scarf_code.txt",
+			"hash": "9bde5088043adfec5db9844803266e52adee271bd5a7c200d147f5c4f3458007",
+			"kind": "item",
+			"note": "starter item Scarf as a W1: code",
+			"spawn": {
+				"shapes": 2
+			}
+		},
+		{
+			"counts": {
+				"chunks_used": 66,
+				"entries": {
+					"con": 5,
+					"prop": 21,
+					"wires": 1
+				},
+				"format": 1,
+				"props": 21,
+				"props_hash": "8ba288a2513d0cdb5c5a92811fc135128d343901dd196a459cdb510726f4b443",
+				"solid": 262254
+			},
+			"file": "worlds/workshop.blocks",
+			"hash": "30aa912feadf032fb45d4ba798ac16e5a668a525a81c8fc9f43568fdda4771dc",
+			"kind": "world",
+			"note": "a workshop world as a host saves it: 5 machines, a hut, byte-id block chunks (format 1)",
+			"probe": [
+				[
+					61,
+					16,
+					85
+				],
+				[
+					65,
+					16,
+					85
+				],
+				[
+					62,
+					16,
+					86
+				],
+				[
+					65,
+					16,
+					86
+				],
+				[
+					64,
+					24,
+					64
+				],
+				[
+					64,
+					15,
+					64
+				]
+			],
+			"props": "worlds/workshop.props",
+			"size": [
+				128,
+				48,
+				128
+			],
+			"spawn": {
+				"chips_held": 2,
+				"cons": 4,
+				"loaded_matches_file": true,
+				"probe": [
+					"stone",
+					"stone",
+					"planks",
+					"planks",
+					"air",
+					"white"
+				],
+				"props": 21,
+				"wires": 11
+			}
+		},
+		{
+			"counts": {
+				"chunks_used": 64,
+				"entries": {
+					"prop": 6
+				},
+				"format": 1,
+				"props": 6,
+				"props_hash": "228f884037811257f93a7d8ac44df875645c538d3efa1bb7cc2e5e50fd914649",
+				"solid": 262144
+			},
+			"file": "worlds/garage.blocks",
+			"hash": "73cad063df6a019a325ef6b717914277f1d3c0885d890e9ef0fa206a16e2dee1",
+			"kind": "world",
+			"note": "six vehicles standing in a row (props with vehicle data)",
+			"probe": [
+				[
+					64,
+					24,
+					64
+				],
+				[
+					64,
+					15,
+					64
+				]
+			],
+			"props": "worlds/garage.props",
+			"size": [
+				128,
+				48,
+				128
+			],
+			"spawn": {
+				"chips_held": 0,
+				"cons": 0,
+				"loaded_matches_file": true,
+				"probe": [
+					"air",
+					"white"
+				],
+				"props": 6,
+				"wires": 0
+			}
+		},
+		{
+			"counts": {
+				"chunks_used": 66,
+				"format": 1,
+				"solid": 262254
+			},
+			"file": "worlds/workshop_renumbered.blocks",
+			"hash": "30aa912feadf032fb45d4ba798ac16e5a668a525a81c8fc9f43568fdda4771dc",
+			"kind": "world",
+			"note": "the workshop's blocks written with a reversed block table: the loader must remap by name",
+			"probe": [
+				[
+					61,
+					16,
+					85
+				],
+				[
+					65,
+					16,
+					85
+				],
+				[
+					62,
+					16,
+					86
+				],
+				[
+					65,
+					16,
+					86
+				],
+				[
+					64,
+					24,
+					64
+				],
+				[
+					64,
+					15,
+					64
+				]
+			],
+			"same_blocks_as": "worlds/workshop.blocks",
+			"size": [
+				128,
+				48,
+				128
+			],
+			"spawn": {
+				"probe": [
+					"stone",
+					"stone",
+					"planks",
+					"planks",
+					"air",
+					"white"
+				],
+				"solid": 0
+			}
+		},
+		{
+			"counts": {
+				"chunks_used": 67,
+				"entries": {
+					"part": 1,
+					"prop": 3,
+					"wires": 1
+				},
+				"format": 2,
+				"props": 3,
+				"props_hash": "5401b578e31f9e23eeb1b1d572947d43c9f726457d0a00eae4735f7748c41694",
+				"solid": 262164
+			},
+			"file": "worlds/signals.blocks",
+			"hash": "37ea64c0be8e92ce42f033c2eb962553001d1efd6342ebcfd667d709a6a52182",
+			"kind": "world",
+			"note": "signal blocks and a switch lamp, written with palette chunks (format 2: a chunk holds indexes into its own list of block ids)",
+			"probe": [
+				[
+					40,
+					16,
+					40
+				],
+				[
+					46,
+					16,
+					40
+				],
+				[
+					50,
+					16,
+					60
+				],
+				[
+					53,
+					16,
+					60
+				],
+				[
+					64,
+					24,
+					64
+				],
+				[
+					64,
+					15,
+					64
+				]
+			],
+			"props": "worlds/signals.props",
+			"size": [
+				128,
+				48,
+				128
+			],
+			"spawn": {
+				"chips_held": 0,
+				"cons": 0,
+				"loaded_matches_file": true,
+				"probe": [
+					"lb_switch_on",
+					"lb_switch_on",
+					"planks",
+					"planks",
+					"air",
+					"white"
+				],
+				"props": 3,
+				"wires": 1
+			}
+		},
+		{
+			"counts": {
+				"features": 2,
+				"hulls": 8,
+				"tris": 28
+			},
+			"file": "forge/crate.json",
+			"hash": "c6e89e85a8fff60bcd697a8441eae39c4a3b4e089dd0f0ab41e15e8ba9bc9780",
+			"kind": "forge",
+			"note": "Forge recipe crate",
+			"spawn": {
+				"mass": 65.25,
+				"spawned": true
+			}
+		},
+		{
+			"counts": {
+				"features": 2,
+				"hulls": 8,
+				"tris": 92
+			},
+			"file": "forge/wheel_axle.json",
+			"hash": "9c29ce4ef0ff059fc67a47eb2e62c87334b780baa2a4db47cba943478cbe0772",
+			"kind": "forge",
+			"note": "Forge recipe wheel axle",
+			"spawn": {
+				"mass": 61.5,
+				"spawned": true
+			}
+		},
+		{
+			"counts": {
+				"features": 3,
+				"hulls": 8,
+				"tris": 38
+			},
+			"file": "forge/table_variable_legs.json",
+			"hash": "420bad42ddffa4be40ad266fa6e7d76d53981e3fbb26c56136221a7c29a6be38",
+			"kind": "forge",
+			"note": "Forge recipe table variable legs",
+			"spawn": {
+				"mass": 31.97,
+				"spawned": true
+			}
+		},
+		{
+			"counts": {
+				"features": 4,
+				"hulls": 8,
+				"tris": 544
+			},
+			"file": "forge/gear_with_hole.json",
+			"hash": "eb1b8ee6eafd07330158d6e4ebbf9da90dc912723c534abca9c21b7b3c3922f6",
+			"kind": "forge",
+			"note": "Forge recipe gear with hole",
+			"spawn": {
+				"mass": 272.4,
+				"spawned": true
+			}
+		},
+		{
+			"counts": {
+				"features": 2,
+				"hulls": 8,
+				"tris": 410
+			},
+			"file": "forge/vase.json",
+			"hash": "f116acb744053ac201cc651fd57bffebabce63b9cf4e9dcd5ad4cc41e564f3e4",
+			"kind": "forge",
+			"note": "Forge recipe vase",
+			"spawn": {
+				"mass": 176.89,
+				"spawned": true
+			}
+		},
+		{
+			"counts": {
+				"events": 2,
+				"frames": 12,
+				"props": 1
+			},
+			"file": "replays/tiny.byr",
+			"hash": "5450bfdd1a066aac6a7e7e262db2d384ab1ecc0d376d0dc6239bdd18be0df6a0",
+			"kind": "replay",
+			"note": "a replay file with a keyframe, 12 frames and 2 events",
+			"spawn": {}
+		},
+		{
+			"counts": {
+				"blocks": 407,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 0,
+				"gadgets": 4,
+				"loadout": 1,
+				"max": 12,
+				"min": 1,
+				"props": 5,
+				"seconds": 300,
+				"wires": 4
+			},
+			"file": "cartridges/koth.byc",
+			"hash": "6775776e82bfcac139f0f727727242e73a9e5a3d2f91bd1435501f5e4b7f8612",
+			"kind": "cartridge",
+			"note": "King of the Hill cartridge, gzip form",
+			"spawn": {
+				"blocks": 407,
+				"chips_held": 1,
+				"cons": 0,
+				"hash": "fb393f571cea6a95663ec11c08bc6579e32d1d7140c708bd6670fb62b9cae23c",
+				"leftover": 0,
+				"props": 5,
+				"wires": 4
+			}
+		},
+		{
+			"counts": {
+				"blocks": 280,
+				"chips": 1,
+				"chips_compile": 1,
+				"cons": 0,
+				"gadgets": 5,
+				"loadout": 0,
+				"max": 12,
+				"min": 2,
+				"props": 6,
+				"seconds": 300,
+				"wires": 5
+			},
+			"file": "cartridges/hot_potato.json",
+			"hash": "ace5f00969f3eb9e4fad79e9ee688e7a4d71a844629cd6951757f6ffcba8425e",
+			"kind": "cartridge",
+			"note": "Hot Potato cartridge, plain JSON form of the built-in ones",
+			"spawn": {
+				"blocks": 280,
+				"chips_held": 1,
+				"cons": 0,
+				"hash": "1270df517118e7c9500a5b751badbdeffc989ad44a3d8d5eaf492ddf9cc31826",
+				"leftover": 0,
+				"props": 6,
+				"wires": 5
+			}
+		}
+	],
+	"format": 1,
+	"made_with": "0.2.0-beta proto 5"
+}

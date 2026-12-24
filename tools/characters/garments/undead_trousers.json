@@ -1,0 +1,52 @@
+{
+ "id": "undead_trousers",
+ "name": "Torn trousers",
+ "slot": "bottom",
+ "regions": [
+  "torso_l",
+  "thigh",
+  "calf"
+ ],
+ "bare": [
+  "thigh",
+  "calf"
+ ],
+ "default_thickness": 0.03,
+ "thickness": {
+  "torso_l": 0.026,
+  "thigh": 0.034,
+  "calf": 0.036
+ },
+ "roles": {
+  "torso_l": "main",
+  "thigh": "main",
+  "calf": "main"
+ },
+ "rules": [
+  {
+   "role": "trim",
+   "near_edge": 0.012
+  },
+  {
+   "role": "second",
+   "below_z": 0.35
+  }
+ ],
+ "tatter": {
+  "seed": 5,
+  "borders": [
+   "foot"
+  ],
+  "depth": 0.09,
+  "freq": 12,
+  "holes": 0.1,
+  "hole_size": 0.08
+ },
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "smooth": 24,
+ "min_gap": 0.016
+}

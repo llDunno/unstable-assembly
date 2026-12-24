@@ -1,0 +1,17 @@
+--@inputs Button Keypad
+--@outputs Open
+-- Opens while a button or keypad signal is on and closes 3 seconds after both ended.
+local OPEN_TIME = 3
+
+function on_input(name, value)
+  if value ~= 0 then
+    outputs.Open = 1
+    timer_stop("close")
+  elseif inputs.Button == 0 and inputs.Keypad == 0 then
+    timer("close", OPEN_TIME, false)
+  end
+end
+
+function on_timer(name)
+  if name == "close" then outputs.Open = 0 end
+end

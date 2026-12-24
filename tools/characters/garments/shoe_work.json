@@ -1,0 +1,71 @@
+{
+ "id": "shoe_work",
+ "name": "Work boots",
+ "slot": "shoes",
+ "palette": [
+  "trim",
+  "second",
+  "main"
+ ],
+ "cover": [
+  {
+   "region": "foot"
+  },
+  {
+   "region": "calf",
+   "cut": {
+    "ref": "calf",
+    "axis": "bone",
+    "at": 0.58,
+    "keep": "dist"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.02,
+  "foot": 0.018,
+  "calf": 0.042
+ },
+ "round": {
+  "calf": 0.8
+ },
+ "smooth": 8,
+ "min_gap": 0.01,
+ "floor_z": -0.0095,
+ "wsmooth": 6,
+ "shoe": {
+  "sole_h": 0.036,
+  "sole_out": 0.008,
+  "toe_up": 0.016,
+  "toe_out": 0.014
+ },
+ "bands": {
+  "leg": {
+   "len": 0.04,
+   "ease": 0.045,
+   "role": "second",
+   "fade": 0.02
+  }
+ },
+ "hide_margin": {
+  "leg": 0.0
+ },
+ "roles": {
+  "foot": "main",
+  "calf": "main"
+ },
+ "rules": [
+  {
+   "role": "trim",
+   "region": "foot",
+   "front": true,
+   "above_z": 0.05,
+   "x_abs_below": 0.2
+  },
+  {
+   "role": "second",
+   "below_z": 0.0365
+  }
+ ],
+ "inner_shell": true
+}

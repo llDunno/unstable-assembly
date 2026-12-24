@@ -1,0 +1,9 @@
+{
+ "doc": "Crops (docs/FACTORY.md addendum, farming). grow = seconds of good conditions from seed to ripe (four stages). A crop needs water (a water block within `water` cells sideways, up to 2 down and 1 up from the soil) and light (open sky above it, or a lamp block or a lit lamp within 5 blocks). Without either it simply stops growing, it never dies. yield = items one harvest gives; after a harvest the crop starts again from the seed.",
+ "soil": ["grass", "dirt"],
+ "crops": {
+  "wheat":  {"name": "Wheat",  "grow": 360, "water": 4, "yield": {"wheat": 4},  "color": "#d6b84a", "leaf": "#7da83a"},
+  "potato": {"name": "Potato", "grow": 240, "water": 6, "yield": {"potato": 3}, "color": "#e8e4c8", "leaf": "#4f8a3a"},
+  "carrot": {"name": "Carrot", "grow": 300, "water": 4, "yield": {"carrot": 3}, "color": "#ee7d22", "leaf": "#5fa23c"}
+ }
+}

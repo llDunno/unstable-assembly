@@ -1,0 +1,107 @@
+{
+	"cable_1": {
+		"cat": "Electric",
+		"center": [
+			0.0,
+			0.0750000029802322,
+			0.0
+		],
+		"mass": 2.0,
+		"name": "Cable 1 m",
+		"path": "res://assets/models/electric/cable_1.tscn",
+		"scale": 1.0,
+		"size": [
+			0.150000005960464,
+			0.150000005960464,
+			1.0
+		]
+	},
+	"cable_2": {
+		"cat": "Electric",
+		"center": [
+			0.0,
+			0.0750000029802322,
+			0.0
+		],
+		"mass": 4.0,
+		"name": "Cable 2 m",
+		"path": "res://assets/models/electric/cable_2.tscn",
+		"scale": 1.0,
+		"size": [
+			0.150000005960464,
+			0.150000005960464,
+			2.0
+		]
+	},
+	"cable_4": {
+		"cat": "Electric",
+		"center": [
+			0.0,
+			0.0750000029802322,
+			0.0
+		],
+		"mass": 8.0,
+		"name": "Cable 4 m",
+		"path": "res://assets/models/electric/cable_4.tscn",
+		"scale": 1.0,
+		"size": [
+			0.150000005960464,
+			0.150000005960464,
+			4.0
+		]
+	},
+	"gadget_breaker": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.219999998807907,
+			0.0
+		],
+		"gadget": "breaker",
+		"mass": 5.0,
+		"name": "Breaker",
+		"path": "res://assets/models/electric/breaker.tscn",
+		"scale": 1.0,
+		"size": [
+			0.699999988079071,
+			0.439999997615814,
+			0.300000011920929
+		]
+	},
+	"gadget_probe": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.259999990463257,
+			0.0
+		],
+		"gadget": "probe",
+		"mass": 2.0,
+		"name": "Probe",
+		"path": "res://assets/models/electric/probe.tscn",
+		"scale": 1.0,
+		"size": [
+			0.439999997615814,
+			0.519999980926514,
+			0.300000011920929
+		]
+	},
+	"gadget_spark": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.310000002384186,
+			0.0
+		],
+		"gadget": "spark",
+		"mass": 6.0,
+		"name": "Spark",
+		"path": "res://assets/models/electric/spark.tscn",
+		"scale": 1.0,
+		"size": [
+			0.5,
+			0.620000004768372,
+			0.5
+		]
+	}
+}

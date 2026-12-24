@@ -1,0 +1,1606 @@
+{
+	"vehicle_car_hatchback": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.493,
+			0.031
+		],
+		"hulls": [
+			[
+				-0.821,
+				-0.405,
+				1.58,
+				-0.821,
+				-0.405,
+				-1.58,
+				-0.821,
+				0.166,
+				1.58,
+				-0.821,
+				0.166,
+				-1.58,
+				0.821,
+				-0.405,
+				1.58,
+				0.821,
+				-0.405,
+				-1.58,
+				0.821,
+				0.166,
+				1.58,
+				0.821,
+				0.166,
+				-1.58
+			],
+			[
+				-0.67,
+				0.166,
+				0.645,
+				-0.67,
+				0.166,
+				-0.967,
+				-0.67,
+				0.738,
+				0.645,
+				-0.67,
+				0.738,
+				-0.967,
+				0.67,
+				0.166,
+				0.645,
+				0.67,
+				0.166,
+				-0.967,
+				0.67,
+				0.738,
+				0.645,
+				0.67,
+				0.738,
+				-0.967
+			]
+		],
+		"mass": 1000.0,
+		"max_steer": 0.38,
+		"name": "Hatchback",
+		"path": "res://assets/models/city/car_hatchback.gltf",
+		"power": 24300.0,
+		"scale": 4.0,
+		"seat": [
+			0.335,
+			-0.355,
+			0.161
+		],
+		"size": [
+			1.676,
+			1.475,
+			3.224
+		],
+		"top_speed": 29.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": true,
+				"node": "car_hatchback_wheel_front_left",
+				"pos": [
+					0.704,
+					-0.448,
+					0.951
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "car_hatchback_wheel_front_right",
+				"pos": [
+					-0.704,
+					-0.448,
+					0.951
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "car_hatchback_wheel_rear_left",
+				"pos": [
+					0.704,
+					-0.448,
+					-1.055
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "car_hatchback_wheel_rear_right",
+				"pos": [
+					-0.704,
+					-0.448,
+					-1.055
+				],
+				"radius": 0.289
+			}
+		]
+	},
+	"vehicle_car_police": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.581,
+			-0.013
+		],
+		"hulls": [
+			[
+				-0.821,
+				-0.493,
+				1.839,
+				-0.821,
+				-0.493,
+				-1.839,
+				-0.821,
+				0.166,
+				1.839,
+				-0.821,
+				0.166,
+				-1.839,
+				0.821,
+				-0.493,
+				1.839,
+				0.821,
+				-0.493,
+				-1.839,
+				0.821,
+				0.166,
+				1.839,
+				0.821,
+				0.166,
+				-1.839
+			],
+			[
+				-0.67,
+				0.166,
+				0.75,
+				-0.67,
+				0.166,
+				-1.126,
+				-0.67,
+				0.825,
+				0.75,
+				-0.67,
+				0.825,
+				-1.126,
+				0.67,
+				0.166,
+				0.75,
+				0.67,
+				0.166,
+				-1.126,
+				0.67,
+				0.825,
+				0.75,
+				0.67,
+				0.825,
+				-1.126
+			]
+		],
+		"mass": 1300.0,
+		"max_steer": 0.38,
+		"name": "Police Car",
+		"path": "res://assets/models/city/car_police.gltf",
+		"power": 30600.0,
+		"scale": 4.0,
+		"seat": [
+			0.335,
+			-0.443,
+			0.188
+		],
+		"size": [
+			1.676,
+			1.651,
+			3.752
+		],
+		"top_speed": 33.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": true,
+				"node": "car_police_wheel_front_left",
+				"pos": [
+					0.704,
+					-0.536,
+					0.995
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "car_police_wheel_front_right",
+				"pos": [
+					-0.704,
+					-0.536,
+					0.995
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "car_police_wheel_rear_left",
+				"pos": [
+					0.704,
+					-0.536,
+					-1.011
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "car_police_wheel_rear_right",
+				"pos": [
+					-0.704,
+					-0.536,
+					-1.011
+				],
+				"radius": 0.289
+			}
+		]
+	},
+	"vehicle_car_sedan": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.493,
+			-0.013
+		],
+		"hulls": [
+			[
+				-0.821,
+				-0.405,
+				1.839,
+				-0.821,
+				-0.405,
+				-1.839,
+				-0.821,
+				0.166,
+				1.839,
+				-0.821,
+				0.166,
+				-1.839,
+				0.821,
+				-0.405,
+				1.839,
+				0.821,
+				-0.405,
+				-1.839,
+				0.821,
+				0.166,
+				1.839,
+				0.821,
+				0.166,
+				-1.839
+			],
+			[
+				-0.67,
+				0.166,
+				0.75,
+				-0.67,
+				0.166,
+				-1.126,
+				-0.67,
+				0.738,
+				0.75,
+				-0.67,
+				0.738,
+				-1.126,
+				0.67,
+				0.166,
+				0.75,
+				0.67,
+				0.166,
+				-1.126,
+				0.67,
+				0.738,
+				0.75,
+				0.67,
+				0.738,
+				-1.126
+			]
+		],
+		"mass": 1250.0,
+		"max_steer": 0.38,
+		"name": "Sedan",
+		"path": "res://assets/models/city/car_sedan.gltf",
+		"power": 27900.0,
+		"scale": 4.0,
+		"seat": [
+			0.335,
+			-0.355,
+			0.188
+		],
+		"size": [
+			1.676,
+			1.475,
+			3.752
+		],
+		"top_speed": 30.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": true,
+				"node": "car_sedan_wheel_front_left",
+				"pos": [
+					0.704,
+					-0.448,
+					0.995
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "car_sedan_wheel_front_right",
+				"pos": [
+					-0.704,
+					-0.448,
+					0.995
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "car_sedan_wheel_rear_left",
+				"pos": [
+					0.704,
+					-0.448,
+					-1.011
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "car_sedan_wheel_rear_right",
+				"pos": [
+					-0.704,
+					-0.448,
+					-1.011
+				],
+				"radius": 0.289
+			}
+		]
+	},
+	"vehicle_car_stationwagon": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.493,
+			-0.013
+		],
+		"hulls": [
+			[
+				-0.821,
+				-0.405,
+				1.839,
+				-0.821,
+				-0.405,
+				-1.839,
+				-0.821,
+				0.166,
+				1.839,
+				-0.821,
+				0.166,
+				-1.839,
+				0.821,
+				-0.405,
+				1.839,
+				0.821,
+				-0.405,
+				-1.839,
+				0.821,
+				0.166,
+				1.839,
+				0.821,
+				0.166,
+				-1.839
+			],
+			[
+				-0.67,
+				0.166,
+				0.75,
+				-0.67,
+				0.166,
+				-1.126,
+				-0.67,
+				0.738,
+				0.75,
+				-0.67,
+				0.738,
+				-1.126,
+				0.67,
+				0.166,
+				0.75,
+				0.67,
+				0.166,
+				-1.126,
+				0.67,
+				0.738,
+				0.75,
+				0.67,
+				0.738,
+				-1.126
+			]
+		],
+		"mass": 1350.0,
+		"max_steer": 0.38,
+		"name": "Station Wagon",
+		"path": "res://assets/models/city/car_stationwagon.gltf",
+		"power": 28800.0,
+		"scale": 4.0,
+		"seat": [
+			0.335,
+			-0.355,
+			0.188
+		],
+		"size": [
+			1.676,
+			1.475,
+			3.752
+		],
+		"top_speed": 28.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": true,
+				"node": "car_stationwagon_wheel_front_left",
+				"pos": [
+					0.704,
+					-0.448,
+					0.995
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "car_stationwagon_wheel_front_right",
+				"pos": [
+					-0.704,
+					-0.448,
+					0.995
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "car_stationwagon_wheel_rear_left",
+				"pos": [
+					0.704,
+					-0.448,
+					-1.011
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "car_stationwagon_wheel_rear_right",
+				"pos": [
+					-0.704,
+					-0.448,
+					-1.011
+				],
+				"radius": 0.289
+			}
+		]
+	},
+	"vehicle_car_taxi": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.625,
+			-0.013
+		],
+		"hulls": [
+			[
+				-0.821,
+				-0.537,
+				1.839,
+				-0.821,
+				-0.537,
+				-1.839,
+				-0.821,
+				0.166,
+				1.839,
+				-0.821,
+				0.166,
+				-1.839,
+				0.821,
+				-0.537,
+				1.839,
+				0.821,
+				-0.537,
+				-1.839,
+				0.821,
+				0.166,
+				1.839,
+				0.821,
+				0.166,
+				-1.839
+			],
+			[
+				-0.67,
+				0.166,
+				0.75,
+				-0.67,
+				0.166,
+				-1.126,
+				-0.67,
+				0.869,
+				0.75,
+				-0.67,
+				0.869,
+				-1.126,
+				0.67,
+				0.166,
+				0.75,
+				0.67,
+				0.166,
+				-1.126,
+				0.67,
+				0.869,
+				0.75,
+				0.67,
+				0.869,
+				-1.126
+			]
+		],
+		"mass": 1250.0,
+		"max_steer": 0.38,
+		"name": "Taxi",
+		"path": "res://assets/models/city/car_taxi.gltf",
+		"power": 27900.0,
+		"scale": 4.0,
+		"seat": [
+			0.335,
+			-0.487,
+			0.188
+		],
+		"size": [
+			1.676,
+			1.738,
+			3.752
+		],
+		"top_speed": 29.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": true,
+				"node": "car_taxi_wheel_front_left",
+				"pos": [
+					0.704,
+					-0.58,
+					0.995
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "car_taxi_wheel_front_right",
+				"pos": [
+					-0.704,
+					-0.58,
+					0.995
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "car_taxi_wheel_rear_left",
+				"pos": [
+					0.704,
+					-0.58,
+					-1.011
+				],
+				"radius": 0.289
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "car_taxi_wheel_rear_right",
+				"pos": [
+					-0.704,
+					-0.58,
+					-1.011
+				],
+				"radius": 0.289
+			}
+		]
+	},
+	"vehicle_cart": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.398,
+			0.0
+		],
+		"hulls": [
+			[
+				-0.52,
+				-0.25,
+				-1.08,
+				-0.52,
+				-0.25,
+				1.08,
+				-0.52,
+				0.12,
+				-1.08,
+				-0.52,
+				0.12,
+				1.08,
+				0.52,
+				-0.25,
+				-1.08,
+				0.52,
+				-0.25,
+				1.08,
+				0.52,
+				0.12,
+				-1.08,
+				0.52,
+				0.12,
+				1.08
+			]
+		],
+		"mass": 160.0,
+		"max_steer": 0.42,
+		"name": "Soapbox Cart",
+		"path": "res://assets/models/dungeon/bed_frame.gltf.glb",
+		"power": 5200.0,
+		"scale": 0.75,
+		"seat": [
+			0.0,
+			-0.05,
+			-0.15
+		],
+		"size": [
+			1.125,
+			0.797,
+			2.25
+		],
+		"top_speed": 26.0,
+		"vehicle": true,
+		"wheel_mesh": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": true,
+				"node": "cart_wheel_fl",
+				"pos": [
+					0.68,
+					-0.07800000000000001,
+					0.78
+				],
+				"radius": 0.32
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "cart_wheel_fr",
+				"pos": [
+					-0.68,
+					-0.07800000000000001,
+					0.78
+				],
+				"radius": 0.32
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "cart_wheel_rl",
+				"pos": [
+					0.68,
+					-0.07800000000000001,
+					-0.78
+				],
+				"radius": 0.32
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "cart_wheel_rr",
+				"pos": [
+					-0.68,
+					-0.07800000000000001,
+					-0.78
+				],
+				"radius": 0.32
+			}
+		]
+	},
+	"vehicle_motorcycle": {
+		"balance": 1.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.95,
+			0.15
+		],
+		"hulls": [
+			[
+				-0.331,
+				-0.432,
+				1.79,
+				-0.331,
+				-0.432,
+				-1.79,
+				-0.331,
+				0.259,
+				1.79,
+				-0.331,
+				0.259,
+				-1.79,
+				0.331,
+				-0.432,
+				1.79,
+				0.331,
+				-0.432,
+				-1.79,
+				0.331,
+				0.259,
+				1.79,
+				0.331,
+				0.259,
+				-1.79
+			],
+			[
+				-0.27,
+				0.259,
+				0.731,
+				-0.27,
+				0.259,
+				-1.096,
+				-0.27,
+				0.95,
+				0.731,
+				-0.27,
+				0.95,
+				-1.096,
+				0.27,
+				0.259,
+				0.731,
+				0.27,
+				0.259,
+				-1.096,
+				0.27,
+				0.95,
+				0.731,
+				0.27,
+				0.95,
+				-1.096
+			]
+		],
+		"mass": 320.0,
+		"max_steer": 0.45,
+		"name": "Motorcycle",
+		"path": "res://assets/vehicles/vehicle-motorcycle.glb",
+		"power": 9360.0,
+		"scale": 1.5,
+		"seat": [
+			0.0,
+			-0.382,
+			0.183
+		],
+		"size": [
+			1.635,
+			1.899,
+			3.653
+		],
+		"top_speed": 30.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": false,
+				"node": "wheel-back",
+				"pos": [
+					0.0,
+					-0.5,
+					-1.135
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "wheel-front",
+				"pos": [
+					0.0,
+					-0.5,
+					1.136
+				],
+				"radius": 0.45
+			}
+		]
+	},
+	"vehicle_spacetruck": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.821,
+			0.005
+		],
+		"hulls": [
+			[
+				-0.959,
+				-0.729,
+				1.751,
+				-0.959,
+				-0.729,
+				-1.751,
+				-0.959,
+				0.202,
+				1.751,
+				-0.959,
+				0.202,
+				-1.751,
+				0.959,
+				-0.729,
+				1.751,
+				0.959,
+				-0.729,
+				-1.751,
+				0.959,
+				0.202,
+				1.751,
+				0.959,
+				0.202,
+				-1.751
+			],
+			[
+				-0.783,
+				0.202,
+				0.715,
+				-0.783,
+				0.202,
+				-1.072,
+				-0.783,
+				1.132,
+				0.715,
+				-0.783,
+				1.132,
+				-1.072,
+				0.783,
+				0.202,
+				0.715,
+				0.783,
+				0.202,
+				-1.072,
+				0.783,
+				1.132,
+				0.715,
+				0.783,
+				1.132,
+				-1.072
+			]
+		],
+		"mass": 1800.0,
+		"max_steer": 0.38,
+		"name": "Space Truck",
+		"path": "res://assets/models/space/spacetruck.gltf",
+		"power": 37800.0,
+		"scale": 4.0,
+		"seat": [
+			0.392,
+			-0.679,
+			0.179
+		],
+		"size": [
+			1.958,
+			2.265,
+			3.573
+		],
+		"top_speed": 26.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": true,
+				"node": "spacetruck_wheel_front_left",
+				"pos": [
+					0.688,
+					-0.782,
+					0.85
+				],
+				"radius": 0.351
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "spacetruck_wheel_front_right",
+				"pos": [
+					-0.688,
+					-0.782,
+					0.85
+				],
+				"radius": 0.351
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "spacetruck_wheel_rear_left",
+				"pos": [
+					0.688,
+					-0.782,
+					-0.859
+				],
+				"radius": 0.351
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "spacetruck_wheel_rear_right",
+				"pos": [
+					-0.688,
+					-0.782,
+					-0.859
+				],
+				"radius": 0.351
+			}
+		]
+	},
+	"vehicle_spacetruck_large": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.837,
+			-0.232
+		],
+		"hulls": [
+			[
+				-0.959,
+				-0.847,
+				2.014,
+				-0.959,
+				-0.847,
+				-2.014,
+				-0.959,
+				0.262,
+				2.014,
+				-0.959,
+				0.262,
+				-2.014,
+				0.959,
+				-0.847,
+				2.014,
+				0.959,
+				-0.847,
+				-2.014,
+				0.959,
+				0.262,
+				2.014,
+				0.959,
+				0.262,
+				-2.014
+			],
+			[
+				-0.783,
+				0.262,
+				0.822,
+				-0.783,
+				0.262,
+				-1.233,
+				-0.783,
+				1.371,
+				0.822,
+				-0.783,
+				1.371,
+				-1.233,
+				0.783,
+				0.262,
+				0.822,
+				0.783,
+				0.262,
+				-1.233,
+				0.783,
+				1.371,
+				0.822,
+				0.783,
+				1.371,
+				-1.233
+			]
+		],
+		"mass": 2600.0,
+		"max_steer": 0.38,
+		"name": "Large Space Truck",
+		"path": "res://assets/models/space/spacetruck_large.gltf",
+		"power": 52200.0,
+		"scale": 4.0,
+		"seat": [
+			0.392,
+			-0.797,
+			0.206
+		],
+		"size": [
+			2.018,
+			2.742,
+			4.111
+		],
+		"top_speed": 22.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": true,
+				"node": "spacetruck_large_wheel_front_left",
+				"pos": [
+					0.688,
+					-0.915,
+					1.086
+				],
+				"radius": 0.456
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "spacetruck_large_wheel_front_right",
+				"pos": [
+					-0.688,
+					-0.915,
+					1.086
+				],
+				"radius": 0.456
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "spacetruck_large_wheel_rear_left",
+				"pos": [
+					0.688,
+					-0.915,
+					-0.623
+				],
+				"radius": 0.456
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "spacetruck_large_wheel_rear_right",
+				"pos": [
+					-0.688,
+					-0.915,
+					-0.623
+				],
+				"radius": 0.456
+			}
+		]
+	},
+	"vehicle_truck_green": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			1.05,
+			0.073
+		],
+		"hulls": [
+			[
+				-1.103,
+				-0.532,
+				2.134,
+				-1.103,
+				-0.532,
+				-2.134,
+				-1.103,
+				0.259,
+				2.134,
+				-1.103,
+				0.259,
+				-2.134,
+				1.103,
+				-0.532,
+				2.134,
+				1.103,
+				-0.532,
+				-2.134,
+				1.103,
+				0.259,
+				2.134,
+				1.103,
+				0.259,
+				-2.134
+			],
+			[
+				-0.9,
+				0.259,
+				0.871,
+				-0.9,
+				0.259,
+				-1.306,
+				-0.9,
+				1.05,
+				0.871,
+				-0.9,
+				1.05,
+				-1.306,
+				0.9,
+				0.259,
+				0.871,
+				0.9,
+				0.259,
+				-1.306,
+				0.9,
+				1.05,
+				0.871,
+				0.9,
+				1.05,
+				-1.306
+			]
+		],
+		"mass": 1500.0,
+		"max_steer": 0.38,
+		"name": "Truck Green",
+		"path": "res://assets/vehicles/vehicle-truck-green.glb",
+		"power": 32400.0,
+		"scale": 1.5,
+		"seat": [
+			0.45,
+			-0.482,
+			0.218
+		],
+		"size": [
+			2.25,
+			2.1,
+			4.354
+		],
+		"top_speed": 24.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": false,
+				"node": "wheel-back-left",
+				"pos": [
+					0.825,
+					-0.6,
+					-1.058
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "wheel-back-right",
+				"pos": [
+					-0.825,
+					-0.6,
+					-1.058
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "wheel-front-left",
+				"pos": [
+					0.825,
+					-0.6,
+					1.213
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "wheel-front-right",
+				"pos": [
+					-0.825,
+					-0.6,
+					1.213
+				],
+				"radius": 0.45
+			}
+		]
+	},
+	"vehicle_truck_purple": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.975,
+			0.0
+		],
+		"hulls": [
+			[
+				-1.103,
+				-0.457,
+				2.058,
+				-1.103,
+				-0.457,
+				-2.058,
+				-1.103,
+				0.259,
+				2.058,
+				-1.103,
+				0.259,
+				-2.058,
+				1.103,
+				-0.457,
+				2.058,
+				1.103,
+				-0.457,
+				-2.058,
+				1.103,
+				0.259,
+				2.058,
+				1.103,
+				0.259,
+				-2.058
+			],
+			[
+				-0.9,
+				0.259,
+				0.84,
+				-0.9,
+				0.259,
+				-1.26,
+				-0.9,
+				0.975,
+				0.84,
+				-0.9,
+				0.975,
+				-1.26,
+				0.9,
+				0.259,
+				0.84,
+				0.9,
+				0.259,
+				-1.26,
+				0.9,
+				0.975,
+				0.84,
+				0.9,
+				0.975,
+				-1.26
+			]
+		],
+		"mass": 1500.0,
+		"max_steer": 0.38,
+		"name": "Truck Purple",
+		"path": "res://assets/vehicles/vehicle-truck-purple.glb",
+		"power": 32400.0,
+		"scale": 1.5,
+		"seat": [
+			0.45,
+			-0.407,
+			0.21
+		],
+		"size": [
+			2.25,
+			1.95,
+			4.2
+		],
+		"top_speed": 24.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": false,
+				"node": "wheel-back-left",
+				"pos": [
+					0.825,
+					-0.525,
+					-0.985
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "wheel-back-right",
+				"pos": [
+					-0.825,
+					-0.525,
+					-0.985
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "wheel-front-left",
+				"pos": [
+					0.825,
+					-0.525,
+					1.286
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "wheel-front-right",
+				"pos": [
+					-0.825,
+					-0.525,
+					1.286
+				],
+				"radius": 0.45
+			}
+		]
+	},
+	"vehicle_truck_red": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			0.975,
+			0.0
+		],
+		"hulls": [
+			[
+				-1.102,
+				-0.457,
+				2.058,
+				-1.102,
+				-0.457,
+				-2.058,
+				-1.102,
+				0.259,
+				2.058,
+				-1.102,
+				0.259,
+				-2.058,
+				1.103,
+				-0.457,
+				2.058,
+				1.103,
+				-0.457,
+				-2.058,
+				1.103,
+				0.259,
+				2.058,
+				1.103,
+				0.259,
+				-2.058
+			],
+			[
+				-0.9,
+				0.259,
+				0.84,
+				-0.9,
+				0.259,
+				-1.26,
+				-0.9,
+				0.975,
+				0.84,
+				-0.9,
+				0.975,
+				-1.26,
+				0.9,
+				0.259,
+				0.84,
+				0.9,
+				0.259,
+				-1.26,
+				0.9,
+				0.975,
+				0.84,
+				0.9,
+				0.975,
+				-1.26
+			]
+		],
+		"mass": 1500.0,
+		"max_steer": 0.38,
+		"name": "Truck Red",
+		"path": "res://assets/vehicles/vehicle-truck-red.glb",
+		"power": 32400.0,
+		"scale": 1.5,
+		"seat": [
+			0.45,
+			-0.407,
+			0.21
+		],
+		"size": [
+			2.25,
+			1.95,
+			4.2
+		],
+		"top_speed": 24.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": false,
+				"node": "wheel-back-left",
+				"pos": [
+					0.825,
+					-0.525,
+					-0.985
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "wheel-back-right",
+				"pos": [
+					-0.825,
+					-0.525,
+					-0.985
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "wheel-front-left",
+				"pos": [
+					0.825,
+					-0.525,
+					1.286
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "wheel-front-right",
+				"pos": [
+					-0.825,
+					-0.525,
+					1.286
+				],
+				"radius": 0.45
+			}
+		]
+	},
+	"vehicle_truck_yellow": {
+		"balance": 0.0,
+		"cat": "Vehicles",
+		"center": [
+			0.0,
+			1.162,
+			0.0
+		],
+		"hulls": [
+			[
+				-1.102,
+				-0.644,
+				2.058,
+				-1.102,
+				-0.644,
+				-2.058,
+				-1.102,
+				0.259,
+				2.058,
+				-1.102,
+				0.259,
+				-2.058,
+				1.102,
+				-0.644,
+				2.058,
+				1.102,
+				-0.644,
+				-2.058,
+				1.102,
+				0.259,
+				2.058,
+				1.102,
+				0.259,
+				-2.058
+			],
+			[
+				-0.9,
+				0.259,
+				0.84,
+				-0.9,
+				0.259,
+				-1.26,
+				-0.9,
+				1.163,
+				0.84,
+				-0.9,
+				1.163,
+				-1.26,
+				0.9,
+				0.259,
+				0.84,
+				0.9,
+				0.259,
+				-1.26,
+				0.9,
+				1.163,
+				0.84,
+				0.9,
+				1.163,
+				-1.26
+			]
+		],
+		"mass": 1500.0,
+		"max_steer": 0.38,
+		"name": "Truck Yellow",
+		"path": "res://assets/vehicles/vehicle-truck-yellow.glb",
+		"power": 32400.0,
+		"scale": 1.5,
+		"seat": [
+			0.45,
+			-0.595,
+			0.21
+		],
+		"size": [
+			2.25,
+			2.325,
+			4.2
+		],
+		"top_speed": 24.0,
+		"vehicle": true,
+		"wheels": [
+			{
+				"drive": true,
+				"front": false,
+				"node": "wheel-back-left",
+				"pos": [
+					0.825,
+					-0.712,
+					-0.985
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": false,
+				"node": "wheel-back-right",
+				"pos": [
+					-0.825,
+					-0.712,
+					-0.985
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "wheel-front-left",
+				"pos": [
+					0.825,
+					-0.712,
+					1.286
+				],
+				"radius": 0.45
+			},
+			{
+				"drive": true,
+				"front": true,
+				"node": "wheel-front-right",
+				"pos": [
+					-0.825,
+					-0.712,
+					1.286
+				],
+				"radius": 0.45
+			}
+		]
+	}
+}

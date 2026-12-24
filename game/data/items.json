@@ -1,0 +1,34 @@
+{
+ "doc": "Factory items (docs/FACTORY.md section 2). One item = one unit on a belt or in a buffer; a crate holds up to `crate` of one item. mass is kg per unit (a full crate stays under the 20 kg hand-carry limit), fuel is seconds of heat, mat is the material of the crate prop (data/materials.json), shape picks the belt model. `sources` maps a block to the item a drill takes from it and how many units one cell holds.",
+ "crate": 20,
+ "items": {
+  "iron_ore":     {"name": "Iron ore",     "color": "#a0634a", "shape": "lump",  "mat": "stone",    "mass": 0.8},
+  "copper_ore":   {"name": "Copper ore",   "color": "#c27a3e", "shape": "lump",  "mat": "stone",    "mass": 0.8},
+  "coal":         {"name": "Coal",         "color": "#2a2a2f", "shape": "lump",  "mat": "charcoal", "mass": 0.6, "fuel": 24},
+  "stone":        {"name": "Stone",        "color": "#8d929b", "shape": "lump",  "mat": "stone",    "mass": 0.9},
+  "sand":         {"name": "Sand",         "color": "#d9c78e", "shape": "pile",  "mat": "sand",     "mass": 0.8},
+  "gravel":       {"name": "Gravel",       "color": "#8a8782", "shape": "pile",  "mat": "gravel",   "mass": 0.8},
+  "clay":         {"name": "Clay",         "color": "#b9774f", "shape": "lump",  "mat": "dirt",     "mass": 0.8},
+  "dirt":         {"name": "Dirt",         "color": "#8a5a3a", "shape": "pile",  "mat": "dirt",     "mass": 0.7},
+  "log":          {"name": "Log",          "color": "#7b5432", "shape": "log",   "mat": "wood",     "mass": 0.7, "fuel": 12},
+  "charcoal":     {"name": "Charcoal",     "color": "#3d3b44", "shape": "lump",  "mat": "charcoal", "mass": 0.4, "fuel": 20},
+  "iron_plate":   {"name": "Iron plate",   "color": "#b9c1cc", "shape": "plate", "mat": "metal",    "mass": 0.9},
+  "copper_plate": {"name": "Copper plate", "color": "#e0905a", "shape": "plate", "mat": "metal",    "mass": 0.9},
+  "glass":        {"name": "Glass",        "color": "#bfe8f5", "shape": "pane",  "mat": "glass",    "mass": 0.5},
+  "brick":        {"name": "Brick",        "color": "#a5503a", "shape": "brick", "mat": "stone",    "mass": 0.8}
+ },
+ "sources": {
+  "iron_ore":   {"item": "iron_ore",   "units": 30},
+  "copper_ore": {"item": "copper_ore", "units": 30},
+  "coal_ore":   {"item": "coal",       "units": 30},
+  "stone":      {"item": "stone",      "units": 12},
+  "cobble":     {"item": "stone",      "units": 12},
+  "sand":       {"item": "sand",       "units": 20},
+  "gravel":     {"item": "gravel",     "units": 12},
+  "clay":       {"item": "clay",       "units": 20},
+  "dirt":       {"item": "dirt",       "units": 10},
+  "grass":      {"item": "dirt",       "units": 10},
+  "log":        {"item": "log",        "units": 8},
+  "charcoal":   {"item": "charcoal",   "units": 12}
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "bot_shorts",
+ "name": "Shorts",
+ "slot": "bottom",
+ "palette": [
+  "second",
+  "main",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": "torso_l",
+   "cut": {
+    "ref": "spine_01",
+    "axis": "z",
+    "d": 0.0,
+    "keep": "below"
+   }
+  },
+  {
+   "region": "thigh",
+   "cut": {
+    "ref": "thigh",
+    "axis": "bone",
+    "at": 0.5,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.016,
+  "torso_l": 0.011,
+  "thigh": 0.034
+ },
+ "round": {
+  "thigh": 0.5
+ },
+ "smooth": 14,
+ "min_gap": 0.008,
+ "wsmooth": 2,
+ "bands": {
+  "waist": {
+   "len": 0.035,
+   "ease": 0.013,
+   "role": "trim",
+   "fade": 0.02
+  },
+  "leg": {
+   "len": 0.025,
+   "ease": 0.028,
+   "role": "trim",
+   "fade": 0.02
+  }
+ },
+ "folds": {
+  "drape": 0.0016,
+  "noise": 0.0012
+ },
+ "hide_margin": {
+  "waist": 0.0,
+  "leg": 0.03
+ },
+ "roles": {
+  "torso_l": "main",
+  "thigh": "main"
+ },
+ "rules": [],
+ "flare": {
+  "thigh": [
+   -0.012,
+   0.0
+  ]
+ }
+}

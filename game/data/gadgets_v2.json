@@ -1,0 +1,20 @@
+{
+	"gadget_blockport": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.07,
+			0.0
+		],
+		"gadget": "blockport",
+		"mass": 1.0,
+		"name": "Block port",
+		"path": "res://assets/models/v2/blockport.tscn",
+		"scale": 1.0,
+		"size": [
+			0.56,
+			0.15,
+			0.56
+		]
+	}
+}

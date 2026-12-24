@@ -1,0 +1,5 @@
+{"hat1": {"id": "9e380460415d5cdbc84245b9fe33353ef7b5e7722d8e2ec650d72404262dfcf4", "tris": 60},
+ "loud": {"id": "5a3e2682418c48dbcec5562f7a1fc2f0e66e1b754f6d311ae437ad487c0986e3", "tris": 12},
+ "evil": {"id": "3651de0c74370e5636df59280fc8d5e1d4886300772a35f84065552c5ac3cc63", "tris": 24},
+ "heavy": {"id": "efb2f92292cdc4c270f05fc24b7b4cf60a3b0227910900120598edd32a61f8ea", "tris": 120},
+ "plain": {"id": "1c716f684da4ddef194d37235a4ecd99bfb364633750bf3e970b581fc202d652", "tris": 12}}

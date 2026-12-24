@@ -1,0 +1,70 @@
+{
+ "id": "bot_skirt",
+ "name": "Skirt",
+ "slot": "bottom",
+ "palette": [
+  "second",
+  "main",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": "torso_l",
+   "cut": {
+    "ref": "spine_01",
+    "axis": "z",
+    "d": 0.0,
+    "keep": "below"
+   }
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "pelvis",
+    "axis": "z",
+    "d": -0.03,
+    "keep": "above"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.014,
+  "torso_l": 0.012,
+  "thigh": 0.03
+ },
+ "smooth": 14,
+ "min_gap": 0.008,
+ "wsmooth": 2,
+ "bands": {
+  "waist": {
+   "len": 0.035,
+   "ease": 0.013,
+   "role": "trim",
+   "fade": 0.02
+  }
+ },
+ "skirt": {
+  "loop": "waist",
+  "len": 0.3,
+  "flare": 0.12,
+  "rings": 6,
+  "thigh_mix": 0.55,
+  "role": "main",
+  "pick": "lowest"
+ },
+ "folds": {
+  "drape": 0.0014
+ },
+ "hide_margin": {
+  "waist": 0.0,
+  "hem": 0.0
+ },
+ "roles": {
+  "torso_l": "main",
+  "thigh": "main"
+ },
+ "rules": []
+}

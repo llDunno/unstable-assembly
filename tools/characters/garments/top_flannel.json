@@ -1,0 +1,118 @@
+{
+ "id": "top_flannel",
+ "name": "Flannel",
+ "slot": "top",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": [
+    "torso_u"
+   ],
+   "cut": {
+    "ref": "neck_01",
+    "axis": "tilt",
+    "slope": 0.35,
+    "d": 0.02,
+    "keep": "below"
+   }
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "pelvis",
+    "axis": "z",
+    "d": -0.04,
+    "keep": "above"
+   }
+  },
+  {
+   "region": "arm_u"
+  },
+  {
+   "region": "arm_l",
+   "cut": {
+    "ref": "lowerarm",
+    "axis": "bone",
+    "at": 0.12,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.03,
+  "torso_u": 0.031,
+  "torso_l": 0.034,
+  "thigh": 0.04,
+  "arm_u": 0.036,
+  "arm_l": 0.034,
+  "neck": 0.014
+ },
+ "round": {
+  "arm_u": 0.4,
+  "arm_l": 0.3
+ },
+ "smooth": 16,
+ "min_gap": 0.01,
+ "wsmooth": 3,
+ "bands": {
+  "arm": {
+   "len": 0.04,
+   "ease": 0.022,
+   "role": "second",
+   "fade": 0.02
+  }
+ },
+ "patches": [
+  {
+   "ref": "spine_03",
+   "dx": 0.0,
+   "dz": -0.09,
+   "w": 0.024,
+   "h": 0.52,
+   "rise": 0.003,
+   "role": "second",
+   "face": "front",
+   "abs_x": true
+  },
+  {
+   "ref": "spine_03",
+   "dx": 0.085,
+   "dz": 0.075,
+   "w": 0.062,
+   "h": 0.066,
+   "rise": 0.004,
+   "role": "second",
+   "face": "front",
+   "abs_x": true,
+   "chamfer": 0.012
+  }
+ ],
+ "folds": {
+  "drape": 0.0018,
+  "noise": 0.0014,
+  "count": 5,
+  "count_torso": 7
+ },
+ "hide_margin": {
+  "arm": 0.04,
+  "waist": 0.02
+ },
+ "roles": {
+  "torso_u": "main",
+  "torso_l": "main",
+  "thigh": "main",
+  "arm_u": "main",
+  "arm_l": "main",
+  "neck": "main"
+ },
+ "rules": [],
+ "relax": 70,
+ "keep": 0.5
+}

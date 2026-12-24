@@ -1,0 +1,93 @@
+{
+ "id": "top_tee",
+ "name": "Tee",
+ "slot": "top",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": [
+    "torso_u",
+    "neck"
+   ],
+   "cut": {
+    "ref": "neck_01",
+    "axis": "tilt",
+    "slope": 0.4,
+    "d": 0.02,
+    "keep": "below"
+   }
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "pelvis",
+    "axis": "z",
+    "d": -0.02,
+    "keep": "above"
+   }
+  },
+  {
+   "region": "arm_u",
+   "cut": {
+    "ref": "upperarm",
+    "axis": "bone",
+    "at": 0.66,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.022,
+  "torso_u": 0.023,
+  "torso_l": 0.034,
+  "arm_u": 0.028,
+  "thigh": 0.04,
+  "neck": 0.012
+ },
+ "round": {
+  "arm_u": 0.35
+ },
+ "smooth": 14,
+ "min_gap": 0.008,
+ "wsmooth": 2,
+ "bands": {
+  "arm": {
+   "len": 0.02,
+   "ease": 0.012,
+   "fade": 0.03
+  }
+ },
+ "collar": {
+  "type": "stand",
+  "h": 0.012,
+  "flare": 0.0,
+  "thick": 0.008,
+  "role": "trim",
+  "rings": 2
+ },
+ "folds": {
+  "drape": 0.0016,
+  "noise": 0.0012,
+  "count_torso": 8
+ },
+ "hide_margin": {
+  "arm": 0.03,
+  "waist": 0.02,
+  "neck": 0.0
+ },
+ "roles": {
+  "torso_u": "main",
+  "torso_l": "main",
+  "arm_u": "main"
+ },
+ "rules": [],
+ "relax": 40,
+ "keep": 0.4
+}

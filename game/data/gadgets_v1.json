@@ -1,0 +1,51 @@
+{
+	"gadget_exhibit": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.550000011920929,
+			0.0
+		],
+		"gadget": "exhibit",
+		"mass": 30.0,
+		"name": "Exhibit stand",
+		"path": "res://assets/models/v1/exhibit.tscn",
+		"scale": 1.0,
+		"size": [
+			0.899999976158142,
+			1.10000002384186,
+			0.600000023841858
+		]
+	},
+	"gadget_lever": {
+		"cat": "Logic",
+		"center": [
+			0.0,
+			0.449999988079071,
+			0.0
+		],
+		"gadget": "lever",
+		"limit": 45.0,
+		"mass": 3.0,
+		"mount": {
+			"dir": [
+				1.0,
+				0.0,
+				0.0
+			],
+			"pos": [
+				0.0,
+				-0.4,
+				0.0
+			]
+		},
+		"name": "Lever",
+		"path": "res://assets/models/v1/lever.tscn",
+		"scale": 1.0,
+		"size": [
+			0.159999996423721,
+			0.899999976158142,
+			0.159999996423721
+		]
+	}
+}

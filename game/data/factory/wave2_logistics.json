@@ -1,0 +1,42 @@
+{
+ "doc": "Factory wave 2 (docs/FACTORY.md): manufactured goods, the assembler's recipes and the logistics machines. needs_power = the machine only works on a power net (host rule factory_power = off lets everything run free), power_kw = demand, supply_kw = what a generator offers, range = reach in cells (pylon links, tunnels).",
+ "items": {
+  "gear":        {"name": "Gear",        "color": "#9aa3b0", "shape": "gear",   "mat": "metal", "mass": 0.9},
+  "copper_wire": {"name": "Copper wire", "color": "#d9824a", "shape": "spool",  "mat": "metal", "mass": 0.3},
+  "circuit":     {"name": "Circuit",     "color": "#2f9a58", "shape": "board",  "mat": "plastic", "mass": 0.2},
+  "motor":       {"name": "Motor",       "color": "#4a78b8", "shape": "motor",  "mat": "metal", "mass": 2.0}
+ },
+ "machines": {
+  "assembler": {"name": "Assembler", "logic": "recipe", "gadget": "f_assembler", "burner": false, "needs_power": true, "power_kw": 30, "in_cap": 40, "out_cap": 40, "tier": 2,
+                "desc": "Builds goods from up to three ingredients. Needs power (30 kW). Recipe names one (empty = whatever the ingredients allow)."},
+  "generator": {"name": "Generator", "tier": 2, "logic": "generator", "gadget": "f_generator", "burner": true, "heat_rate": 1.0, "supply_kw": 100, "fuel_cap": 20, "outs": [["Supply", "number"]],
+                "desc": "Burns coal or charcoal and gives 100 kW to its power net, but only while something on the net asks for power. A pylon links machines within 7 cells."},
+  "waterwheel": {"name": "Water wheel", "tier": 2, "logic": "generator", "gadget": "f_waterwheel", "burner": false, "water": true, "supply_kw": 40, "outs": [["Supply", "number"]],
+                "desc": "Gives up to 40 kW to its power net without fuel while water runs past it: a stream, a waterfall, the rising water of a flood. Two sides in running water give the full 40 kW. Still water does not turn it. Water does not trip its net, but a cable in the water does."},
+  "pylon":     {"name": "Pylon", "tier": 2, "logic": "pylon", "gadget": "f_pylon", "range": 7,
+                "desc": "Links every machine within 7 cells into one power net. Machines that touch each other are linked without it."},
+  "splitter":  {"name": "Splitter", "tier": 2, "logic": "splitter", "gadget": "f_splitter", "rate": 8, "ins": [["Ratio", "number"]],
+                "desc": "Items come in at its back and leave to the left, front and right, wherever a belt or machine waits. With two exits Ratio (0 to 1, default 0.5) is the share for the first of left, front, right."},
+  "merger":    {"name": "Merger", "tier": 2, "logic": "merger", "gadget": "f_merger", "rate": 8,
+                "desc": "Takes items from its back and both sides in turn and puts them on the belt in front."},
+  "tunnel_in": {"name": "Tunnel in", "tier": 2, "logic": "tunnel_in", "gadget": "f_tunnel_in", "range": 8,
+                "desc": "Takes items and carries them under anything to the first Tunnel out in front of it (up to 8 cells, same direction)."},
+  "tunnel_out": {"name": "Tunnel out", "tier": 2, "logic": "tunnel_out", "gadget": "f_tunnel_out", "range": 8,
+                "desc": "Gives out what its Tunnel in sends, on the belt or machine in front."},
+  "silo":      {"name": "Silo", "tier": 2, "logic": "store", "gadget": "f_silo", "cap": 2000, "rate": 8},
+  "loader":    {"name": "Loader", "tier": 3, "logic": "loader", "gadget": "f_loader", "needs_power": true, "power_kw": 5, "rate": 2, "ins": [["Filter", "string"]],
+                "desc": "Puts what belts bring into the cargo of the vehicle parked beside it (2 items a second). Needs 5 kW."},
+  "unloader":  {"name": "Unloader", "tier": 3, "logic": "unloader", "gadget": "f_unloader", "needs_power": true, "power_kw": 5, "rate": 2, "out_cap": 4, "ins": [["Filter", "string"]],
+                "desc": "Takes the cargo of the vehicle parked beside it out onto belts and into machines (2 items a second). Needs 5 kW."},
+  "board":     {"name": "Order board", "logic": "board", "gadget": "f_board", "cap": 400, "tier": 1,
+                "desc": "Orders and contracts. Feed it goods by belt or hopper, press Deliver on an order. Players post contracts and pay in marks."},
+  "monitor":   {"name": "Factory monitor", "tier": 2, "logic": "monitor", "gadget": "f_monitor",
+                "desc": "Shows what the whole factory makes, uses and stores, its power and its stalled machines. Count = items in storage, Rate = items made a minute."}
+ },
+ "recipes": [
+  {"id": "gear",        "machine": "assembler", "in": {"iron_plate": 2},                                       "out": {"gear": 1},        "time": 4.0, "tier": 2},
+  {"id": "copper_wire", "machine": "assembler", "in": {"copper_plate": 1},                                     "out": {"copper_wire": 2}, "time": 3.0, "tier": 2},
+  {"id": "circuit",     "machine": "assembler", "in": {"iron_plate": 1, "copper_wire": 3, "glass": 1},         "out": {"circuit": 1},     "time": 8.0, "tier": 3},
+  {"id": "motor",       "machine": "assembler", "in": {"gear": 2, "copper_wire": 4, "iron_plate": 2},          "out": {"motor": 1},       "time": 12.0, "tier": 4}
+ ]
+}

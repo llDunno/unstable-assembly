@@ -1,0 +1,121 @@
+{
+ "id": "top_jumper",
+ "name": "Jumper",
+ "slot": "top",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": [
+    "torso_u",
+    "neck"
+   ],
+   "cut": {
+    "ref": "neck_01",
+    "axis": "tilt",
+    "slope": 0.35,
+    "d": 0.025,
+    "keep": "below"
+   }
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "pelvis",
+    "axis": "z",
+    "d": -0.04,
+    "keep": "above"
+   }
+  },
+  {
+   "region": "arm_u"
+  },
+  {
+   "region": "arm_l",
+   "cut": {
+    "ref": "lowerarm",
+    "axis": "bone",
+    "at": 0.94,
+    "keep": "prox"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.034,
+  "torso_u": 0.034,
+  "torso_l": 0.034,
+  "thigh": 0.04,
+  "arm_u": 0.036,
+  "arm_l": 0.032,
+  "neck": 0.016
+ },
+ "round": {
+  "arm_u": 0.4,
+  "arm_l": 0.3
+ },
+ "smooth": 16,
+ "min_gap": 0.01,
+ "wsmooth": 3,
+ "bands": {
+  "arm": {
+   "len": 0.05,
+   "ease": 0.012,
+   "role": "trim",
+   "fade": 0.03
+  },
+  "waist": {
+   "len": 0.05,
+   "ease": 0.03,
+   "role": "trim",
+   "fade": 0.03
+  }
+ },
+ "collar": {
+  "type": "stand",
+  "h": 0.022,
+  "flare": 0.005,
+  "thick": 0.011,
+  "role": "trim",
+  "rings": 3,
+  "n": 30
+ },
+ "folds": {
+  "drape": 0.002,
+  "noise": 0.0018,
+  "count": 6,
+  "count_torso": 9,
+  "creases": [
+   {
+    "bone": "lowerarm",
+    "bend": [
+     0,
+     -1,
+     0
+    ],
+    "amp": 0.005,
+    "width": 0.07
+   }
+  ]
+ },
+ "hide_margin": {
+  "arm": 0.05,
+  "waist": 0.03
+ },
+ "roles": {
+  "torso_u": "main",
+  "torso_l": "main",
+  "thigh": "main",
+  "arm_u": "main",
+  "arm_l": "main",
+  "neck": "main"
+ },
+ "rules": [],
+ "relax": 70,
+ "keep": 0.5
+}

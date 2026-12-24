@@ -1,0 +1,116 @@
+{
+ "id": "out_hivis",
+ "name": "Hi-vis vest",
+ "slot": "outerwear",
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "cover": [
+  {
+   "region": [
+    "torso_u"
+   ],
+   "cuts": [
+    {
+     "ref": "neck_01",
+     "axis": "tilt",
+     "slope": 0.35,
+     "d": 0.02,
+     "keep": "below"
+    },
+    {
+     "ref": "upperarm",
+     "axis": "x_abs",
+     "d": -0.03,
+     "keep": "inner"
+    }
+   ]
+  },
+  {
+   "region": [
+    "torso_l",
+    "thigh"
+   ],
+   "cut": {
+    "ref": "pelvis",
+    "axis": "z",
+    "d": -0.02,
+    "keep": "above"
+   }
+  }
+ ],
+ "ease": {
+  "default": 0.044,
+  "torso_u": 0.04,
+  "torso_l": 0.056,
+  "thigh": 0.068,
+  "arm_u": 0.04,
+  "neck": 0.03
+ },
+ "smooth": 20,
+ "min_gap": 0.016,
+ "keep": 0.3,
+ "wsmooth": 3,
+ "bands": {
+  "waist": {
+   "len": 0.02,
+   "ease": 0.06,
+   "role": "trim",
+   "fade": 0.01
+  }
+ },
+ "folds": {
+  "drape": 0.0035,
+  "noise": 0.0014,
+  "count_torso": 8
+ },
+ "hide_margin": {
+  "arm": 0.045,
+  "waist": 0.03
+ },
+ "roles": {
+  "torso_u": "main",
+  "torso_l": "main",
+  "thigh": "main",
+  "arm_u": "main",
+  "arm_l": "main",
+  "neck": "main"
+ },
+ "rules": [
+  {
+   "role": "trim",
+   "above_z": 1.07,
+   "below_z": 1.12
+  },
+  {
+   "role": "trim",
+   "above_z": 1.24,
+   "below_z": 1.29
+  }
+ ],
+ "slices": [
+  {
+   "z": 1.07,
+   "offset": 0
+  },
+  {
+   "z": 1.12,
+   "offset": 0
+  },
+  {
+   "z": 1.24,
+   "offset": 0
+  },
+  {
+   "z": 1.29,
+   "offset": 0
+  }
+ ],
+ "relax": 90,
+ "slices_lod1": true,
+ "lip_off": [
+  "arm"
+ ]
+}

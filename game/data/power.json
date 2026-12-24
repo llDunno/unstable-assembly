@@ -1,0 +1,8 @@
+{
+	"version": 1,
+	"doc": "What draws power (sim/sim_electric.gd, docs/DEPTH.md items 231 to 233). `fixtures`: watts per unit of light energy for a lamp fixture of data/states.json (a streetlight of energy 8 asks 48 W). `props`: a fixed demand in watts for one prop id, which wins over `fixtures`; gadgets and machines go here. A prop that is listed (or a lamp) is a terminal: it joins the net it touches whatever it is made of. Supply is not listed: the Spark gadget has its own watts, machines call SimElectric.set_supply.",
+	"fixtures": {"lamp": 6.0},
+	"props": {
+		"gadget_lamp": {"w": 10.0}
+	}
+}

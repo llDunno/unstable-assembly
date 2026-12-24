@@ -1,0 +1,324 @@
+{
+ "blaster": {
+  "id": 1,
+  "name": "Blaster",
+  "type": "gun",
+  "dmg": 25,
+  "cd": 0.28,
+  "auto": false,
+  "spread": 0.5,
+  "pellets": 1,
+  "range": 60,
+  "mag": 12,
+  "reload": 1.2,
+  "ammo": "light",
+  "head": 1.6,
+  "kick": 0.01,
+  "snd": "blaster",
+  "noise": 35,
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5,
+    "mag": 1.25,
+    "reload": 0.85
+   }
+  ]
+ },
+ "repeater": {
+  "id": 2,
+  "name": "Repeater",
+  "type": "gun",
+  "dmg": 12,
+  "cd": 0.09,
+  "auto": true,
+  "spread": 1.6,
+  "pellets": 1,
+  "range": 60,
+  "mag": 30,
+  "reload": 1.8,
+  "ammo": "light",
+  "head": 1.6,
+  "kick": 0.01,
+  "snd": "repeater",
+  "rsnd": "reload_rifle",
+  "noise": 40,
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5,
+    "mag": 1.25,
+    "reload": 0.85
+   }
+  ]
+ },
+ "shotgun": {
+  "id": 3,
+  "name": "Scattergun",
+  "type": "gun",
+  "dmg": 9,
+  "cd": 0.85,
+  "auto": false,
+  "spread": 4.5,
+  "pellets": 8,
+  "range": 22,
+  "mag": 6,
+  "reload": 2.4,
+  "ammo": "shell",
+  "head": 1.3,
+  "kick": 0.03,
+  "noise": 55,
+  "snd": "shotgun",
+  "rsnd": "reload_shotgun",
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5,
+    "mag": 1.25,
+    "reload": 0.85
+   }
+  ]
+ },
+ "smg": {
+  "id": 4,
+  "name": "Bee SMG",
+  "type": "gun",
+  "dmg": 11,
+  "cd": 0.075,
+  "auto": true,
+  "spread": 2.4,
+  "pellets": 1,
+  "range": 40,
+  "mag": 32,
+  "reload": 1.7,
+  "ammo": "light",
+  "head": 1.6,
+  "kick": 0.01,
+  "snd": "smg",
+  "noise": 45,
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5,
+    "mag": 1.25,
+    "reload": 0.85
+   }
+  ]
+ },
+ "rifle": {
+  "id": 5,
+  "name": "Field Rifle",
+  "type": "gun",
+  "dmg": 22,
+  "cd": 0.13,
+  "auto": true,
+  "spread": 0.9,
+  "pellets": 1,
+  "range": 60,
+  "mag": 28,
+  "reload": 2.1,
+  "ammo": "heavy",
+  "head": 1.6,
+  "kick": 0.01,
+  "noise": 60,
+  "zoom": 55,
+  "ads_spread": 0.45,
+  "snd": "rifle",
+  "rsnd": "reload_rifle",
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5,
+    "mag": 1.25,
+    "reload": 0.85
+   }
+  ]
+ },
+ "marksman": {
+  "id": 6,
+  "name": "Longshot",
+  "type": "gun",
+  "dmg": 80,
+  "cd": 1.15,
+  "auto": false,
+  "spread": 0.05,
+  "pellets": 1,
+  "range": 120,
+  "mag": 5,
+  "reload": 2.8,
+  "ammo": "heavy",
+  "head": 1.6,
+  "kick": 0.03,
+  "noise": 75,
+  "zoom": 22,
+  "ads_spread": 0.2,
+  "snd": "sniper",
+  "rsnd": "reload_shotgun",
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5,
+    "mag": 1.25,
+    "reload": 0.85
+   }
+  ]
+ },
+ "launcher": {
+  "id": 7,
+  "name": "Thumper",
+  "type": "projectile",
+  "dmg": 85,
+  "cd": 1.3,
+  "auto": false,
+  "spread": 0.8,
+  "pellets": 1,
+  "range": 60,
+  "mag": 3,
+  "reload": 3.0,
+  "ammo": "boom",
+  "head": 1.0,
+  "kick": 0.03,
+  "noise": 70,
+  "speed": 34,
+  "radius": 4.5,
+  "grav": 6,
+  "snd": "launcher",
+  "rsnd": "reload_shotgun",
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5,
+    "mag": 1.25,
+    "reload": 0.85
+   }
+  ]
+ },
+ "grenade": {
+  "id": 8,
+  "name": "Grenade",
+  "type": "thrown",
+  "dmg": 90,
+  "cd": 0.9,
+  "auto": false,
+  "spread": 0,
+  "pellets": 1,
+  "range": 30,
+  "mag": 1,
+  "reload": 0.6,
+  "ammo": "grenade",
+  "head": 1.0,
+  "kick": 0.01,
+  "noise": 45,
+  "speed": 15,
+  "fuse": 2.5,
+  "radius": 5.5,
+  "snd": "throw",
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5,
+    "radius": 1.15
+   }
+  ]
+ },
+ "knife": {
+  "id": 9,
+  "name": "Knife",
+  "type": "melee",
+  "dmg": 45,
+  "cd": 0.42,
+  "auto": false,
+  "spread": 0,
+  "pellets": 1,
+  "range": 2.2,
+  "mag": 0,
+  "reload": 0,
+  "ammo": "",
+  "head": 1.0,
+  "kick": 0.01,
+  "noise": 6,
+  "cone": 60,
+  "knock": 3,
+  "snd": "swing_knife",
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5
+   }
+  ]
+ },
+ "bat": {
+  "id": 10,
+  "name": "Bat",
+  "type": "melee",
+  "dmg": 34,
+  "cd": 0.55,
+  "auto": false,
+  "spread": 0,
+  "pellets": 1,
+  "range": 2.6,
+  "mag": 0,
+  "reload": 0,
+  "ammo": "",
+  "head": 1.0,
+  "kick": 0.01,
+  "noise": 8,
+  "cone": 70,
+  "knock": 9,
+  "snd": "swing_bat",
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5
+   }
+  ]
+ },
+ "axe": {
+  "id": 11,
+  "name": "Axe",
+  "type": "melee",
+  "dmg": 60,
+  "cd": 0.95,
+  "auto": false,
+  "spread": 0,
+  "pellets": 1,
+  "range": 2.6,
+  "mag": 0,
+  "reload": 0,
+  "ammo": "",
+  "head": 1.0,
+  "kick": 0.01,
+  "noise": 8,
+  "cone": 65,
+  "knock": 5,
+  "snd": "swing_axe",
+  "mk": [
+   {
+    "dmg": 1.25
+   },
+   {
+    "dmg": 1.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,3 @@
+{
+  "enabled_classes": ["Object", "RefCounted", "ClassDB", "Engine", "OS", "Time", "Mutex", "Thread", "Resource", "ArrayMesh", "Mesh"]
+}

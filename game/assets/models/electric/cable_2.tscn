@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rwq5b"]
+albedo_color = Color(0.78, 0.42, 0.2, 1)
+metallic = 0.85
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_487dg"]
+size = Vector3(0.12, 0.12, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7kpq6"]
+albedo_color = Color(0.14, 0.15, 0.18, 1)
+metallic = 0.2
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_cbvnj"]
+size = Vector3(0.15, 0.15, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bs6dx"]
+albedo_color = Color(0.14, 0.15, 0.18, 1)
+metallic = 0.2
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_dotwo"]
+size = Vector3(0.15, 0.15, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a1lw2"]
+albedo_color = Color(0.14, 0.15, 0.18, 1)
+metallic = 0.2
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_hgivp"]
+size = Vector3(0.15, 0.15, 0.08)
+
+[node name="cable_2" type="Node3D" unique_id=1201953177]
+
+[node name="@MeshInstance3D@63" type="MeshInstance3D" parent="." unique_id=1757152471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+material_override = SubResource("StandardMaterial3D_rwq5b")
+mesh = SubResource("BoxMesh_487dg")
+
+[node name="@MeshInstance3D@64" type="MeshInstance3D" parent="." unique_id=1883907191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, -0.96)
+material_override = SubResource("StandardMaterial3D_7kpq6")
+mesh = SubResource("BoxMesh_cbvnj")
+
+[node name="@MeshInstance3D@65" type="MeshInstance3D" parent="." unique_id=1520541297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+material_override = SubResource("StandardMaterial3D_bs6dx")
+mesh = SubResource("BoxMesh_dotwo")
+
+[node name="@MeshInstance3D@66" type="MeshInstance3D" parent="." unique_id=1257980387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0.96)
+material_override = SubResource("StandardMaterial3D_a1lw2")
+mesh = SubResource("BoxMesh_hgivp")

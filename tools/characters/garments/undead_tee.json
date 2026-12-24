@@ -1,0 +1,50 @@
+{
+ "id": "undead_tee",
+ "name": "Torn tee",
+ "slot": "top",
+ "regions": [
+  "torso_u",
+  "arm_u"
+ ],
+ "bare": [
+  "torso_u",
+  "arm_u"
+ ],
+ "default_thickness": 0.03,
+ "thickness": {
+  "torso_u": 0.03,
+  "arm_u": 0.034
+ },
+ "roles": {
+  "torso_u": "main",
+  "arm_u": "main"
+ },
+ "rules": [
+  {
+   "role": "trim",
+   "near_edge": 0.012
+  },
+  {
+   "role": "second",
+   "below_z": 0.03
+  }
+ ],
+ "tatter": {
+  "seed": 3,
+  "borders": [
+   "torso_l",
+   "arm_l"
+  ],
+  "depth": 0.09,
+  "freq": 13,
+  "holes": 0.14,
+  "hole_size": 0.08
+ },
+ "palette": [
+  "main",
+  "second",
+  "trim"
+ ],
+ "smooth": 24,
+ "min_gap": 0.014
+}

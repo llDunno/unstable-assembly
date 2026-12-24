@@ -1,0 +1,124 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oxtdq"]
+albedo_color = Color(0.14, 0.15, 0.18, 1)
+metallic = 0.6
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1wlmq"]
+top_radius = 0.24
+bottom_radius = 0.26
+height = 0.1
+radial_segments = 20
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1xndy"]
+albedo_color = Color(0.78, 0.42, 0.2, 1)
+metallic = 0.8
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rndo1"]
+top_radius = 0.18
+bottom_radius = 0.2
+height = 0.08
+radial_segments = 20
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6djc7"]
+albedo_color = Color(0.5, 0.52, 0.58, 1)
+metallic = 0.9
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7socg"]
+top_radius = 0.025
+bottom_radius = 0.025
+height = 0.36
+radial_segments = 20
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tenw2"]
+albedo_color = Color(0.85, 0.9, 1, 1)
+metallic = 0.2
+roughness = 0.6
+emission_enabled = true
+emission = Color(0.85, 0.9, 1, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="SphereMesh" id="SphereMesh_vrc00"]
+radius = 0.045
+height = 0.09
+radial_segments = 20
+rings = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ya0j8"]
+albedo_color = Color(0.5, 0.52, 0.58, 1)
+metallic = 0.9
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_tkime"]
+top_radius = 0.025
+bottom_radius = 0.025
+height = 0.36
+radial_segments = 20
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sv7h2"]
+albedo_color = Color(0.85, 0.9, 1, 1)
+metallic = 0.2
+roughness = 0.6
+emission_enabled = true
+emission = Color(0.85, 0.9, 1, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="SphereMesh" id="SphereMesh_7aaom"]
+radius = 0.045
+height = 0.09
+radial_segments = 20
+rings = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oi8jc"]
+albedo_color = Color(0.45, 0.8, 1, 1)
+metallic = 0.2
+roughness = 0.6
+emission_enabled = true
+emission = Color(0.45, 0.8, 1, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="SphereMesh" id="SphereMesh_duixm"]
+radius = 0.07
+height = 0.14
+radial_segments = 20
+rings = 10
+
+[node name="spark" type="Node3D" unique_id=38991586]
+
+[node name="@MeshInstance3D@39" type="MeshInstance3D" parent="." unique_id=1040273115]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+material_override = SubResource("StandardMaterial3D_oxtdq")
+mesh = SubResource("CylinderMesh_1wlmq")
+
+[node name="@MeshInstance3D@40" type="MeshInstance3D" parent="." unique_id=1693915284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0)
+material_override = SubResource("StandardMaterial3D_1xndy")
+mesh = SubResource("CylinderMesh_rndo1")
+
+[node name="@MeshInstance3D@41" type="MeshInstance3D" parent="." unique_id=68116070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.36, 0)
+material_override = SubResource("StandardMaterial3D_6djc7")
+mesh = SubResource("CylinderMesh_7socg")
+
+[node name="@MeshInstance3D@42" type="MeshInstance3D" parent="." unique_id=1245424163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.56, 0)
+material_override = SubResource("StandardMaterial3D_tenw2")
+mesh = SubResource("SphereMesh_vrc00")
+
+[node name="@MeshInstance3D@43" type="MeshInstance3D" parent="." unique_id=1593726244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.36, 0)
+material_override = SubResource("StandardMaterial3D_ya0j8")
+mesh = SubResource("CylinderMesh_tkime")
+
+[node name="@MeshInstance3D@44" type="MeshInstance3D" parent="." unique_id=1344121087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.56, 0)
+material_override = SubResource("StandardMaterial3D_sv7h2")
+mesh = SubResource("SphereMesh_7aaom")
+
+[node name="@MeshInstance3D@45" type="MeshInstance3D" parent="." unique_id=21741910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0)
+material_override = SubResource("StandardMaterial3D_oi8jc")
+mesh = SubResource("SphereMesh_duixm")

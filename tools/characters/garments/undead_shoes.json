@@ -1,0 +1,39 @@
+{
+ "id": "undead_shoes",
+ "name": "Worn shoes",
+ "slot": "shoes",
+ "regions": [
+  "foot"
+ ],
+ "bare": [
+  "foot"
+ ],
+ "default_thickness": 0.012,
+ "floor_z": -0.0095,
+ "palette": [
+  "trim",
+  "second",
+  "main"
+ ],
+ "smooth": 3,
+ "min_gap": 0.007,
+ "roles": {
+  "foot": "main"
+ },
+ "rules": [
+  {
+   "role": "second",
+   "below_z": 0.03
+  }
+ ],
+ "tatter": {
+  "seed": 13,
+  "borders": [
+   "calf"
+  ],
+  "depth": 0.03,
+  "freq": 20,
+  "holes": 0.1,
+  "hole_size": 0.04
+ }
+}
